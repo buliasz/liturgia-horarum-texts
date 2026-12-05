@@ -1,0 +1,41 @@
+name: Text package
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: texts
+      - uses: actions/checkout@v4
+        with:
+          repository: buliasz/liturgia-horarum-app
+          path: app
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Package tool
+        working-directory: app
+        run: ./gradlew :content-tool:installDist
+      - name: Validate
+        run: app/tools/content-tool/build/install/content-tool/bin/content-tool validate texts
+      - name: Build package
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: app/tools/content-tool/build/install/content-tool/bin/content-tool build texts package.zip --version "${GITHUB_REF_NAME#v}"
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" package.zip --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --notes "Text package $GITHUB_REF_NAME"

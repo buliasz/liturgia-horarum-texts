@@ -1,0 +1,53 @@
+# Saint Augustine, Expositions on the Book of Psalms, translated with notes and indices (A Library of
+# Fathers of the Holy Catholic Church 24, volume 1; Oxford: John Henry Parker, 1847): the numbered
+# sections read in the Office of Readings (seasons/fathers.yaml, work augustine-expositions-<psalm>)
+# that the abridged edition of the Nicene and Post-Nicene Fathers leaves out, transcribed from the
+# scans of the University of Toronto copy (sources.yaml: library-of-the-fathers-expositions).
+#
+# By discourse (the psalm numbered as in Augustine's Latin, the exposition and the sermon), then by
+# section; `text` is the section, its paragraphs separated by an empty line. The words, the spelling
+# and the punctuation are those of the print; the italics of the print (the words of Scripture) are
+# not marked, the references in the margin are left out, and a word divided at the end of a line is
+# joined.
+
+psalm-32-exposition-2-sermon-2:  # the print: Psalm XXXIII, Exp. II, Serm. II
+  29:
+    text: >-
+      Therefore, Brethren, above all things I exhort you to this charity, not only towards
+      yourselves, but also toward those who are without, whether they be still Pagans, not yet
+      believing in Christ, or divided from us, with us confessing The Head, though severed from The
+      Body. Let us lament them, Brethren, as though our brethren. Will they, nill they, our
+      brethren they are. Then will they cease to be our brethren, when they shall cease to say, Our
+      Father. Of some said the Prophet, To them who say unto you, Ye are not our brethren, say ye,
+      Ye are our brethren. Look around, of whom could he say this? whether of Pagans? No: for we
+      call not them brethren according to the Scriptures, and the ecclesiastical mode of speaking.
+      Of the Jews, who believed not in Christ? Read the Apostle, and see that when he saith,
+      Brethren, without any addition, he willeth to be understood none but Christians. A brother or
+      sister is not under bondage in such cases. When he spoke of marriage, he called a Christian
+      man or woman, a brother or sister. Again he saith, But why dost thou judge thy brother, or why
+      dost thou set at nought thy brother? And in another place, Ye do wrong and defraud, and that
+      your brethren. They then, who say, ye are not our brethren, call us Pagans. And therefore do
+      they wish to rebaptize us, saying that we have not that which they give. Whence followeth
+      their error, to deny that we are their brethren. But why said the Prophet unto us, Say ye, Ye
+      are our brethren; except because we acknowledge in them that which we repeat not. They then,
+      by not acknowledging our Baptism, deny that we are their Brethren; we, by not repeating
+      theirs, but acknowledging it ours, say unto them, Ye are our brethren. Let them say, Why seek
+      ye us? what would ye with us? Let us answer, Ye are our brethren. Let them say, Depart from
+      us, we have no concern with you. We certainly have concern with you: we confess one Christ:
+      in one body, under one Head, we ought to be. Why then seekest thou me, saith one, if I am
+      lost? A great absurdity! a great madness! Wherefore should I seek thee, unless because thou
+      art lost? If then I am lost, saith he, how am I thy brother? That it may be said to me of
+      thee, For this thy brother was dead, and is alive again; and was lost, and is found.
+      Therefore, Brethren, we adjure you by the very bowels of that Love, by Whose milk we are
+      nourished, by Whose bread we are strengthened, even by Christ our Lord, by His Mercy I adjure
+      you, (for it is time that we should shew toward them great charity, abundant mercy in praying
+      God for them, that He would give them again sober sense, that they may repent, and see that
+      they have nothing at all to say contrary to the truth; there remaineth to them nought but only
+      the weakness of animosity, which is so much the more weak, as it thinketh that it hath more
+      strength,) for the weak, for the carnally wise, for the animal, and carnal, yet for our
+      brethren, celebrating the same Sacraments, though not with us, yet the same; responding the
+      same Amen, though not with us, yet the same; for them pour forth the marrow of your charity
+      unto God. For somewhat have we done in council for their good, which that I should explain to
+      you now, the time sufficeth not. Wherefore I exhort you, that with more alacrity, and in
+      greater numbers, (for our brethren, not now present, will hear from you,) ye come together
+      to-morrow at the Church of the Tricliæ.

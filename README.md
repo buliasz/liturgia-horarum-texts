@@ -1,0 +1,41 @@
+# Liturgy of the Hours — open texts
+
+Openly licensed texts of the Liturgy of the Hours in English for the
+[Liturgia Horarum](https://github.com/buliasz/liturgia-horarum-app) app, in the source format
+(Markdown + YAML).
+
+**Status: preview.** The repository holds the four-week psalter (hymns, psalms, canticles, short
+readings of Ordinary Time), the invitatory and complementary psalms, and the Office of Readings of
+Ordinary Time (the biblical readings and, on some days, the second reading). Antiphons, responsories,
+intercessions, prayers, the other seasons and the celebrations of the saints are not available in an
+open edition yet. Texts are added only from sources whose licence allows it — see
+[SOURCES.md](SOURCES.md).
+
+**A template for your own texts.** Publishers, conferences of bishops, dioceses and congregations can
+start a text repository of their own (public or private, shared with the users by a QR code) from this one:
+see [Starting a text repository of your own](https://github.com/buliasz/liturgia-horarum-app/blob/main/docs/TEXT_REPOSITORY.md)
+and the [text format](https://github.com/buliasz/liturgia-horarum-app/blob/main/docs/TEXT_FORMAT.md).
+
+## Using the texts in the app
+
+In the app open **Settings → Text source** and add the repository `buliasz/liturgia-horarum-texts`
+(type it, or open `liturgiahorarum://source?repo=buliasz/liturgia-horarum-texts`). The app
+downloads the newest package from GitHub Releases and checks for updates once a day.
+
+## Building a package
+
+In a checkout of the app repository:
+
+```bash
+./gradlew :content-tool:installDist
+tools/content-tool/build/install/content-tool/bin/content-tool validate ../liturgia-horarum-texts
+tools/content-tool/build/install/content-tool/bin/content-tool build ../liturgia-horarum-texts package.zip --version 2026.12.05
+```
+
+Every push runs the validation in CI. A tag `vYYYY.MM.DD` builds `package.zip` and publishes it
+in GitHub Releases.
+
+## Licence
+
+The texts are licensed under [CC BY-SA 4.0](LICENSE) unless [SOURCES.md](SOURCES.md) says
+otherwise for a file. The app code is licensed separately (GPL-3.0).

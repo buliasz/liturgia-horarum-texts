@@ -1,0 +1,370 @@
+# Office of Readings of Ordinary Time: the second readings taken from the Apostolic Fathers and from
+# other Fathers of the Church in the Ante-Nicene and the Nicene and Post-Nicene Fathers and in the
+# Library of Fathers (the Morals of Gregory the Great, Augustine's Expositions on the Psalms, the Letters
+# of Ambrose), and from other writers (the Imitation of Christ, Catherine of Siena, John of the Cross,
+# Teresa of Jesus, Bernard, Macarius; sources.yaml names the editions).
+#
+# Which passage is read on which day: the index of non-biblical readings of catholic-resources.org
+# (sources.yaml: catholic-resources-office-of-readings). The text: the translation of J. B. Lightfoot and
+# J. R. Harmer, The Apostolic Fathers (1891), as transcribed by the Christian Classics Ethereal Library
+# (sources.yaml: lightfoot-apostolic-fathers). tools/generate_psalter.py adds the readings to
+# seasons/ordinary-week-<n>/day-<d>.md and seasons/ordinary-sunday-<n>/day-0.md.
+#
+# `work` is the label of the work in the transcription (1 Clem, 2 Clem, IgnEph, IgnMagn, IgnTrall,
+# IgnRom, IgnPhld, IgnSmyrn, IgnPol, PolPhil, Did, Barn); `ref` gives chapters and verses as the
+# index does: "c:v-w", "c:v-d:w" and "c-d" (whole chapters), pieces separated by ", " (same chapter)
+# or "; ". In the transcription each verse is a paragraph; in Didache 9-10, where the prayers are
+# set as lines, the generator knows where the verses start. `greeting: true` puts the greeting of the
+# letter (before chapter 1) at the start, as the Liturgy of the Hours does when it reads a letter from
+# its first verse. `from` and `to` start the first verse or end the last at the words given, where the
+# Liturgy of the Hours divides the verses otherwise than the transcription (which joins the verses of
+# Ignatius by sense) or starts and ends inside a verse.
+#
+# Corrected: week 14 Friday 1 Clem 54:1-4 (the index: 55:1-4; the reading ends with "The earth is the
+# Lord's", 54:3). Read as: week 27 Thursday Phld 3:2-5:1 (the index: 3, 2-5; chapter 3 has three
+# verses), week 17 Saturday IgnPol 5:1-8:1, 3 (the index: 5, 1-8, 1.3). The other second readings of
+# the index wait for an open translation.
+
+# The works of the Ante-Nicene and the Nicene and Post-Nicene Fathers and of the other plain texts
+# (tools/patristic.py): `file` the volume of the Christian Classics Ethereal Library or the plain text
+# (of the same library or of Project Gutenberg, `gutenberg: true`), `at` and `until` the headings around
+# the work, `sections` how its sections are numbered, `title` the title of a reading ("From …"),
+# `source` the entry of sources.yaml. A work with `transcription` and `book` in place of `file` is a book
+# of a transcription from the scans of a printed edition: seasons/moralia.yaml (the Morals of Gregory
+# the Great), the verse of Job printed before a section being its first paragraph,
+# seasons/augustine-psalms.yaml (sections of Augustine's Expositions on the Psalms) or
+# seasons/transcriptions.yaml (sections of other works).
+#
+# A reading from such a work gives `work` and `sections` as the Liturgy of the Hours numbers them
+# ("3, 5-7"), or `parts`, a list of works with their sections, when it reads from two chapters. A gap
+# in the numbers starts a new piece (a paragraph of the reading); "5; 6" starts a new piece although
+# the numbers go on, "3; 3" reads two pieces of one section. Where the Liturgy of the Hours abridges
+# a section, `trim` gives, piece by piece, the words where the piece starts and where it ends ([from,
+# to], null for the start or the end of its sections, null instead of the pair for a whole piece);
+# `address` is the reference printed with the reading.
+works:
+  cyprian-lords-prayer:
+    {file: anf05, at: ["Treatise IV.", "On the Lord's Prayer."], until: "Treatise V.", source: ante-nicene-fathers,
+     title: "the treatise On the Lord’s Prayer by Saint Cyprian, bishop and martyr"}
+  cyprian-mortality:
+    {file: anf05, at: ["Treatise VII.", "On the Mortality."], until: "Treatise VIII.", source: ante-nicene-fathers,
+     title: "the treatise On Mortality by Saint Cyprian, bishop and martyr"}
+  irenaeus-3-19:
+    {file: anf01, at: ["Against Heresies: Book III", "Chapter XIX.--Jesus Christ was not a mere man..."],
+     until: "Chapter XX.--God showed himself...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-3-20:
+    {file: anf01, at: ["Against Heresies: Book III", "Chapter XX.--God showed himself..."],
+     until: "Chapter XXI.--A vindication...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-4-6:
+    {file: anf01, at: ["Against Heresies: Book IV", "Chapter VI.--Explanation of the words of Christ..."],
+     until: "Chapter VII.--Recapitulation...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-4-17:
+    {file: anf01, at: ["Against Heresies: Book IV", "Chapter XVII.--Proof that God..."],
+     until: "Chapter XVIII.--Concerning sacrifices...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-4-18:
+    {file: anf01, at: ["Against Heresies: Book IV", "Chapter XVIII.--Concerning sacrifices..."],
+     until: "Chapter XIX.--Earthly things...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  athanasius-heathen:
+    {file: npnf204, at: ["Against the Heathen."], until: "On the Incarnation of the Word.", sections: "§",
+     source: nicene-post-nicene-fathers, title: "the discourse Against the Pagans by Saint Athanasius, bishop"}
+  athanasius-incarnation:
+    {file: npnf204, at: ["On the Incarnation of the Word."], until: "Deposition of Arius.", sections: "§",
+     source: nicene-post-nicene-fathers, title: "the discourse On the Incarnation of the Word by Saint Athanasius, bishop"}
+  athanasius-arians-2:
+    {file: npnf204, at: ["Four Discourses Against the Arians.", "Discourse II."], until: "Discourse III.", unquote: true,
+     source: nicene-post-nicene-fathers, title: "the discourses Against the Arians by Saint Athanasius, bishop"}
+  cyril-lecture-1:
+    {file: npnf207, at: ["FIRST CATECHETICAL LECTURE"], until: "Lecture II.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  cyril-lecture-5:
+    {file: npnf207, at: ["Lecture V."], until: "Lecture VI.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  cyril-lecture-13:
+    {file: npnf207, at: ["Lecture XIII."], until: "Lecture XIV.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  cyril-lecture-18:
+    {file: npnf207, at: ["Lecture XVIII."], until: "Lecture XIX.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  gregory-nazianzen-7:
+    {file: npnf207, at: ["Oration VII."], until: "Oration VIII.", source: nicene-post-nicene-fathers,
+     title: "the funeral oration for his brother Caesarius by Saint Gregory Nazianzen, bishop"}
+  ambrose-mysteries:
+    {file: npnf210, at: ["The Book Concerning the Mysteries."], until: "Two Books Concerning Repentance.", summaries: true,
+     source: nicene-post-nicene-fathers, title: "the treatise On the Mysteries by Saint Ambrose, bishop"}
+  leo-sermon-27:
+    {file: npnf212, at: ["Sermon XXVII."], until: "Sermon XXVIII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Nativity of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-95:
+    {file: npnf212, at: ["Sermon XCV."], until: "Book of Pastoral Rule,", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Beatitudes by Saint Leo the Great, pope"}
+  gregory-pastoral-2-4:
+    {file: npnf212, at: ["Part II.", "Chapter IV."], until: "Chapter V.", first: 1, source: nicene-post-nicene-fathers,
+     title: "the Pastoral Guide of Saint Gregory the Great, pope"}
+  augustine-confessions-1:
+    {file: npnf101, at: ["Book I."], until: "Book II.", source: nicene-post-nicene-fathers,
+     title: "the Confessions of Saint Augustine, bishop"}
+  augustine-confessions-10:
+    {file: npnf101, at: ["Book X."], until: "Book XI.", source: nicene-post-nicene-fathers,
+     title: "the Confessions of Saint Augustine, bishop"}
+  augustine-letter-130:
+    {file: npnf101, at: ["Letter CXXX."], until: "Letter CXXXI.", source: nicene-post-nicene-fathers,
+     title: "a letter to Proba by Saint Augustine, bishop"}
+  augustine-city-10-6:
+    {file: npnf102, at: ["Book X.", "Chapter 6.--Of the True and Perfect Sacrifice."], until: "Chapter 7.--...", first: 1,
+     source: nicene-post-nicene-fathers, title: "The City of God by Saint Augustine, bishop"}
+  augustine-predestination-30:
+    {file: npnf105, at: ["A Treatise on the predestination of the saints,", "Chapter 30 [XV.]--...", "Christ Jesus."],
+     until: "Chapter 31.--...", first: 1, source: nicene-post-nicene-fathers,
+     title: "the treatise On the Predestination of the Saints by Saint Augustine, bishop"}
+  augustine-predestination-31:
+    {file: npnf105, at: ["A Treatise on the predestination of the saints,", "Chapter 31.--..."],
+     until: "Chapter 32 [XVI.]--...", first: 1, source: nicene-post-nicene-fathers,
+     title: "the treatise On the Predestination of the Saints by Saint Augustine, bishop"}
+  augustine-john-26:
+    {file: npnf107, at: ["Tractate XXVI."], until: "Tractate XXVII.", source: nicene-post-nicene-fathers,
+     title: "the treatises on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-35:
+    {file: npnf107, at: ["Tractate XXXV."], until: "Tractate XXXVI.", source: nicene-post-nicene-fathers,
+     title: "the treatises on the Gospel of John by Saint Augustine, bishop"}
+  augustine-1-john-4:
+    {file: npnf107, at: ["Homily IV."], until: "Homily V.", source: nicene-post-nicene-fathers,
+     title: "the treatises on the first letter of John by Saint Augustine, bishop"}
+  augustine-psalm-48:
+    {file: npnf108, at: ["Psalm XLVIII."], until: "Psalm XLIX.", source: nicene-post-nicene-fathers,
+     title: "the discourses on the psalms by Saint Augustine, bishop"}
+  augustine-psalm-96:
+    {file: npnf108, at: ["Psalm XCVI."], until: "Psalm XCVII.", source: nicene-post-nicene-fathers,
+     title: "the discourses on the psalms by Saint Augustine, bishop"}
+  augustine-psalm-127:
+    {file: npnf108, at: ["Psalm CXXVII."], until: "Psalm CXXVIII.", source: nicene-post-nicene-fathers,
+     title: "the discourses on the psalms by Saint Augustine, bishop"}
+  chrysostom-devil-2:
+    {file: npnf109, at: ["Against those who say that demons govern human affairs, and who are...", "Homily II."],
+     until: "Homily III.", source: nicene-post-nicene-fathers,
+     title: "a homily On the Devil as Tempter by Saint John Chrysostom, bishop"}
+  chrysostom-matthew-15:
+    {file: npnf110, at: ["Homily XV."], until: "Homily XVI.", first: 1, source: nicene-post-nicene-fathers,
+     title: "a homily on the Gospel of Matthew by Saint John Chrysostom, bishop"}
+  chrysostom-matthew-33:
+    {file: npnf110, at: ["Homily XXXIII."], until: "Homily XXXIV.", first: 1, source: nicene-post-nicene-fathers,
+     title: "a homily on the Gospel of Matthew by Saint John Chrysostom, bishop"}
+  chrysostom-matthew-50:
+    {file: npnf110, at: ["Homily L."], until: "Homily LI.", first: 1, source: nicene-post-nicene-fathers,
+     title: "a homily on the Gospel of Matthew by Saint John Chrysostom, bishop"}
+  chrysostom-2-corinthians-13:
+    {file: npnf112, unquote: true, at: ["2 Cor. i. 1, 4", "Homily XIII."], until: "Homily XIV.", first: 1, source: nicene-post-nicene-fathers,
+     title: "a homily on the second letter to the Corinthians by Saint John Chrysostom, bishop"}
+  chrysostom-2-corinthians-14:
+    {file: npnf112, unquote: true, at: ["2 Cor. i. 1, 4", "Homily XIV."], until: "Homily XV.", first: 1, source: nicene-post-nicene-fathers,
+     title: "a homily on the second letter to the Corinthians by Saint John Chrysostom, bishop"}
+  vincent-commonitory-23:
+    {file: npnf211, at: ["Vincent of Lérins,", "Chapter XXIII."], until: "Chapter XXIV.", source: nicene-post-nicene-fathers,
+     title: "the first Commonitory of Saint Vincent of Lérins, priest"}
+  origen-john-10:
+    {file: anf09, at: ["Tenth Book.", "the Dry Bones Will Be Made to Live Again."], until: "21.  That the Son Was Raised Up...",
+     first: 1, source: ante-nicene-fathers, title: "the Commentary on the Gospel of John by Origen, priest"}
+  augustine-expositions-32:
+    {transcription: augustine-psalms.yaml, book: psalm-32-exposition-2-sermon-2, source: library-of-the-fathers-expositions,
+     title: "the discourses on the psalms by Saint Augustine, bishop"}
+  imitation-2-1:
+    {file: imitation-benham, gutenberg: true, at: ["THE SECOND BOOK", "CHAPTER I", "Of the inward life"], until: "CHAPTER II",
+     first: 1, source: imitation-of-christ-benham, title: "the Imitation of Christ"}
+  imitation-3-3:
+    {file: imitation-benham, gutenberg: true, at: ["THE THIRD BOOK", "CHAPTER III", "consider them not"], until: "CHAPTER IV",
+     first: 1, source: imitation-of-christ-benham, title: "the Imitation of Christ"}
+  imitation-3-14:
+    {file: imitation-benham, gutenberg: true, at: ["THE THIRD BOOK", "CHAPTER XIV", "lifted up because of our well-doing"],
+     until: "CHAPTER XV", first: 1, source: imitation-of-christ-benham, title: "the Imitation of Christ"}
+  catherine-dialogue-13:
+    {file: catherine-dialog, at: ["How this soul grew by means of the divine response, and how her sorrows"],
+     until: "How God grieves over the Christian people, and particularly over His", first: 1, source: catherine-dialogue-thorold,
+     title: "the Dialogue of Saint Catherine of Siena, virgin"}
+  john-cross-canticle-39:
+    {file: john-cross-canticle, at: ["STANZA XXXIX", "\"The breathing of the air.\""],
+     until: "\"The song of the sweet nightingale.\"", source: john-cross-canticle-lewis,
+     title: "the Spiritual Canticle of Saint John of the Cross, priest"}
+  teresa-way-30:
+    {transcription: transcriptions.yaml, book: teresa-way-30, source: teresa-way-of-perfection-stanbrook,
+     title: "the Way of Perfection by Saint Teresa of Jesus, virgin"}
+  bernard-song-61:
+    {transcription: transcriptions.yaml, book: bernard-song-61, source: bernard-song-of-songs-eales,
+     title: "the sermons of Saint Bernard, abbot, on the Song of Songs"}
+  ambrose-letter-35:
+    {transcription: transcriptions.yaml, book: ambrose-letter-35, source: library-of-the-fathers-ambrose-letters,
+     title: "a letter of Saint Ambrose, bishop"}
+  macarius-homily-28:
+    {transcription: transcriptions.yaml, book: macarius-homily-28, source: macarius-homilies-mason,
+     title: "a homily attributed to Saint Macarius, bishop"}
+  gregory-moralia-1:
+    {transcription: moralia.yaml, book: 1, source: library-of-the-fathers-moralia,
+     title: "the Morals on the Book of Job by Saint Gregory the Great, pope"}
+  gregory-moralia-3:
+    {transcription: moralia.yaml, book: 3, source: library-of-the-fathers-moralia,
+     title: "the Morals on the Book of Job by Saint Gregory the Great, pope"}
+  gregory-moralia-10:
+    {transcription: moralia.yaml, book: 10, source: library-of-the-fathers-moralia,
+     title: "the Morals on the Book of Job by Saint Gregory the Great, pope"}
+  gregory-moralia-23:
+    {transcription: moralia.yaml, book: 23, source: library-of-the-fathers-moralia,
+     title: "the Morals on the Book of Job by Saint Gregory the Great, pope"}
+  gregory-moralia-29:
+    {transcription: moralia.yaml, book: 29, source: library-of-the-fathers-moralia,
+     title: "the Morals on the Book of Job by Saint Gregory the Great, pope"}
+
+office-of-readings:
+  1:
+    1: {work: 1 Clem, ref: "59:2-60:4; 61:3", from: "And we will ask"}
+    3: {work: irenaeus-4-6, sections: "3; 5; 6; 7", address: "4, 6, 3. 5-7", trim: [[null, "for all things are manifested through the Word."], [null, "(now, to believe in Him is to do His will)"], [null, "but the Son the visible of the Father."], ["But the Son, administering all things for the Father", null]]}
+    4: {work: athanasius-heathen, sections: "40; 41; 42", address: "40-42", trim: [["Who then is this, save the Father", "ordered and illumines this Universe."], ["Seeing then all created nature", null], [null, "each severally and all collectively"]]}
+    5: {work: athanasius-heathen, sections: "42-43", address: "42-43", trim: [["there is nothing that is and takes place", null]]}
+    6: {work: 1 Clem, ref: "31-33"}
+  2:
+    0: {work: IgnEph, ref: "2:2-5:2", from: "It is therefore meet"}
+    1: {work: IgnEph, ref: "13:1-18:1", to: "salvation and life eternal."}
+    2: {work: 1 Clem, ref: "49-50"}
+    6: {work: irenaeus-4-18, sections: "1-2; 4; 5", address: "4, 18, 1-2. 4-5", trim: [null, ["For it behoves us to make an oblation", "[the things taken] from His creation."], ["For we offer to Him His own", null]]}
+  3:
+    3: {work: bernard-song-61, sections: "3-5", address: "61, 3-5", trim: [["And where, in truth, is there a firm", "since Thou Thyself hast become my Righteousness."]]}
+  4:
+    0: {work: IgnSmyrn, ref: "1:1-4:1", greeting: true, to: "ye yourselves are so minded."}
+    2: {parts: [{work: irenaeus-3-19, sections: "1, 3"}, {work: irenaeus-3-20, sections: "1"}], address: "3, 19, 1. 3-20, 1", trim: [["For it was for this end that the Word of God was made man", null], ["He therefore, the Son of God, our Lord", null], [null, "transcendent power of God."]]}
+    4: {work: cyril-lecture-13, sections: "1; 3; 3; 6; 23", address: "13, 1. 3. 6. 23", trim: [null, [null, "God made man."], ["if the lamb under Moses", "much rather save?"], ["He gave not up His life by compulsion", null], ["Rejoice not in the Cross in time of peace only", "crucified for thee in Golgotha."]]}
+  5:
+    3: {work: ambrose-letter-35, sections: "4-6; 13", address: "35, 4-6. 13"}
+    5: {work: leo-sermon-27, sections: "2, 6", address: "7 (27), 2. 6", trim: [["And so our Lord Jesus Christ, being at birth", "outsiders enter upon an inheritance."]]}
+  6:
+    2: {work: athanasius-arians-2, sections: "78; 81; 82", address: "2, 78. 81-82", trim: [[null, "The Lord created me for His works"], ["after that in the wisdom of God", null], [null, "daily His delight, rejoicing always before Him"]]}
+    5: {work: augustine-1-john-4, sections: "6", address: "4, 6"}
+  8:
+    0: {work: gregory-moralia-1, sections: "2, 36-37", address: "1, 2. 36", trim: [[null, "against the offences of sinners."], [null, "in the purpose of the heart."]]}
+    1: {work: gregory-moralia-3, sections: "15; 15; 16", address: "3, 15-16", trim: [["When Paul viewed in himself", "there is none else. I form the light, and create darkness; I make peace, and create evil."], ["I form the light, and create darkness. For", "in a humbled state to peace with the Creator."], [null, "shall we not receive evil?"]]}
+    2: {work: augustine-confessions-10, sections: "1-2, 7", address: "10, 1, 1-2, 2; 5, 7"}
+    3: {work: augustine-confessions-10, sections: "37-40", address: "10, 26, 37-29, 40"}
+    4: {work: gregory-moralia-10, sections: "7-8; 10", address: "10, 7-8. 10"}
+    5: {work: gregory-moralia-10, sections: "47; 47; 48; 48", address: "10, 47-48", trim: [[null, "from the applause of man without itself."], ["But we ought to note how thoughtfully", "no virtuous merit is begotten in that mocking."], [null, "what is true to make out fallacious."], ["But on the other hand it is the wisdom of the righteous", "sounds weak to carnal wisdom."]]}
+  9:
+    0: {work: augustine-confessions-1, sections: "1-2, 5", address: "1, 1, 1-2, 2. 5, 5"}
+    3: {work: gregory-moralia-23, sections: "23-24", address: "23, 23-24"}
+    4: {work: gregory-moralia-29, sections: "2; 3; 3; 4; 4; 4; 4", address: "29, 2-4", trim: [["For because the dawn, or day-spring", null], [null, "In many things we offend all."], ["Whence, when Paul was saying again", null], [null, "the perfect warmth of the inward light."], ["Whence also this dawn is well pointed out", "the darkness of the past night."], ["The dawn was busily engaged in reaching its place", "appear before the face of God?"], ["The dawn was hastening to arrive at this place", "and to die is gain."]]}
+  10:
+    0: {work: IgnRom, ref: "1:1-2:2", greeting: true}
+    1: {work: IgnRom, ref: "3:1-5:3"}
+    2: {work: IgnRom, ref: "6:1-9:3"}
+  11:
+    0: {work: cyprian-lords-prayer, sections: "4-6", address: "4-6"}
+    1: {work: cyprian-lords-prayer, sections: "8-9", address: "8-9"}
+    2: {work: cyprian-lords-prayer, sections: "11-12", address: "11-12"}
+    3: {work: cyprian-lords-prayer, sections: "13; 14; 15", address: "13-15", trim: [[null, "greater than its honours and its kingdom."], [null, "but as Thou wilt.\""]]}
+    4: {work: cyprian-lords-prayer, sections: "18, 22", address: "18. 22"}
+    5: {work: cyprian-lords-prayer, sections: "23-24", address: "23-24"}
+    6: {work: cyprian-lords-prayer, sections: "28-30", address: "28-30"}
+  13:
+    3: {work: teresa-way-30, sections: "1; 3; 4", address: "30, 1-5", trim: [null, [null, "strive to please Him Who can give it to us."], null]}
+    5: {parts: [{work: augustine-predestination-30, sections: "1"}, {work: augustine-predestination-31, sections: "1"}], address: "15, 30-31", trim: [[null, "began to be the only Son of God?"], [null, "those merits which preceded our manifold regeneration."]]}
+    6: {work: cyril-lecture-1, sections: "2; 3; 5; 5; 6", address: "1, 2-3. 5-6", trim: [null, [null, "searcheth hearts and reins"], [null, "receive the heavenly treasure."], ["Cleanse thy vessel", null], [null, "him that hath sinned against thee."]]}
+  14:
+    1: {work: 1 Clem, ref: "46:2-47:4; 48:1-6"}
+    2: {work: augustine-expositions-32, sections: "29; 29; 29", address: "Ps 32 (33), 29", trim: [[null, "he willeth to be understood none but Christians."], ["Again he saith, But why dost thou judge", "under one Head, we ought to be."], ["Brethren, we adjure you", "the marrow of your charity unto God."]]}
+    3: {work: Did, ref: "9:1-10:6; 14:1-3"}
+    5: {work: 1 Clem, ref: "50:1-51:3; 54:1-4"}
+    6: {work: augustine-psalm-127, sections: "2", address: "Ps 126 (127), 2"}
+  15:
+    0: {work: ambrose-mysteries, sections: "1-7", address: "1-7"}
+    1: {work: ambrose-mysteries, sections: "8-11", address: "8-11"}
+    2: {work: ambrose-mysteries, sections: "12-16, 19", address: "12-16. 19"}
+    3: {work: ambrose-mysteries, sections: "19-21, 24, 26-28", address: "19-21. 24. 26-28"}
+    4: {work: ambrose-mysteries, sections: "29-30, 34-35, 37, 42", address: "29-30. 34-35. 37. 42"}
+    5: {work: ambrose-mysteries, sections: "43, 47-49", address: "43. 47-49"}
+    6: {work: ambrose-mysteries, sections: "52-54, 58", address: "52-54. 58"}
+  16:
+    0: {work: IgnMagn, ref: "1:1-5:2", greeting: true}
+    1: {work: IgnMagn, ref: "6:1-9:2"}
+    2: {work: IgnMagn, ref: "10:1-15:1"}
+    3: {work: imitation-2-1, sections: "1-2; 3; 4; 5-6", address: "2, 1, 1-6", trim: [["Turn thee with all thine heart", "so that thou hast no need to trust in men"], ["Put thy whole trust in God", null], ["Let thy contemplation be on the Most High", "dwell willingly in His sacred wounds."], ["Sustain thyself with Christ", "maketh a man to despise himself."]]}
+    5: {work: augustine-confessions-10, sections: "68-70", address: "10, 43, 68-70"}
+    6: {work: chrysostom-2-corinthians-13, sections: "1", address: "13, 1-2", trim: [["\"Our heart is enlarged.\" For as that", "your mourning, your zeal.\""]]}
+  17:
+    0: {work: chrysostom-2-corinthians-14, sections: "1; 1; 2", address: "14, 1-2", trim: [["Again he raiseth the discourse about love", "desireth his love."], ["\"For I have said before,\" he adds", "but we do not thus."], ["\"I am filled with comfort.\" What comfort?", "suffered us not to feel the sense of them."]]}
+    3: {work: cyril-lecture-18, sections: "23-25", address: "18, 23-25"}
+    4: {work: cyril-lecture-18, sections: "26; 27; 28-29", address: "18, 26-29", trim: [["For this is the peculiar name", null], [null, "hath made her border peace"], [null, "promised without fail to us men also."]]}
+    5: {work: IgnPol, ref: "1:1-4:3", greeting: true}
+    6: {work: IgnPol, ref: "5:1-8:1, 3"}
+  18:
+    0: {work: Barn, ref: "1:1-8; 2:1-5"}
+    1: {work: Barn, ref: "2:6-10; 3:1, 3; 4:10-14"}
+    2: {work: Barn, ref: "5:1-8; 6:11-16"}
+    3: {work: Barn, ref: "19:1-3, 5-7, 8-12"}
+    5: {work: john-cross-canticle-39, sections: "2; 3-8", address: "A 38 (B 39)", trim: [["the soul united with God and transformed in Him", null], ["This, in my opinion, is what St. Paul", "deaf to so clear a voice"]]}
+    6: {work: irenaeus-4-17, sections: "4-6", address: "4, 17, 4-6"}
+  19:
+    0: {work: catherine-dialogue-13, sections: "1; 1; 1", address: "4, 13", trim: [["My Lord, turn the eyes of Your mercy", "if You pardon so many creatures"], ["For what is it to me if I have life", "to create man in Your image and similitude"], ["What reason had You for creating man", "that You do mercy to Your creatures."]]}
+    3: {work: augustine-psalm-48, sections: "7", address: "Ps 47 (48), 7"}
+  20:
+    0: {work: chrysostom-matthew-15, sections: "10-11", address: "15, 6. 7", trim: [["\"Ye are the salt of the earth.\" Implying", "contending in the midst of the amphitheatre of the world."]]}
+    1: {work: gregory-moralia-3, sections: "39-40", address: "3, 39-40", trim: [["Holy men, when fastened upon", "the salves of saving health to others."]]}
+  21:
+    2: {work: chrysostom-devil-2, sections: "6", address: "2, 6"}
+    6: {work: chrysostom-matthew-50, sections: "4-5", address: "50, 3-4", trim: [["Wouldest thou do honor to Christ", "he is more properly a temple than the other."]]}
+  22:
+    1: {work: imitation-3-3, sections: "1-3; 4-5", address: "3, 3", trim: [[null, "serveth the world and its rulers?"], ["Be thou ashamed therefore, slothful", null]]}
+    2: {work: imitation-3-14, sections: "1-2; 3; 4", address: "3, 14", trim: [null, ["All vain-glory is swallowed up", null], null]}
+    3: {work: origen-john-10, sections: "1; 1", address: "10, 20", trim: [[null, "answers, \"Destroy this temple, and in three days I will raise it up.\""], ["Now, both of these two things", "\"We rose with Him,\""]]}
+    4: {work: leo-sermon-95, sections: "1-2", address: "95, 1-2", trim: [[null, "by the smallness of their means."]]}
+    5: {work: leo-sermon-95, sections: "2-3", address: "95, 2-3", trim: [["Yet it cannot be doubted that this possession", null]]}
+    6: {work: leo-sermon-95, sections: "4-6", address: "95, 4-6", trim: [[null, "what was a burden become an honour"]]}
+  23:
+    0: {work: leo-sermon-95, sections: "6-8", address: "95, 6-8"}
+    1: {work: leo-sermon-95, sections: "8-9", address: "95, 8-9"}
+    6: {work: athanasius-incarnation, sections: "10", address: "10", trim: [["much more did God the Word of the all-good Father", "and bestowed it upon us."]]}
+  26:
+    0: {work: PolPhil, ref: "1:1-2:3", greeting: true}
+    1: {work: PolPhil, ref: "3:1-5:2"}
+    2: {work: PolPhil, ref: "6:1-8:2"}
+    3: {work: PolPhil, ref: "9:1-11:4"}
+    4: {work: PolPhil, ref: "12:1-14:1"}
+  27:
+    0: {work: gregory-pastoral-2-4, sections: "1", address: "2, 4", trim: [["The ruler should be discreet in keeping silence", "He himself at once makes eloquent."]]}
+    2: {work: IgnTrall, ref: "1:1-3:2; 4:1-2; 6:1; 7:1-8:1", greeting: true, to: "snares of the devil."}
+    3: {work: IgnTrall, ref: "8:1-9:2; 11:1-13:3", from: "Do ye therefore arm"}
+    4: {work: IgnPhld, ref: "1:1-2:1; 3:2-5:1", greeting: true}
+    5: {work: vincent-commonitory-23, sections: "54-57", address: "23", trim: [["Shall there, then, be no progress", "the nature of each kind must remain the same."]]}
+  28:
+    4: {work: augustine-john-26, sections: "4; 5-6", address: "26, 4-6", trim: [[null, "he knows not what I say."], ["Thou holdest out a green twig", null]]}
+    5: {work: augustine-city-10-6, sections: "1", address: "10, 6"}
+  29:
+    0: {work: augustine-letter-130, sections: "15, 17-18", address: "130, 8, 15. 17-9, 18", trim: [[null, "what things we have need of before we ask Him.\""], [null, "which no life can be but that which is eternal\"?"]]}
+    1: {work: augustine-letter-130, sections: "18-20", address: "130, 9, 18-10, 20", trim: [["This, therefore, let us desire continually", null]]}
+    2: {work: augustine-letter-130, sections: "21-22", address: "130, 11, 21-12, 22", trim: [[null, "to pray in no other way than spiritually."]]}
+    3: {work: augustine-letter-130, sections: "22; 23; 24", address: "130, 12, 22-13, 24", trim: [["For example, when one prays", null], [null, "more immediate or more remote relationship."], [null, "by studying the Lord's Prayer."]]}
+    4: {work: augustine-letter-130, sections: "25-26; 26", address: "130, 14, 25-26", trim: [[null, "for so His strength is perfected in our weakness."], ["These things are written to prevent any one", null]]}
+    5: {work: augustine-letter-130, sections: "27-28", address: "130, 14, 27-15, 28"}
+  30:
+    0: {work: 1 Clem, ref: "19:2-20:12"}
+    1: {work: 1 Clem, ref: "21:1-22:5; 23:1-2"}
+    2: {work: 1 Clem, ref: "24:1-5; 27:1-29:1"}
+    3: {work: 1 Clem, ref: "30:3-4; 34:2-35:5", from: "Let us clothe ourselves"}
+    4: {work: athanasius-arians-2, sections: "78-79", address: "2, 78-79", trim: [["Such an impress then of Wisdom", "the firmament sheweth His handywork"]]}
+  31:
+    3: {work: cyril-lecture-5, sections: "10-11", address: "5, 10-11"}
+    4: {work: cyril-lecture-5, sections: "12-13", address: "5, 12-13"}
+    5: {work: gregory-nazianzen-7, sections: "23-24", address: "7, 23-24"}
+  32:
+    0: {work: 2 Clem, ref: "1:1-2:7"}
+    1: {work: 2 Clem, ref: "3:1-4:5; 7:1-6"}
+    2: {work: 2 Clem, ref: "8:1-9:11"}
+    3: {work: 2 Clem, ref: "10:1-12:1; 13:1"}
+    4: {work: 2 Clem, ref: "13:2-14:5"}
+    5: {work: 2 Clem, ref: "15:1-17:2"}
+    6: {work: 2 Clem, ref: "18:1-20:5"}
+  33:
+    0: {work: augustine-psalm-96, sections: "14-15", address: "Ps 95 (96), 14. 15"}
+  34:
+    2: {work: augustine-john-35, sections: "8-9", address: "35, 8-9"}
+    3: {work: macarius-homily-28, sections: "1-3", address: "28"}
+    4: {work: chrysostom-matthew-33, sections: "1; 3", address: "33, 1. 2", trim: [["For so long as we are sheep", null], ["Now His meaning is like this", "fierceness is not quenched by fierceness, but by gentleness."]]}
+    5: {work: cyprian-mortality, sections: "18, 24, 26", address: "18. 24. 26"}

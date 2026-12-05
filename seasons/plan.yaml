@@ -1,0 +1,301 @@
+# Office of Readings of Ordinary Time: the biblical (first) reading of each day, one-year cycle.
+#
+# Source: the index of biblical readings of the Office of Readings of catholic-resources.org
+# (sources.yaml: catholic-resources-office-of-readings), https://catholic-resources.org/LoH/OfficeOfReadings-Biblical.html.
+# The plan records facts only (book, chapter and verse numbers); tools/generate_psalter.py turns it
+# into seasons/ordinary-week-<n>/day-<d>.md and seasons/ordinary-sunday-<n>/day-0.md with the text of
+# the World English Bible (Catholic). The responsories are not available in an open edition yet.
+#
+# Weeks 1-34, weekday 0 Sunday … 6 Saturday. Not here: the Sunday of week 1 (the Baptism of the Lord)
+# and of week 34 (Christ the King), which are celebrations of their own.
+#
+# References use the Hebrew chapter and verse numbers in the books of the Hebrew Bible, as the index
+# does (Hos 2:4 is "Contend with your mother"); the generator converts them to the English numbers of
+# WEBC. `webc` gives the WEBC verses directly where WEBC numbers a book differently (the Greek Esther
+# and Daniel). WEBC's Esther is the Greek text, with the additions in the chapters: Est 3:13 is read
+# without the king's letter that WEBC adds to the verse (Addition B); Est 5:1-2 are read in the Greek
+# form, the only one in WEBC (Addition D). Sirach, Haggai 2 and 2 Maccabees 12 follow the numbering of WEBC, which differs
+# from the index there (the index numbers these as the New American Bible does): Sir 1:1-20 (index
+# 1:1-18), 24:1-23 (24:1-22), 43:13-33 (43:13-35), 44:16 (44:16a), Hag 1:1-2:9 and 2:10-23 (1:1-2:10,
+# 2:11-24), 2 Macc 12:32-45 (12:32-46). Letters (12b) are parts of a verse: in poetry its lines, in
+# prose the text up to or from the phrase given in `parts`. Eccl 2:12 and Hab 2:4 are read whole (the
+# index: 2:12b, 2:4a, parts that follow the verse order of the New American Bible).
+#
+# Corrected after a comparison with another edition and with the readings of the neighbouring days:
+# the index puts 2 Sam 15:7-14, 24-30; 16:5-13 on Friday of week 12 and moves the readings from there
+# to Sunday of week 14 one day later; here they are in order (week 12 Friday 1 Sam 25, … week 14
+# Monday 2 Sam 15). Also: week 5 Wednesday Gal 3:15-4:7 (the index: 4:17), week 7 Saturday Eccl
+# 11:7-12:14 (12:4), week 10 Friday Josh 10:1-14 (10:1-4), week 16 Tuesday 2 Cor 2:12-3:6 (3:16),
+# week 22 Friday Jer 30:18-31:9 (31:19), week 24 Thursday Ezek 12:1-16 (12:1-6).
+
+office-of-readings:
+  1:
+    1: "Sir 1:1-20"
+    2: "Sir 11:12-28"
+    3: "Sir 24:1-23"
+    4: "Sir 42:15-43:12"
+    5: "Sir 43:13-33"
+    6: "Sir 44:1-2, 16-45:5"
+  2:
+    0: "Deut 1:1, 6-18"
+    1: "Deut 4:1-8, 32-40"
+    2: "Deut 6:4-25"
+    3: "Deut 7:6-14; 8:1-6"
+    4: "Deut 9:7-21, 25-29"
+    5: "Deut 10:12-11:9, 26-28"
+    6: "Deut 16:1-17"
+  3:
+    0: "Deut 18:1-22"
+    1: "Deut 24:1-25:4"
+    2: "Deut 26:1-19"
+    3: "Deut 29:1-5, 9-28"
+    4: "Deut 30:1-20"
+    5: "Deut 31:1-15, 23"
+    6: "Deut 32:48-52; 34:1-12"
+  4:
+    0: "1 Thess 1:1-2:12"
+    1: "1 Thess 2:13-3:13"
+    2: "1 Thess 4:1-18"
+    3: "1 Thess 5:1-28"
+    4: "2 Thess 1:1-12"
+    5: "2 Thess 2:1-17"
+    6: "2 Thess 3:1-18"
+  5:
+    0: "Gal 1:1-12"
+    1: "Gal 1:13-2:10"
+    2: "Gal 2:11-3:14"
+    3: "Gal 3:15-4:7"
+    4: "Gal 4:8-31"
+    5: "Gal 5:1-25"
+    6: "Gal 5:25-6:18"
+  6:
+    0: "Prov 1:1-7, 20-33"
+    1: "Prov 3:1-20"
+    2: "Prov 8:1-5, 12-36"
+    3: "Prov 9:1-18"
+    4: "Prov 10:6-32"
+    5: "Prov 15:8-9, 16-17, 25-26, 29, 33; 16:1-9; 17:5"
+    6: "Prov 31:10-31"
+  7:
+    0: "Eccl 1:1-18"
+    1: "Eccl 2:1-3, 12-26"
+    2: "Eccl 3:1-22"
+    3: "Eccl 5:9-6:8"
+    4: "Eccl 6:12-7:28"
+    5: "Eccl 8:5-9:10"
+    6: "Eccl 11:7-12:14"
+  8:
+    0: "Job 1:1-22"
+    1: "Job 2:1-13"
+    2: "Job 3:1-26"
+    3: "Job 7:1-21"
+    4: "Job 11:1-20"
+    5: "Job 12:1-25"
+    6: "Job 13:13-14:6"
+  9:
+    0: "Job 28:1-28"
+    1: "Job 29:1-10; 30:1, 9-23"
+    2: "Job 31:1-8, 13-23, 35-37"
+    3: "Job 32:1-6; 33:1-22"
+    4: "Job 38:1-30"
+    5: "Job 40:1-14; 42:1-6"
+    6: "Job 42:7-17"
+  10:
+    0: "Sir 46:1-10"
+    1: "Josh 1:1-18"
+    2: "Josh 2:1-24"
+    3: "Josh 3:1-17; 4:14-19; 5:10-12"
+    4: "Josh 5:13-6:21"
+    5: "Josh 10:1-14"
+    6: "Josh 24:1-7, 13-28"
+  11:
+    0: "Judg 2:6-3:4"
+    1: "Judg 4:1-24"
+    2: {ref: "Judg 6:1-6, 11-24a", parts: {"6:24a": "“The LORD is Peace.”"}}
+    3: {ref: "Judg 6:33-40; 7:1-8, 16-22a", parts: {"7:22a": "against all the army;"}}
+    4: "Judg 8:22-23, 30-32; 9:1-15, 19-20"
+    5: "Judg 13:1-25"
+    6: "Judg 16:4-6, 16-31"
+  12:
+    0: "1 Sam 16:1-13"
+    1: "1 Sam 17:1-10, 32, 38-51"
+    2: "1 Sam 17:57-18:9, 20-30"
+    3: "1 Sam 19:8-10; 20:1-17"
+    4: "1 Sam 21:2-10; 22:1-5"
+    5: "1 Sam 25:14-24, 28-39"
+    6: "1 Sam 26:5-25"
+  13:
+    0: "1 Sam 28:3-25"
+    1: ["1 Sam 31:1-4", "2 Sam 1:1-16"]
+    2: "2 Sam 2:1-11; 3:1-5"
+    3: "2 Sam 4:2-5:7"
+    4: "2 Sam 6:1-23"
+    5: "2 Sam 7:1-25"
+    6: "2 Sam 11:1-17, 26-27"
+  14:
+    0: "2 Sam 12:1-25"
+    1: "2 Sam 15:7-14, 24-30; 16:5-13"
+    2: "2 Sam 18:6-17, 24-19:5"
+    3: {ref: "2 Sam 24:1-4, 10-18, 24b-25", parts: {"24:24b": "So David bought"}}
+    4: "1 Chr 22:5-19"
+    5: "1 Kgs 1:11-35; 2:10-12"
+    6: "Sir 47:12-25"
+  15:
+    0: "1 Kgs 16:29-17:16"
+    1: {ref: "1 Kgs 18:16b-40", parts: {"18:16b": "and Ahab went to meet Elijah"}}
+    2: {ref: "1 Kgs 19:1-9a, 11-21", parts: {"19:9a": "and camped there;"}}
+    3: "1 Kgs 21:1-21, 27-29"
+    4: "1 Kgs 22:1-9, 15-23, 29, 34-38"
+    5: "2 Chr 20:1-9, 13-24"
+    6: "2 Kgs 2:1-15"
+  16:
+    0: "2 Cor 1:1-14"
+    1: "2 Cor 1:15-2:11"
+    2: "2 Cor 2:12-3:6"
+    3: "2 Cor 3:7-4:4"
+    4: "2 Cor 4:5-18"
+    5: "2 Cor 5:1-21"
+    6: "2 Cor 6:1-7:1"
+  17:
+    0: "2 Cor 7:2-16"
+    1: "2 Cor 8:1-24"
+    2: "2 Cor 9:1-15"
+    3: "2 Cor 10:1-11:6"
+    4: "2 Cor 11:7-29"
+    5: "2 Cor 11:30-12:12"
+    6: "2 Cor 12:14-13:13"
+  18:
+    0: "Amos 1:1-2:3"
+    1: "Amos 2:4-16"
+    2: "Amos 7:1-17"
+    3: "Amos 9:1-15"
+    4: "Hos 1:1-9; 3:1-5"
+    5: "Hos 2:4a, 10-25"
+    6: "Hos 6:1-7:2"
+  19:
+    0: "Hos 11:1-11"
+    1: "Hos 14:2-10"
+    2: "Mic 3:1-12"
+    3: "Mic 4:1-7"
+    4: "Mic 4:14-5:7"
+    5: "Mic 6:1-15"
+    6: "Mic 7:7-20"
+  20:
+    0: "Isa 6:1-13"
+    1: "Isa 3:1-15"
+    2: "Isa 7:1-17"
+    3: "Isa 9:7-10:4"
+    4: "Isa 11:1-16"
+    5: "Isa 30:1-18"
+    6: "Isa 37:21-35"
+  21:
+    0: "Zeph 1:1-7, 14-2:3"
+    1: "Zeph 3:8-20"
+    2: "Jer 1:1-19"
+    3: "Jer 2:1-13, 20-25"
+    4: "Jer 3:1-5, 19-4:4"
+    5: "Jer 4:5-8, 13-28"
+    6: "Jer 7:1-20"
+  22:
+    0: "Jer 11:18-20; 12:1-13"
+    1: "Jer 19:1-5, 10-20:6"
+    2: "Jer 20:7-18"
+    3: "Jer 26:1-15"
+    4: "Jer 29:1-14"
+    5: "Jer 30:18-31:9"
+    6: "Jer 31:15-22, 27-34"
+  23:
+    0: "Jer 37:21; 38:14-28"
+    1: "Jer 42:1-16; 43:4-7"
+    2: "Hab 1:1-2:4"
+    3: "Hab 2:5-20"
+    4: "Lam 1:1-12, 18-20"
+    5: "Lam 3:1-33"
+    6: "Lam 5:1-22"
+  24:
+    0: "Ezek 1:3-13, 22-28"
+    1: "Ezek 2:8-3:11, 17-21"
+    2: "Ezek 8:1-6, 16-9:11"
+    3: "Ezek 10:18-22; 11:14-25"
+    4: "Ezek 12:1-16"
+    5: {ref: "Ezek 16:3, 5b-7a, 8-15, 35, 37a, 40-43, 59-63", parts: {"16:5b": "but you were cast out", "16:7a": "you attained to excellent beauty.", "16:37a": "with all those whom you have hated."}}
+    6: "Ezek 18:1-13, 20-32"
+  25:
+    0: "Ezek 24:15-27"
+    1: "Ezek 34:1-6, 11-16, 23-31"
+    2: "Ezek 36:16-36"
+    3: "Ezek 37:1-14"
+    4: "Ezek 37:15-28"
+    5: "Ezek 40:1-4; 43:1-12; 44:6-9"
+    6: "Ezek 47:1-12"
+  26:
+    0: "Phil 1:1-11"
+    1: "Phil 1:12-26"
+    2: "Phil 1:27-2:11"
+    3: "Phil 2:12-30"
+    4: "Phil 3:1-16"
+    5: "Phil 3:17-4:9"
+    6: "Phil 4:10-23"
+  27:
+    0: "1 Tim 1:1-20"
+    1: "1 Tim 2:1-15"
+    2: "1 Tim 3:1-16"
+    3: "1 Tim 4:1-5:2"
+    4: "1 Tim 5:3-25"
+    5: "1 Tim 6:1-10"
+    6: "1 Tim 6:11-21"
+  28:
+    0: "Hag 1:1-2:9"
+    1: "Hag 2:10-23"
+    2: "Zech 1:1-2:4"
+    3: "Zech 3:1-4:14"
+    4: "Zech 8:1-17, 20-23"
+    5: "Mal 1:1-14; 2:13-16"
+    6: "Mal 3:1-24"
+  29:
+    0: "Est 1:1-3, 9, 13, 15-16, 19; 2:5-10, 16-17"
+    1: {ref: "Est 3:1-15", webc: "ESG 3:1-13a, 14-15", parts: {"3:13a": "to plunder their goods."}}
+    2: "Est 4:1-16"
+    3: {ref: Est 14:1-19, webc: "ESG 4:29-47"}
+    4: "Est 5:1-5; 7:1-10"
+    5: "Bar 1:14-2:5; 3:1-8"
+    6: "Bar 3:9-15, 24-4:4"
+  30:
+    0: "Wis 1:1-15"
+    1: "Wis 1:16-2:1a, 10-24"
+    2: "Wis 3:1-19"
+    3: "Wis 6:1-25"
+    4: "Wis 7:15-30"
+    5: "Wis 8:1-21b"
+    6: "Wis 11:20b-12:2, 11b-19"
+  31:
+    0: "1 Macc 1:1-24"
+    1: "1 Macc 1:43-63"
+    2: "1 Macc 2:1, 15-28, 42-50, 65-70"
+    3: "1 Macc 3:1-26"
+    4: "1 Macc 4:36-59"
+    5: "2 Macc 12:32-45"
+    6: "1 Macc 9:1-22"
+  32:
+    0: "Dan 1:1-21"
+    1: "Dan 2:26-47"
+    2: "Dan 3:8-12, 19-24, 91-97"
+    3: {ref: "Dan 5:1-2, 5-9, 13-17, 25-6:1", webc: "DAG 5:1-2, 5-9, 13-17, 25-31"}
+    4: "Dan 9:1-4a, 18-27"
+    5: "Dan 10:1-21"
+    6: "Dan 12:1-13"
+  33:
+    0: "Joel 2:21-3:5"
+    1: "Joel 4:1-3, 9-21"
+    2: "Zech 9:1-10:2"
+    3: "Zech 10:3-11:3"
+    4: "Zech 11:4-12:8"
+    5: {ref: "Zech 12:9-12a; 13:1-9", parts: {"12:12a": "every family apart;"}}
+    6: "Zech 14:1-21"
+  34:
+    1: "2 Pet 1:1-11"
+    2: "2 Pet 1:12-21"
+    3: "2 Pet 2:1-9"
+    4: "2 Pet 2:9-22"
+    5: "2 Pet 3:1-18"
+    6: "Jude 1-8, 12-13, 17-25"

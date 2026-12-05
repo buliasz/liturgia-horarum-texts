@@ -1,0 +1,207 @@
+# Second readings of the Office of Readings (seasons/fathers.yaml) found in no plain-text edition with
+# a free licence, transcribed from the scans of the printed books (the sources of sources.yaml named
+# with each work below). Only the numbered sections read in the Liturgy of the Hours are transcribed;
+# `partial: true` marks a section transcribed only as far as the reading goes.
+#
+# By work, then by section; `text` is the section, its paragraphs separated by an empty line. The
+# words, the spelling and the punctuation are those of the print; the italics of the print are not
+# marked, and a word divided at the end of a line is joined. The numbers of the footnotes, the
+# references to Scripture (in the margin or in brackets in the text) and the Latin words that the
+# translator adds in brackets are left out.
+
+# Saint Teresa of Jesus, The Way of Perfection, translated by the Benedictines of Stanbrook, revised
+# with notes and an introduction by Benedict Zimmerman (London: Thomas Baker, 1919), chapter XXX
+# (sources.yaml: teresa-way-of-perfection-stanbrook).
+teresa-way-30:
+  1:
+    text: >-
+      Is there any one, however uncultured, who would not consider beforehand how to address a
+      person of high rank of whom it was necessary to ask a favour? would not one be careful to
+      gratify him, to avoid offending him, and to think over what one meant to petition for, and
+      what use could be made of it, especially if the request were an important one, such as the
+      good Jesus tells us to beg for? I think this point deserves serious consideration. Couldst
+      Thou not, O my Lord! have included everything in one phrase, saying: 'Give us, Father,
+      whatever we need'? For, as God knows all things, further words seem useless. O eternal
+      Wisdom! This alone would have sufficed between Thee and Thy Father. Thus didst Thou address
+      Him in the garden: Thou didst show Him Thy will and Thy dread, and didst submit Thyself to
+      Him. But Thou knowest, O my God, that we are not as resigned as Thou wert to the will of Thy
+      Father—there was need to name each thing we pray for, that we might decide whether it was
+      what we wanted; if not, we would not ask it of Thee. Having free-will, we should not receive
+      God's gift unless we had first chosen it, although it might be best for us—for we never
+      think we are rich unless we see the money in our hands.
+  3:
+    text: >-
+      The good Jesus bids us say these words which ask that this kingdom may come in us—'Hallowed
+      be Thy name; Thy kingdom come.' How great is the wisdom of our Master and our Spouse! It is
+      well that we should all learn what we ask for when praying for this kingdom. His Majesty knew
+      that, unless He enabled us to do so by giving us His kingdom here on earth, our natural
+      defects would render us unfit either to hallow, praise, magnify, glorify, or extol the holy
+      name of the eternal Father. The good Jesus therefore placed the two petitions close together.
+      I will tell you what I understand about the matter, that you may realise what you are
+      praying for, how eager we should be to gain it, and how we should strive to please Him Who
+      can give it to us. If this subject does not please you, meditate on some other: God permits
+      you to do so as long as you submit in all things to the teaching of the Church, as I always
+      do myself. I will not give you this book until it has been read by competent judges: if it
+      contains errors, they come from ignorance and not from malice.
+  4:
+    text: >-
+      Among the many other joys, the principal happiness of heaven appears to me to consist in a
+      disregard of all earthly things and in a peace and glory that dwell in a soul which rejoices
+      in the bliss of its companions. It lives in perfect peace and feels supreme satisfaction in
+      seeing that all those around it honour and praise God and bless His name, and in knowing
+      that they never offend Him. In heaven every one loves Him; the soul cares for nothing but
+      loving Him: it cannot cease to do so because it knows Him as He is. If only we really knew
+      Him we should do the same in this world, although not so constantly and so perfectly as in
+      heaven; yet very differently from what we do now.
+
+# Saint Bernard, Cantica Canticorum: Eighty-six Sermons on the Song of Solomon, translated by Samuel J.
+# Eales (Life and Works of Saint Bernard, volume IV; London: John Hodges, 1896), sermon LXI
+# (sources.yaml: bernard-song-of-songs-eales).
+bernard-song-61:
+  3:
+    text: >-
+      Another writer has thus expounded this passage, interpreting the clefts of the rock of the
+      wounds of Christ. And rightly so, for that rock was Christ. Precious are those clefts [to
+      us], for they establish the faith of the Resurrection and the Divinity of Christ. My Lord and
+      My God, said an Apostle. Whence came that assured conviction, if not from the clefts of the
+      Rock? In these the sparrow hath found an house, and the turtle a nest for herself, where she
+      may lay her young; in these the dove finds safety, and regards without fear the hawk that
+      flies around. And therefore He says, My dove that art in the clefts of the rock. While the
+      dove replies: He hath exalted me upon a rock, and again, He hath set my feet upon a rock. The
+      man who is wise builds his house upon a rock, because there he need fear neither the force
+      of the winds, nor the beating of the waves. What good does he not find upon that rock? Raised
+      upon it, I stand firmly, and am safe. I am safe from the enemy; I am strong against accident;
+      and all because I am lifted above the earth; for everything that is earthly is uncertain and
+      perishable. Our conversation is in heaven, whence we need not fear ever to fall, nor ever to
+      be cast down. Our rock, then, is in heaven; in it is strength, and on it security. Is it not
+      said that the rock is a refuge for the conies? And where, in truth, is there a firm and safe
+      refuge for us who are weak, except in the Wounds of our Saviour? There I dwell with safety
+      so much the greater, as He is so powerful to save. The world rages around me, the body weighs
+      upon me, the devil lays snares for me; but I do not fall, for I am founded upon a firm Rock.
+      Perhaps I have committed some great sin, my conscience is troubled, but I do not despair,
+      because I remember the Wounds of my Lord; for He was wounded for our iniquities. What sin is
+      there so deadly that it may not be remitted through the Death of Christ? If, then, I keep in
+      remembrance a remedy so powerful and efficacious, I cannot be terrified by any disease,
+      however virulent it be.
+  4:
+    text: >-
+      Thus it plainly appears how greatly that man erred who said, My iniquity is greater than I
+      can bear. Except that he was not among the members of Christ, nor did the merits of Christ
+      pertain to him, so that he could have a dependence upon them, or say, as a member asserting
+      an interest in that which belongs to His Head, that they were His. But as for me, that which
+      is wanting in myself I claim with undoubting confidence in the Heart of the Lord, from which
+      all mercy flows; nor is it without clefts through which that mercy flows forth. For [the
+      soldiers] pierced His Hands, and His Feet, and His Side they pierced with a lance; and by
+      these openings it is permitted to me to suck honey from the rock, and oil from the hardest
+      crag; that is to say, to taste and see how sweet the Lord is. He was meditating thoughts of
+      peace, and I knew it not; for who hath known the mind of the Lord; or who hath been His
+      counsellor? But the nails wherewith He was pierced have become for me, as it were, master
+      keys, to open for me the treasury of the Lord's Will. How can I do otherwise than see with
+      clear vision through a cleft so broad? The nails cry aloud, and the wounds cry aloud, that
+      God was in Christ, reconciling the world unto Himself. The sword passed through His soul,
+      and came near to His Heart, that He might so learn to have a fellow feeling with our
+      infirmities. Through the clefts of His Body the secret of His Heart is laid open, and that
+      great mystery of goodness, the lovingkindness and mercy of our God, in which the Dayspring
+      from on high hath visited us, is manifested to our thankful gaze. How can the Lord's wounds
+      do other than exhibit His lovingkindness? and how has it ever shone forth more wondrously,
+      O Lord, sweet and gentle, and of great mercy, than in the cruel wounds which Thou didst
+      endure for our sake? There is no greater proof of compassion and mercy than this, that one
+      should lay down his life for those who were destined and condemned to death.
+  5:
+    partial: true
+    text: >-
+      The pitying mercy of the Lord is, then, all my merit. I am not altogether destitute of
+      merits, as long as He deigns to have compassion upon me; and they will be increased just in
+      proportion to the greatness of His mercy. What if I feel myself guilty of many offences?
+      Where sin abounded, grace did much more abound. And if the mercy of the Lord is from
+      everlasting to everlasting, I also will sing of the mercies of the Lord for ever. Shall it be
+      my own righteousness that I celebrate? Nay, O Lord; I will make mention of Thy
+      righteousness, even of Thine only. For that is mine also, since Thou Thyself hast become my
+      Righteousness.
+
+# Saint Ambrose, The Letters of S. Ambrose, Bishop of Milan, translated with notes and indices,
+# revised by H. Walford (A Library of Fathers of the Holy Catholic Church; Oxford: James Parker,
+# 1881), letter XXXV, to Horontianus (sources.yaml: library-of-the-fathers-ambrose-letters).
+ambrose-letter-35:
+  4:
+    text: >-
+      He who through the Spirit, says S. Paul, mortifies the deeds of the body shall live. Nor is
+      it surprising that he should live, since he who has the Spirit of God, becomes the son of
+      God. Wherefore he is the son of God that he may receive not the spirit of bondage, but the
+      spirit of adoption of sons; to the intent that the Holy Spirit may bear witness with our
+      spirit that we are the children of God. But this is the testimony of the Holy Spirit, that
+      He it is Who cries in our hearts, Abba Father, as it is written to the Galatians. There is
+      also the great testimony that we are the sons of God; namely that we are heirs of God and
+      joint heirs with Christ. Now he is joint heir with Him, who is glorified together with Him,
+      and he is glorified together with Him who by suffering for Him suffers together with Him.
+  5:
+    text: >-
+      And in order to encourage us to suffer, he adds that all things which we suffer fall far
+      below and are not worthy to be compared with the recompense of our labours, the reward of
+      future good, which shall be revealed in us, when we shall be formed anew after the Image of
+      God, and shall be worthy to behold His Glory face to face.
+  6:
+    text: >-
+      And to exalt the greatness of this future revelation, he adds that the creation also waits
+      for this revelation of the sons of God, which now is made subject to vanity, not willingly,
+      but in hope, because it hopes for the reward of its ministry from Christ, or else because it
+      also will be delivered from the bondage of corruption, and received into the glorious
+      liberty of the sons of God, that there may be one liberty of the creation and of the sons of
+      God, when their glory shall have been revealed. But now, so long as this revelation is
+      delayed, the whole creation groans together, looking for the glory of our adoption and
+      redemption, already travailing with that Spirit of salvation, and willing to be delivered
+      from the servitude of vanity.
+  13:
+    text: >-
+      We need not then to be perplexed by the words, We, which have the first-fruits of the
+      Spirit, groan within ourselves, waiting for the adoption, to wit the redemption of our body,
+      for the sense is plain, forasmuch as they, having the first-fruits of the Spirit, groan,
+      waiting for the adoption of sons. This adoption of sons is the redemption of the whole body,
+      when he who is to be the son of God by adoption shall see face to face that Divine and
+      Eternal Good; for there is the adoption of sons in the Church of God, when the Spirit cries,
+      Abba, Father, as it is written to the Galatians. But this will be perfected when all shall
+      rise again in incorruption power and glory who are counted worthy to see the Face of God,
+      for then the human race will judge itself to be truly redeemed. And so the Apostle boasts,
+      saying, For we are saved by hope. For hope saves, as also faith, whereof it is said, Thy
+      faith hath saved thee.
+
+# Fifty Spiritual Homilies of St. Macarius the Egyptian, translated by A. J. Mason (London: Society for
+# Promoting Christian Knowledge, 1921), homily XXVIII (sources.yaml: macarius-homilies-mason).
+macarius-homily-28:
+  1:
+    text: >-
+      As once God was wroth with the Jews, and gave Jerusalem openly over to its enemies, and they
+      which hated them were lords over them, and there was no longer any feast there, or any
+      offering; so, being wroth with the soul, He gave it over to its enemies, both to devils and
+      to passions; and so, when these had seduced it, they ruined it utterly, and no longer was
+      there any feast there, or any incense or offering sent up by it to God, its tokens being
+      filled in the streets, dreadful beasts and serpent spirits of wickedness making their
+      domicile within it; and as a house, if it has not the master resident in it, gets clothed
+      with darkness and shame and abuse, and filled with dirt and filth, so the soul which has not
+      its Master with His angels making merry in it, gets filled with the darkness of sin, and the
+      shame of passions, and all manner of disgrace.
+  2:
+    text: >-
+      Alas for the street, if no one walks in it, nor hears in it the voice of man, because it
+      becomes the habitation of wild beasts. Alas for the soul when the Lord takes not His way in
+      it, and drives not out of it with His voice the spiritual wild beasts of wickedness. Alas
+      for the house when the master does not live in it. Alas for the land when it has not the
+      husbandman to till it. Alas for the ship when it has not the steersman, because it is
+      carried along by the waves and surges of the sea and is lost. Alas for the soul when it has
+      not Christ, the true steersman, in it, because finding itself in the sea of the bitterness
+      of darkness, and tossed by the surge of passions, and storm-beaten by the winds of evil
+      spirits, it ends by gaining perdition. Alas for the soul, when it has not Christ to till it
+      carefully, that it may be able to bring forth good fruits of the Spirit; because left
+      desolate, and filled with thorns and thistles, its fruit in the end is the burning of fire.
+      Alas for the soul when it has not Christ, its Master, living in it; because, left desolate,
+      and being filled with the noisome odour of passions, it finds itself the habitation of
+      iniquity.
+  3:
+    text: >-
+      As the husbandman, when he goes to till the ground, must take the proper tools and clothing
+      for tilling, so Christ, the King, the heavenly and true husbandman, in coming to humanity,
+      which had been laid desolate by sin, put on the body, and carried the cross for His tool,
+      and so tilled the desolate soul, and took out of it the thorns and thistles of evil spirits,
+      and plucked up the tares of sin, and burned up with fire every weed of its sins; and thus
+      tilling it with the wood of the cross He planted in it that fairest paradise of the Spirit,
+      bearing every fruit that is sweet and desirable for God as its owner.

@@ -1,0 +1,53 @@
+---
+role: invitatory
+position: 1
+name: Psalm 95
+summary: ""
+verset: ""
+verset-address: ""
+source:
+  - world-english-bible-catholic
+  - catholic-resources-psalter
+---
+
+[ANT]
+<div>
+Oh come, let’s sing to the LORD.\
+Let’s shout aloud to the rock of our salvation!\
+Let’s come before his presence with thanksgiving.\
+Let’s extol him with songs!\\
+</div>
+[ANT]
+<div>
+For the LORD is a great God,\
+a great King above all gods.\
+In his hand are the deep places of the earth.\
+The heights of the mountains are also his.\
+The sea is his, and he made it.\
+His hands formed the dry land.\\
+</div>
+[ANT]
+<div>
+Oh come, let’s worship and bow down.\
+Let’s kneel before the LORD, our Maker,\
+for he is our God.\
+We are the people of his pasture,\
+and the sheep in his care.\
+Today, oh that you would hear his voice!\\
+</div>
+[ANT]
+<div>
+Don’t harden your heart, as at Meribah,\
+as in the day of Massah in the wilderness,\
+when your fathers tempted me,\
+tested me, and saw my work.\\
+</div>
+[ANT]
+<div>
+Forty long years I was grieved with that generation,\
+and said, “They are a people who err in their heart.\
+They have not known my ways.”\
+Therefore I swore in my wrath,\
+“They won’t enter into my rest.”\\
+</div>
+[ANT]
