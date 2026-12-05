@@ -1,0 +1,400 @@
+# Saint Gregory the Great, Morals on the Book of Job, translated by J. Bliss, with a preface by
+# C. Marriott (A Library of Fathers of the Holy Catholic Church 18, 21, 23 and 31; Oxford: John Henry
+# Parker, 1844–1850): the numbered sections read in the Office of Readings (seasons/fathers.yaml,
+# work gregory-moralia-<book>), transcribed from the scans of the University of Toronto copy
+# (sources.yaml: library-of-the-fathers-moralia).
+#
+# By book, then by section. `lemma` is the verse of Job printed before the section, `text` the
+# section; the paragraphs of a section are separated by an empty line. The words, the spelling and
+# the punctuation are those of the print; the italics of the print (the words of Scripture) are not
+# marked, the footnotes, the references in the margin and the numbers of the chapters are left out,
+# and a word divided at the end of a line is joined. `partial: true` marks a section transcribed only
+# in part, from or up to the words where the reading starts or ends (a comment says which).
+
+1:
+  2:
+    text: >-
+      For there are some in such wise simple as not to know what uprightness is, but these walk
+      wide of the innocence of real simplicity, in proportion as they are far from mounting up to
+      the virtue of uprightness; for while they know not how to take heed to their steps by
+      following uprightness, they can never remain innocent by walking in simplicity. Hence it is
+      that Paul warns his disciples, and says, But yet I would have you wise unto that which is
+      good, and simple concerning evil. Hence again he says, Brethren, be not children in
+      understanding, howbeit in malice be ye children. Hence Truth enjoins Her disciples by Her own
+      lips, saying, Be ye wise as serpents and harmless as doves. For in giving them admonition, He
+      needfully joined the two together, so that both the simplicity of the dove might be
+      instructed by the craftiness of the serpent, and again the craftiness of the serpent might be
+      attempered by the simplicity of the dove. Hence it is that the Holy Spirit has manifested His
+      presence to mankind, not in the form of a dove only, but also in the form of fire. For by the
+      dove simplicity is indicated, and by fire, zeal. Therefore He is manifested in a dove, and in
+      fire, because all they, who are full of Him, yield themselves to the mildness of simplicity,
+      in such sort as yet to kindle with a zeal of uprightness against the offences of sinners. It
+      follows, And one that feared God and eschewed evil.
+  36:
+    lemma: And that man sincere and upright, one that feared God, and eschewed evil.
+    text: >-
+      Whoso longs for the eternal country, lives without doubt sincere and upright; I mean, perfect
+      in practice, and right in faith, sincere in the good that he does in this lower state, right
+      in the high truths which he minds in his inner self. For there are some who in the good
+      actions that they do are not sincere, whereas they look to them not for a reward within but
+      to win favour without. Hence it is well said by a certain wise man, Woe to the sinner that
+      goeth two ways; for the sinner goes two ways, when at the same time that what he sets forth in
+      deed is of God, what he aims at in thought is of the world.
+  37:
+    text: >-
+      Now it is well said, one that feared God and eschewed evil; in that the holy Church of the
+      elect enters indeed upon its paths of simplicity and of uprightness in fear, but finishes them
+      in charity, and it is hers then entirely ‘to depart from evil,’ when she has begun now from the
+      love of God to feel unwillingness to sin. But whilst she still does good deeds from fear, she
+      has not entirely departed from evil; because she sins even herein, that she would sin if she
+      could have done it without punishment. So then when Job is said to fear God, it is rightly
+      related that he also ‘departs from evil,’ in that whereas charity follows upon fear, that
+      offence which is left behind in the mind is even trodden under foot in the purpose of the
+      heart. And forasmuch as each particular vice is stifled by fear, whilst the several virtues
+      spring from charity, it is rightly added,
+
+3:
+  15:
+    lemma: >-
+      Thou speakest as one of the foolish women speaketh. What? shall we receive good at the hand of
+      God, and shall we not receive evil?
+    text: >-
+      See the enemy is every where broken, every where overcome, in all his appliances of temptation
+      he has been brought to the ground, in that he has even lost that accustomed consolation which
+      he derived from the woman. Amid these circumstances it is good to contemplate the holy man,
+      without, void of goods, within, filled with God. When Paul viewed in himself the riches of
+      internal wisdom, yet saw himself outwardly a corruptible body, he says, We have this treasure
+      in earthen vessels. You see, the earthen vessel in blessed Job felt those gaping sores without,
+      but this treasure remained entire within. For without he cracked in his wounds, but the
+      treasure of wisdom unfailingly springing up within issued forth in words of holy instruction,
+      saying, If we have received good at the hand of the Lord, shall we not receive evil? meaning
+      by the good, either the temporal or the eternal gifts of God, and by the evil, denoting the
+      strokes of the present time, of which the Lord saith by the Prophet, I am the Lord, and there
+      is none else. I form the light, and create darkness; I make peace, and create evil. Not that
+      evil, which does not subsist by its own nature, is created by the Lord, but the Lord shews
+      Himself as creating evil, when He turns into a scourge the things that have been created good
+      for us, upon our doing evil, that the very same things should at the same time both by the
+      pain which they inflict be to transgressors evil, and yet good by the nature whereby they have
+      their being. And hence poison is to man indeed death, but life to the serpent. For we by the
+      love of things present have been led away from the love of our Creator; and whereas the
+      froward mind submitted itself to fondness for the creature, it parted from the Creator’s
+      communion, and so it was to be smitten by its Maker by means of the things which it had
+      erringly preferred to its Maker, that by the same means whereby man in his pride was not
+      afraid to commit sin, he might find a punishment to his correction, and might the sooner
+      recover himself to all that he had lost, the more he perceived that the things which he aimed
+      at were full of pain. And hence it is rightly said, I form the light, and create darkness. For
+      when the darkness of pain is created by strokes without, the light of the mind is kindled by
+      instruction within. I make peace, and create evil. For peace with God is restored to us then,
+      when the things which, though rightly created, are not rightly coveted, are turned into such
+      sort of scourges as are evil to us. For we are become at variance with God by sin. Therefore
+      it is meet that we should be brought back to peace with Him by the scourge, that whereas
+      every being created good turns to pain for us, the mind of the chastened man may be renewed in
+      a humbled state to peace with the Creator. These scourges, then, blessed Job names evil,
+      because he considers with what violence they smite the good estate of health and tranquillity.
+  16:
+    text: >-
+      But this we ought especially to regard in his words, viz. with what a skilful turn of
+      reflection he gathers himself up to meet the persuading of his wife, saying, If we have
+      received good at the hand of the Lord, shall we not receive evil? For it is a mighty solace of
+      our tribulation, if, when we suffer afflictions, we recall to remembrance our Maker’s gifts to
+      us. Nor does that break down our force, which falls upon us in the smart, if that quickly
+      comes to mind, which lifts us up in the gift. For it is hence written, In the day of
+      prosperity be not unmindful of affliction, and in the day of affliction be not unmindful of
+      prosperity. For whosoever receives God’s gifts, but in the season of gifts has no fear of
+      strokes, is brought to a fall by joy in his elation of mind. And whoever is bruised with
+      scourges, yet, in the season of the scourges, neglects to take comfort to himself from the
+      gifts, which it has been his lot to receive, is thrown down from the stedfastness of his mind
+      by despair on every hand. Thus then both must be united, that each may always have the other’s
+      support, so that both remembrance of the gift may moderate the pain of the stroke, and
+      misgiving and dread of the stroke may bite down the joyousness of the gift. And thus the holy
+      man, to soothe the depression of his mind amidst his wounds, in the pains of the strokes
+      weighs the sweetness of the gifts, saying, If we have received good at the hand of the Lord,
+      shall we not receive evil? And he does well in saying first, Thou hast spoken like one of the
+      foolish women. For because it is the sense of a bad woman, and not her sex, that is in fault,
+      he never says, ‘Thou hast spoken like one of the women,’ but ‘of the foolish women,’ clearly
+      that it might be shewn, that whatsoever is of ill sense cometh of superadded folly, and not of
+      nature so formed. The account goes on;
+  39:
+    lemma: >-
+      Thou speakest as one of the foolish women speaketh. What? shall we receive good at the hand of
+      the Lord, and shall we not receive evil?
+    text: >-
+      Holy men, when fastened upon by the war of afflictions, when at one and the same moment they
+      are exposed to this party dealing them blows and to that urging persuasions, present to the
+      one sort the shield of patience, at the other they launch the darts of instruction, and lift
+      themselves up to either mode of warfare with a wonderful skill in virtue, so that they should
+      at the same time both instruct with wisdom the froward counsels within, and contemn with
+      courage the adverse events without; that by their instructions they may amend the one sort,
+      and by their endurance put down the other. For the assailing foes they contemn by bearing
+      them, and the crippled citizens they recover to a state of soundness, by sympathizing with
+      them. Those they resist, that they may not draw off others also; they alarm themselves for
+      these, lest they should wholly lose the life of righteousness.
+  40:
+    text: >-
+      Let us view the soldier of God’s camp fighting against either sort. He says, Without were
+      fightings, within were fears. He reckons up the wars, which he underwent externally, in these
+      words, In perils of waters, in perils of robbers, in perils by mine own countrymen, in perils
+      by the heathen, in perils in the city, in perils in the wilderness, in perils in the sea, in
+      perils among false brethren. Now in this war, what were those darts which he sent against the
+      foe, let him add, In weariness and painfulness, in watchings often, in hunger and thirst, in
+      fastings often, in cold and nakedness. And let him say, when caught amidst such numerous
+      assaults, with what a watchful defence he at the same time guarded the camp too. For he
+      forthwith proceeds, Beside those things that are without, that which cometh upon me daily, the
+      care of all the churches. See how bravely he takes upon himself those fights, how mercifully
+      he spends himself in defending his neighbours. He describes the ills which he suffers, he
+      subjoins the good that he imparts. So let us consider how toilsome it must be, at one and the
+      same time to undergo troubles without, and to defend the weak within. Without, fightings are
+      his lot, in that he is torn with stripes and bound with chains; within he suffers alarm, in
+      that he dreads lest his sufferings do a mischief, not to himself but to his disciples. And
+      hence he writes to those same disciples, saying, That no man should be moved by these
+      afflictions; for yourselves know that we are appointed thereunto. For in suffering himself he
+      feared for the fate of others, lest while the disciples perceive him to be afflicted for the
+      faith with stripes, they be backward to confess themselves to be of the faithful. Oh! bowels
+      of boundless love! All that he suffers himself, he disregards, and is concerned lest the
+      disciples should suffer ought of evil prompting within the heart. He slights the wounds of the
+      body in himself, and heals the wounds of the soul in others. For the righteous have this
+      proper to themselves, that in the midst of the pain of their own woe, they never give over the
+      care of others’ weal, and when in suffering afflictions they grieve for themselves, still by
+      giving needful instruction they provide for others, and are like some great physicians, that
+      being smitten are brought into a state of sickness. They themselves suffer from the
+      lacerations of the wound, yet they proffer the salves of saving health to others. But it is
+      very far less toilsome, either to instruct when you are not suffering, or to suffer when you
+      are not giving instruction. Hence holy men skilfully apply their energies to both objects, and
+      when they chance to be stricken with afflictions, they so meet the wars from without, that
+      they take anxious thought that their neighbour’s interior be not rent and torn. Thus holy men
+      stand up courageously in the line, and on the one hand smite with the javelin the breasts
+      advanced against them, and on the other cover with the shield their feeble comrades in the
+      rear. And thus with a rapid glance they look out on either side, that they may at the same
+      time pierce their daring foes in front, and shield from wounds their trembling friends behind.
+      Therefore, because holy men then are skilled so to meet adversities without, that they are at
+      the same time able to correct froward counsels within, it may be well said, Thou speakest as
+      one of the foolish women speaketh. For as it is said to the Elect, Act like men, and He shall
+      comfort your heart; so the minds of carnal men, which serve God with a yielding purpose, are
+      not undeservedly called ‘women.’
+
+10:
+  7:
+    partial: true  # from the verse of Job in the middle of the section
+    text: >-
+      What should the ‘law of God’ be here taken to mean, saving charity, whereby we ever read in
+      the inward parts after what manner the precepts of life should be maintained in outward
+      action? For concerning this Law it is delivered by the voice of ‘Truth,’ This is My
+      commandment, that ye love one another. Concerning it Paul says, Love is the fulfilling of the
+      law. Concerning it he saith again, Bear ye one another’s burthens, and so fulfil ye the law
+      of Christ. For what can the Law of Christ be more fitly understood to mean than charity,
+      which we then truly fulfil when we bear the burthens of our brethren from the principle of
+      love?
+  8:
+    partial: true  # its first sentences
+    text: >-
+      But this same Law is called ‘manifold;’ in that charity, full of eager solicitude, dilates
+      into all deeds of virtue. It sets out indeed with but two precepts, but it reaches out into a
+      countless number.
+  10:
+    partial: true  # up to the end of the reading; ‘rejoiceth not in iniquity’ is misprinted ‘rojoiceth’
+    text: >-
+      The multiplicity of which same law, Paul rightly counts up, in the words, Charity suffereth
+      long, and is kind; envieth not, vaunteth not itself, is not puffed up, doth not behave itself
+      unseemly, seeketh not her own, is not easily provoked, thinketh no evil, rejoiceth not in
+      iniquity, but rejoiceth in the truth. For charity ‘suffereth long,’ in that she bears with
+      composure the ills that are brought upon her. She ‘is kind,’ in that she renders good for
+      evil with a bounteous hand. She ‘envieth not,’ in that from her coveting nought in the
+      present life, she thinketh not to envy earthly successes. She ‘is not puffed up,’ in that
+      whereas she eagerly desires the recompense of the interior reward, she does not lift herself
+      up on the score of exterior good things. She ‘doth not behave herself unseemly,’ in that in
+      proportion as she spreads herself out in the love of God and our neighbour alone, whatever is
+      at variance with the rule of right is unknown to her. She is not covetous, in that as she is
+      warmly busied within with her own concerns, she never at all covets what belongs to others.
+      ‘She seeketh not her own,’ in that all that she holds here by a transitory tenure, she
+      disregards as though it were another’s, in that she knows well that nothing is her own but
+      what shall stay with her. She ‘is not easily provoked,’ in that even when prompted by wrongs
+      she never stimulates herself to any motions of self-avenging, whilst for her great labours
+      she looks hereafter for greater rewards. She ‘thinketh no evil,’ in that basing the soul in
+      the love of purity, while she plucks up all hatred by the roots, she cannot harbour in the
+      mind aught that pollutes. She ‘rejoiceth not in iniquity,’ in that as she yearns towards all
+      men with love alone, she does not triumph even in the ruin of those that are against her, but
+      she ‘rejoiceth in the truth,’ in that loving others as herself, by that which she beholds
+      right in others she is filled with joy as if for the growth of her own proficiency.
+  47:
+    lemma: He that is mocked of his neighbour as I am, calleth upon God, and He answereth him,
+    text: >-
+      Oftentimes the frail mind, when it is welcomed by the breath of human regard on the score of
+      good actions, runs out into outward delights, so that it lays aside what it inwardly desires,
+      and willingly lies all loosely in that which it gives ear to without. So that it does not so
+      much delight to become as to be called blessed; and whereas it gapes after the words of
+      applause, it gives over what it had begun to be; and so it is severed from God by the same
+      means by which it appeared to be commendable in God. But sometimes it presses forward in good
+      practice with a constant heart, and yet is pushed hard by the scoffs of men; it does
+      admirable deeds, and gets only abuse; and he that might have been made to go forth without by
+      commendations, being repulsed by insults, returns back again into himself; and stablishes
+      himself the more firmly in God, that he findeth no place without when he may rest in peace:
+      for all his hope is fixed in his Creator. And amidst scoffs and revilings, the interior
+      Witness is alone implored. And his soul in his distress becomes God’s neighbour, in
+      proportion as he is a stranger to the favour of man’s esteem. He forthwith pours himself out
+      in prayer, and being pressed without, he is refined with a more perfect purity to penetrate
+      into all within. Therefore it is well said at this time, He that is mocked of his neighbour
+      as I am, will call upon God, and He will hear him. For whilst the wicked reproach the soul of
+      the good, they are shewing them Whom to seek as the Witness of their actions. And while their
+      soul in compunction braces itself in prayer, it is united within itself to the hearing of the
+      Most High, by the same act whereby it is severed from the applause of man without itself. But
+      we ought to note how thoughtfully the words are inserted, as I am. For there be some men whom
+      both the scoffings of their fellow-creatures sink to the ground, and yet they are not such as
+      to be heard by the ears of God. For when mocking issues against sin, surely no virtuous merit
+      is begotten in that mocking. For the priests of Baal, when they called upon him with
+      clamorous voices, were mocked by Elijah, when he said, Cry aloud; for he is a god, either he
+      is talking, or he is staying on a journey. But this mocking was conducive to the service of
+      virtue, in that it came by the deserts of sin. So that it is advisedly said now, He that is
+      mocked of his friend, as I am, calleth upon God, and He heareth him. For the mockery of his
+      fellow-creatures makes Him God’s neighbour, whom innocency of life keeps a stranger to his
+      fellow-creatures’ wickednesses. It proceeds,
+  48:
+    lemma: For the upright man’s simplicity is laughed to scorn.
+    text: >-
+      It is the wisdom of this world to overlay the heart with inventions, to veil the sense with
+      words; things that are false to shew for true, what is true to make out fallacious. This is
+      the wisdom that is acquired by the young by practice. This is learnt at a price by children,
+      they that are acquainted with it are filled with pride, despising other men; they that know
+      nothing of it, being subdued and browbeaten, admire it in others; for this same duplicity of
+      wickedness, being glossed over by a name, is their joy and delight, so long as frowardness of
+      mind goes by the title of urbanity. She dictates to her followers to seek the high places of
+      honour, to triumph in attaining the vain acquisition of temporal glory; to return manifold
+      the mischiefs that others bring upon us; when the means are with us, to give way to no man’s
+      opposition; when the opportunity of power is lacking, all whatsoever he cannot accomplish in
+      wickedness to represent in the guise of peaceable good nature. But on the other hand it is
+      the wisdom of the righteous, to pretend nothing in show, to discover the meaning by words; to
+      love the truth as it is, to eschew falsehood; to set forth good deeds for nought, to bear
+      evil more gladly than to do it; to seek no revenging of a wrong, to account opprobrium for the
+      Truth’s sake to be a gain. But this simplicity of the righteous is ‘laughed to scorn,’ in
+      that the goodness of purity is taken for folly with the wise men of this world. For doubtless
+      every thing that is done from innocency is accounted foolish by them, and whatever truth
+      sanctions in practice sounds weak to carnal wisdom. For what seems worse folly to the world
+      than to shew the mind by the words, to feign nothing by crafty contrivance, to return no
+      abuse for wrong, to pray for them that speak evil of us, to seek after poverty, to forsake our
+      possessions, not to resist him that is robbing us, to offer the other cheek to one that
+      strikes us? Whence that illustrious Wise one of God speaks well to the lovers of this world,
+      We shall sacrifice the abomination of the Egyptians to the Lord our God. For the Egyptians
+      loathe to eat the flesh of sheep, but that which the Egyptians loathe, the Israelites offer
+      up to God; for that singleness of conscience, which the unrighteous one and all scorn as a
+      thing most mean and abject, the righteous turn into a sacrifice of virtue, and the just in
+      their worshipping sacrifice purity and mildness to God, which the sons of perdition in
+      abomination thereof account weakness. Which same simplicity of the righteous man is briefly
+      yet adequately expressed, in that the words are forthwith introduced;
+
+23:
+  23:
+    lemma: >-
+      Wherefore, Job, hear my speeches, and hearken to all my words. Behold, I have opened my mouth;
+      let my tongue speak in my throat.
+    text: >-
+      Let us consider from what a height of pride he comes down in admonishing Job to listen to
+      him, in saying that he had opened his mouth, in promising that his tongue would speak in his
+      throat. For the teaching of the boastful has this peculiarity, that they cannot modestly
+      suggest what they teach, and cannot communicate in a right manner the truths they hold
+      rightly. For they make it plain by their words that they fancy themselves, when teaching, to
+      be seated on some lofty eminence, and that they look upon their hearers as standing far
+      beneath them, as on lower ground, as persons whom they hardly deign to address, not in the
+      tone of advice, but of authority. Well does the Lord address them by the Prophet, But ye ruled
+      them with austerity and power. For they rule with austerity and power, who are eager to
+      correct those under them, not by calmly reasoning, but to bend them by the severity of
+      command.
+  24:
+    text: >-
+      But sound teaching, on the other hand, the more earnestly avoids this sin of pride in
+      thought, the more eagerly it assails with the shafts of its words the teacher of pride
+      himself. For it takes heed lest it be rather preaching him by a haughty demeanour, whom it
+      assails with holy words in the hearts of its hearers. For it endeavours to state in its
+      words, and to set forth in its doings, humility, which is the mistress and mother of all
+      virtues, in order that it may enforce it on the disciples of truth more by its conduct than
+      by its words. Whence Paul in speaking to the Thessalonians, as if he had forgotten the height
+      of his own Apostleship, We became as children in the midst of you. Whence the Apostle Peter,
+      when saying, Ever ready to satisfy every one that asketh you a reason of the hope that is in
+      you, asserted that in the science of teaching the manner of one’s teaching is to be strictly
+      attended to, by subjoining, But with modesty and fear, having a good conscience. But in that
+      which the Apostle Paul says to his disciple, These things exhort and teach with all
+      authority; he does not recommend the tyranny of power, but the authority of his life. For
+      that is enjoined with authority which is practised before it is advised. For when conscience
+      makes the tongue falter, it detracts from the authority of one’s talking. He did not
+      recommend him therefore the authority of haughty words, but the confidence of good conduct.
+      Whence it is said of the Lord, He was teaching as having authority, not as the Scribes and
+      Pharisees. For He alone in a singular and peculiar manner spoke with sound authority, because
+      He had committed no sins from infirmity. For He possessed that from the power of His Godhead,
+      which He has bestowed in us through the sinlessness of His Manhood.
+
+29:
+  2:
+    lemma: >-
+      Hast thou commanded the morning since thy birth, and hast thou shewn to the day-spring its
+      place?
+    text: >-
+      Thou understandest, as I. For the origin of His Divinity has no before and after. And while
+      Its ever being is through all eternity, while It circumscribes every thing which passes away,
+      It bounds within Itself the ebbings and flowings of times. But because the origin of His
+      Humanity began and ended, It received from time a before and after. But because, when He took
+      on Himself the shadows of our temporal being, He shed on us the light of His eternity, after
+      this beginning which the Creator made for Himself in time, the day-spring rightly learned its
+      own place without time. For because the dawn, or day-spring, is turned from darkness into
+      light, the whole Church of the Elect is, not improperly, designated by the name of dawn, or
+      day-spring. For whilst it is brought from the night of unbelief to the light of faith, it is
+      laid open to the splendour of heavenly brightness, as the dawn bursts into day after the
+      darkness. Whence it is also well said in the Song of Songs, Who is she that cometh forth as
+      the rising dawn? For Holy Church, seeking for the rewards of the heavenly life, is called the
+      dawn, because, while it leaves the darkness of sin, it shines with the light of
+      righteousness.
+  3:
+    text: >-
+      But we have a deeper point to examine, on considering the nature of the dawn, or day-spring.
+      For the day-spring, or dawn, announces that night has already passed, but yet does not
+      present to us the full brightness of day: but whilst they dispel the one, and take up the
+      other, they keep the light intermingled with darkness. What then are all we who follow the
+      truth in this life, but day-spring, or dawn? Because we now both do some things which are of
+      the light, and yet are hitherto not free from some remains of the darkness. For it is said to
+      God by the Prophet, In Thy sight shall no man living be justified. And it is written again,
+      In many things we offend all. Paul also says, I see another law in my members, warring
+      against the law of my mind, and leading me captive to the law of sin which is in my members.
+      Where then the law of sin is contending with the law of the mind, there is surely still
+      day-break; because the light, which has already shone forth, has not yet entirely overpowered
+      the passing darkness. It is yet day-break; because while the law of the flesh assails the law
+      of the mind, and the law of the mind that of the flesh, light and darkness are contending one
+      against the other. Whence, when Paul was saying again, The night is far spent; he did not
+      subjoin, ‘The day has come,’ but, The day is at hand. For he who says, after the departure of
+      night, not that the day ‘has arrived,’ but that it is ‘at hand,’ doubtless proves that he is
+      still in twilight before the sun, and after the darkness.
+  4:
+    text: >-
+      But the Church of the Elect will then be fully day, when the shade of sin will be no longer
+      blended with it. It will then be fully day, when it has been brightened with the perfect
+      warmth of the inward light. It will be then fully day, when tolerating no longer the seducing
+      remembrance of its sins, it will conceal from itself even all the remains of darkness. Whence
+      also this dawn is well pointed out as still only in progress, when it is said, And hast thou
+      shewn to the day-spring its place? For that, whose place is pointed out, is certainly being
+      called from one condition to another. For what is the place of dawn but the perfect brightness
+      of the eternal vision? And when it has been conducted and has arrived thither, it has no
+      longer any of the darkness of the past night. But now, when it is still enduring the
+      annoyances of temptations, because the Church is in intention of heart hastening to another
+      condition, the dawn is proceeding to its place. But if it did not behold this spot with its
+      mind, it would still remain in the night of this life. But when it is daily striving to be
+      perfected, and daily to be increased in light, it already beholds its place, and seeks for
+      the sun to shine fully upon it. The dawn considers its place, when a holy soul is burning to
+      contemplate the sight of its Creator. The dawn was busily engaged in reaching its place, when
+      David was saying, My soul thirsteth for the living God; when shall I come and appear before
+      the face of God? The Truth was pointing out its place to the dawn, when It was saying by
+      Solomon, For what hath the wise more than the fool? and what the poor, except to go thither
+      where there is life? And this place our Lord after His birth doubtless manifested even to the
+      Patriarchs who preceded His Incarnation; because unless they knew, by the spirit of Prophecy,
+      that the King of their heavenly country was to become Incarnate, they would not see how
+      desirable are the goods of this same country. The Truth made known its place to the dawn,
+      when in the presence of His disciples He asked His Father, saying, Father, I will that they
+      also whom Thou hast given Me, be with Me where I am. He pointed out its place to the dawn,
+      when saying, Wheresoever the carcase is, there will also the eagles be gathered together. The
+      dawn was hastening to arrive at this place, which it had known, when Paul was saying that he
+      had a desire to be dissolved, and to be with Christ. And again, To me to live is Christ, and
+      to die is gain. And again, We know that if our earthly house of this habitation were
+      dissolved, we have a building of God, an house not made with hands, eternal in the heavens.
+      But He well says that He shewed its place to the dawn after His birth, because before He
+      Himself made known the blessedness of future retribution by His own Body, He confined it in
+      the knowledge of a few. But when He took the infirmities of a human birth, He extended the
+      knowledge of coming glory in the love of a countless multitude. But because compassion so
+      carries on the mystery of the Divine work, that anger still attends it, in order that the
+      secret Judge may look favourably on and ransom some, and pass over and ruin others, since we
+      have learnt how He enlightens the Elect by His Incarnation, let us now hear how He condemns
+      the reprobate. It follows;

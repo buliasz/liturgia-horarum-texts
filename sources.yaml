@@ -1,0 +1,226 @@
+# Sources of the texts in this repository. Every text file names its sources in its header
+# (`source: <id>` or a list of ids); the validation rejects a file without a source or with an
+# id that is not listed here. Use descriptive ids (for example `world-english-bible`, not `web`).
+#
+# - id: world-english-bible           # used in `source:`
+#   title: World English Bible        # required
+#   author: …                         # optional
+#   license: Public domain            # required
+#   url: https://…                    # optional; confirmed before the source is added
+#   notes: …                          # optional (edition, what is taken from it)
+- id: world-english-bible-catholic
+  title: World English Bible (Catholic)
+  author: eBible.org
+  license: Public domain
+  url: https://ebible.org/find/details.php?id=eng-web-c
+  notes: >-
+    2020 stable text, Catholic book set, "the LORD" for the divine name; USFM files of
+    24 Nov 2026. Psalms are numbered as in the Hebrew text (Psalm 23 is "The LORD is my shepherd").
+    Texts are quoted without changes; omitted verses are a selection, not an edit. Psalm titles,
+    footnotes and the musical note "Selah" are left out, and a part of a verse is taken at a line
+    or sentence boundary. A short reading is one paragraph that starts with a capital and ends with
+    a full stop; where it begins or ends inside a quotation, the missing opening or closing
+    quotation mark is added. The words are not changed. References use the liturgical (Hebrew) verse numbers, which count a
+    psalm's title; tools/generate_psalter.py converts them to the English verse numbers of WEBC.
+    "World English Bible" is a trademark of eBible.org: a changed text must not use the name.
+    No ecclesiastical approval (imprimatur) is stated by the publisher.
+- id: catholic-resources-psalter
+  title: "The Four-Week Psalter: Sorted by Liturgical Hour"
+  author: Felix Just, S.J.
+  license: Not used as text; only facts are taken (which psalms and verses each hour uses)
+  url: https://catholic-resources.org/LoH/Psalter-Hours.html
+  notes: >-
+    The order of psalms and canticles in psalter/plan.yaml, checked with "Psalms and Verses Omitted
+    from the Four-Week Psalter" (https://catholic-resources.org/LoH/Psalter-Omissions.html).
+    No wording of the pages is copied; the pages themselves are © Felix Just, S.J.
+- id: catholic-resources-short-readings
+  title: Index of Short Biblical Readings in the Liturgy of the Hours
+  author: Felix Just, S.J.
+  license: Not used as text; only facts are taken (which verses each hour reads)
+  url: https://catholic-resources.org/LoH/Short_Biblical_Readings_Index.html
+  notes: >-
+    The short readings of Ordinary Time in psalter/plan.yaml (readings, night-prayer-readings).
+    Two references corrected there are listed in the plan. No wording of the page is copied; the
+    page itself is © Felix Just, S.J.
+- id: liber-hymnarius-index
+  title: Liber Hymnarius (1983) — index of the hymns in Gregorio (GABC) files
+  author: birdylanfern (index); Abbaye Saint-Pierre de Solesmes (Liber Hymnarius)
+  license: Not used as text; only facts are taken (which Latin hymn each hour sings). The index is under the Unlicense
+  url: https://github.com/birdylanfern/Liber-Hymnarius
+  notes: >-
+    The hymns of the psalter in psalter/plan.yaml (hymns): for each hour of weeks 1 and 3, weeks 2
+    and 4 and Night Prayer, the first line of its Latin hymn. No wording of the Liber Hymnarius is copied.
+- id: lyra-catholica-1849
+  title: Lyra Catholica
+  author: Edward Caswall (1814–1878), translator
+  license: Public domain (published 1849; the translator died in 1878)
+  url: https://archive.org/details/LyraCatholica
+  notes: >-
+    First edition, London: James Burns, 1849; "Hymns for the week" (pp. 3–37), the hymns of the
+    Roman Breviary as revised under Urban VIII. Transcribed from the scan of the archive.org copy
+    (digitized by Google); spelling and punctuation as printed. Later editions (1873, 1884) revise
+    the wording; they are not used.
+- id: english-hymnal-1906
+  title: The English Hymnal
+  author: Charles Bigg (1840–1908), translator of hymn 49
+  license: Public domain (published 1906; the translator died in 1908)
+  url: https://archive.org/details/theenglishhymnal00milfuoft
+  notes: >-
+    Hymn 49, "Creator of the earth and sky" (Deus creator omnium), p. 75–76 of the 1906 edition,
+    without the stanza numbers and the final "Amen". Only this translation is taken from the book.
+- id: catholic-resources-office-of-readings
+  title: "Office of Readings: Biblical Readings (Liturgical Order)"
+  author: Felix Just, S.J.
+  license: Not used as text; only facts are taken (which verses each day reads)
+  url: https://catholic-resources.org/LoH/OfficeOfReadings-Biblical.html
+  notes: >-
+    The biblical readings of the Office of Readings in Ordinary Time in seasons/plan.yaml. The
+    references corrected there are listed in the plan. No wording of the page is copied; the page
+    itself is © Felix Just, S.J.
+
+- id: lightfoot-apostolic-fathers
+  title: The Apostolic Fathers
+  author: J. B. Lightfoot (translator, died 1889); edited and completed by J. R. Harmer (died 1944)
+  license: Public domain (published 1891)
+  url: https://ccel.org/ccel/lightfoot/fathers
+  notes: >-
+    The second readings of the Office of Readings from Clement of Rome, the homily called the Second
+    Letter of Clement, Ignatius of Antioch, Polycarp, the Didache and the Letter of Barnabas
+    (seasons/fathers.yaml). The text is the transcription of the Christian Classics Ethereal Library
+    (marked public domain), checked against the scan of the 1891 edition,
+    https://archive.org/details/a590752000clemuoft; where the transcription differs by a slip, the
+    generator uses the words of the print (tools/generate_psalter.py, FATHERS_CORRECTIONS).
+- id: ante-nicene-fathers
+  title: The Ante-Nicene Fathers
+  author: Alexander Roberts and James Donaldson (editors), A. Cleveland Coxe (American edition); various translators
+  license: Public domain (published 1885–1896)
+  url: https://ccel.org/fathers
+  notes: >-
+    Volumes 1 (Irenaeus, Against Heresies), 5 (Cyprian, On the Lord's Prayer, On Mortality) and 9
+    (Origen, Commentary on John): the second readings of the Office of Readings in seasons/fathers.yaml
+    (works). The text is the plain-text edition of the Christian Classics Ethereal Library (anf01.txt,
+    anf05.txt, anf09.txt; volume 9 is the additional volume, the tenth of the original edition; the volume pages are
+    https://ccel.org/ccel/schaff/anf01 and so on). The generator takes the
+    sections the Liturgy of the Hours reads and leaves out the footnotes and the headings; where the
+    Liturgy of the Hours abridges a section, the reading starts and ends at the same sentences
+    (seasons/fathers.yaml, trim). The words of the translation are not changed.
+- id: nicene-post-nicene-fathers
+  title: A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church
+  author: Philip Schaff and Henry Wace (editors); various translators
+  license: Public domain (published 1886–1900)
+  url: https://ccel.org/fathers
+  notes: >-
+    First series, volumes 1, 2, 5, 7, 8 (Augustine), 9, 10, 12 (John Chrysostom); second series, volumes
+    4 (Athanasius), 7 (Cyril of Jerusalem, Gregory Nazianzen), 10 (Ambrose), 11 (Vincent of Lérins) and
+    12 (Leo the Great, Gregory the Great): the second readings of the Office of Readings in
+    seasons/fathers.yaml (works). The text is the plain-text edition of the Christian Classics Ethereal
+    Library (npnf101.txt, …, npnf212.txt; https://ccel.org/ccel/schaff/npnf101 and so on), treated as the Ante-Nicene Fathers above. Where the
+    transcription lost the opening single quotation marks (Athanasius, Against the Arians; Chrysostom on
+    2 Corinthians), the closing ones are left out too (unquote); where it numbers a section twice, the
+    number is corrected (tools/patristic.py, CORRECTIONS). The sections of some homilies of Chrysostom
+    are numbered otherwise than in the Liturgy of the Hours; the reading follows the text it reads.
+- id: library-of-the-fathers-moralia
+  title: Morals on the Book of Job, by S. Gregory the Great (A Library of Fathers of the Holy Catholic Church 18, 21, 23, 31)
+  author: Gregory the Great; translated by James Bliss, with a preface by Charles Marriott
+  license: Public domain (published 1844–1850)
+  url: https://archive.org/details/moralsonbookofjo01greguoft
+  notes: >-
+    The second readings of the Office of Readings from the Morals (seasons/fathers.yaml, works
+    gregory-moralia-<book>): the sections the Liturgy of the Hours reads, transcribed in
+    seasons/moralia.yaml from the scans of the University of Toronto copies (volume 1, books 1-10,
+    https://archive.org/details/moralsonbookofjo01greguoft; volume 3 part 1, books 23-29,
+    https://archive.org/details/p1moralsonbookof03greguoft). The words of the translation are not changed; where the
+    Liturgy of the Hours abridges a section, the reading starts and ends at the same sentences
+    (seasons/fathers.yaml, trim).
+- id: library-of-the-fathers-expositions
+  title: Expositions on the Book of Psalms, by S. Augustine (A Library of Fathers of the Holy Catholic Church 24)
+  author: Augustine of Hippo; translated by members of the English Church
+  license: Public domain (published 1847)
+  url: https://archive.org/details/expositionsonboo01auguuoft
+  notes: >-
+    Volume 1 (Psalms 1-37): the sections of the second readings of the Office of Readings that the
+    abridged edition of the Nicene and Post-Nicene Fathers leaves out (seasons/fathers.yaml, works
+    augustine-expositions-<psalm>), transcribed in seasons/augustine-psalms.yaml from the scans of the
+    University of Toronto copy. The words of the translation are not changed; where the Liturgy of the
+    Hours abridges a section, the reading starts and ends at the same sentences (seasons/fathers.yaml,
+    trim).
+- id: imitation-of-christ-benham
+  title: The Imitation of Christ, by Thomas à Kempis
+  author: Thomas à Kempis; translated by William Benham
+  license: Public domain (Project Gutenberg eBook #1653)
+  url: https://www.gutenberg.org/ebooks/1653
+  notes: >-
+    The second readings of the Office of Readings from the Imitation of Christ (seasons/fathers.yaml,
+    works imitation-<book>-<chapter>). The text is the plain text of Project Gutenberg (the directory of
+    the CCEL texts, imitation-benham.txt); the generator leaves out the numbers of the notes and the
+    marks of the italics (gutenberg). The words of the translation are not changed;
+    where the Liturgy of the Hours abridges a section, the reading starts and ends at the same
+    sentences (seasons/fathers.yaml, trim).
+- id: catherine-dialogue-thorold
+  title: The Dialogue of Saint Catherine of Siena
+  author: Catherine of Siena; translated by Algar Thorold
+  license: Public domain (published 1907)
+  url: https://ccel.org/ccel/catherine/dialog
+  notes: >-
+    The abridged translation of Algar Thorold, the plain-text edition of the Christian Classics Ethereal
+    Library (catherine-dialog.txt): the second readings of the Office of Readings from the Dialogue
+    (seasons/fathers.yaml, works catherine-dialogue-<chapter>). The chapters that the abridgment leaves
+    out are not read. The words of the translation are not changed;
+    where the Liturgy of the Hours abridges a section, the reading starts and ends at the same
+    sentences (seasons/fathers.yaml, trim).
+- id: john-cross-canticle-lewis
+  title: A Spiritual Canticle of the Soul and the Bridegroom Christ, by St. John of the Cross
+  author: John of the Cross; translated by David Lewis, with corrections and an introduction by Benedict Zimmerman
+  license: Public domain (published 1909; the electronic edition is in the public domain)
+  url: https://ccel.org/ccel/john_cross/canticle
+  notes: >-
+    The plain-text edition of the Christian Classics Ethereal Library (john-cross-canticle.txt), with the
+    English modernized by Harry Plantinga (1995): the second readings of the Office of Readings from the
+    Spiritual Canticle (seasons/fathers.yaml, works john-cross-canticle-<stanza>; the stanzas are numbered
+    as in the first redaction, A). The words of the translation are not changed;
+    where the Liturgy of the Hours abridges a section, the reading starts and ends at the same
+    sentences (seasons/fathers.yaml, trim).
+- id: teresa-way-of-perfection-stanbrook
+  title: The Way of Perfection, by St. Teresa of Jesus
+  author: Teresa of Ávila; translated by the Benedictines of Stanbrook, revised by Benedict Zimmerman
+  license: Public domain (published 1919)
+  url: https://archive.org/details/wayofperfection00tereuoft
+  notes: >-
+    The sections of the second readings of the Office of Readings (seasons/fathers.yaml, work
+    teresa-way-<chapter>), transcribed in seasons/transcriptions.yaml from the scans of the University of
+    Toronto copy. The words of the translation are not changed;
+    where the Liturgy of the Hours abridges a section, the reading starts and ends at the same
+    sentences (seasons/fathers.yaml, trim).
+- id: bernard-song-of-songs-eales
+  title: Cantica Canticorum, Eighty-six Sermons on the Song of Solomon, by S. Bernard (Life and Works of Saint Bernard, volume IV)
+  author: Bernard of Clairvaux; translated by Samuel J. Eales
+  license: Public domain (published 1896)
+  url: https://archive.org/details/LifeAndWorksOfSaintBernardV4
+  notes: >-
+    The sections of the second readings of the Office of Readings (seasons/fathers.yaml, work
+    bernard-song-<sermon>), transcribed in seasons/transcriptions.yaml from the scans of the copy
+    digitized by Google. The words of the translation are not changed;
+    where the Liturgy of the Hours abridges a section, the reading starts and ends at the same
+    sentences (seasons/fathers.yaml, trim).
+- id: library-of-the-fathers-ambrose-letters
+  title: The Letters of S. Ambrose, Bishop of Milan (A Library of Fathers of the Holy Catholic Church)
+  author: Ambrose of Milan; translated by members of the English Church, revised by H. Walford
+  license: Public domain (published 1881)
+  url: https://archive.org/details/lettersofsambros00ambrrich
+  notes: >-
+    The sections of the second readings of the Office of Readings (seasons/fathers.yaml, work
+    ambrose-letter-<letter>, the letters numbered as in this edition), transcribed in
+    seasons/transcriptions.yaml from the scans of the print. The words of the translation are not changed;
+    where the Liturgy of the Hours abridges a section, the reading starts and ends at the same
+    sentences (seasons/fathers.yaml, trim).
+- id: macarius-homilies-mason
+  title: Fifty Spiritual Homilies of St. Macarius the Egyptian
+  author: Pseudo-Macarius; translated by A. J. Mason
+  license: Public domain (published 1921)
+  url: https://archive.org/details/fiftyspiritualho00pseuuoft
+  notes: >-
+    The sections of the second readings of the Office of Readings (seasons/fathers.yaml, work
+    macarius-homily-<homily>), transcribed in seasons/transcriptions.yaml from the scans of the
+    University of Toronto copy. The words of the translation are not changed;
+    where the Liturgy of the Hours abridges a section, the reading starts and ends at the same
+    sentences (seasons/fathers.yaml, trim).

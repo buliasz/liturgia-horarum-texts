@@ -1,0 +1,52 @@
+---
+season-week: ordinary-week-19
+psalter-week: 3
+weekday: 1
+source:
+  - world-english-bible-catholic
+  - catholic-resources-office-of-readings
+---
+
+# office-of-readings
+
+## big_reading_1.title
+From the book of the prophet Hosea
+
+## big_reading_1.address
+Hos 14:2-10
+
+## big_reading_1.text
+Israel, return to the LORD your God;\
+for you have fallen because of your sin.\
+Take words with you, and return to the LORD.\
+Tell him, “Forgive all our sins,\
+and accept that which is good;\
+so we offer bulls as we vowed of our lips.\
+Assyria can’t save us.\
+We won’t ride on horses;\
+neither will we say any more to the work of our hands, ‘Our gods!’\
+for in you the fatherless finds mercy.”
+
+“I will heal their waywardness.\
+I will love them freely;\
+for my anger is turned away from them.\
+I will be like the dew to Israel.\
+He will blossom like the lily,\
+and send down his roots like Lebanon.\
+His branches will spread,\
+and his beauty will be like the olive tree,\
+and his fragrance like Lebanon.\
+Men will dwell in his shade.\
+They will revive like the grain,\
+and blossom like the vine.\
+Their fragrance will be like the wine of Lebanon.\
+Ephraim, what have I to do any more with idols?\
+I answer, and will take care of him.\
+I am like a green cypress tree;\
+from me your fruit is found.”
+
+Who is wise, that he may understand these things?\
+Who is prudent, that he may know them?\
+For the ways of the LORD are right,\
+and the righteous walk in them,\
+but the rebellious stumble in them.

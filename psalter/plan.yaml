@@ -1,0 +1,411 @@
+# Psalter plan: which psalms and canticles each hour uses in the four-week cycle.
+#
+# Source: the psalter tables of catholic-resources.org (sources.yaml: catholic-resources-psalter),
+# https://catholic-resources.org/LoH/Psalter-Hours.html. The plan records facts only (psalm and
+# verse numbers); tools/generate_psalter.py turns it into psalter/week-<n>/day-<d>.md with the
+# text of the World English Bible (Catholic).
+#
+# References use the liturgical numbering: Hebrew psalm numbers, and verse numbers that count a
+# psalm's title (Ps 63:2 is "God, you are my God"). The generator converts them to the English
+# verse numbers of WEBC. `webc` gives the WEBC verses directly where a book is numbered differently
+# (Greek Daniel, Sirach). Letters (9a, 9b) are parts of a verse: in poetry its lines (a = the first
+# line), in prose the text up to or from the phrase given in `parts` (chapter:verse+letter).
+#
+# Weekday: 0 Sunday, 1 Monday … 6 Saturday. In `evening-prayer`, weekday 0 is Evening Prayer II of
+# the Sunday and weekday 6 is Evening Prayer I of the Sunday of the same psalter week (the app looks
+# up Saturday evening with the week of the next day). The daytime psalms serve Terce, Sext and None.
+#
+# Short readings (`readings`, `night-prayer-readings`): from the index of short readings of
+# catholic-resources.org (sources.yaml: catholic-resources-short-readings), its rows for Ordinary
+# Time. A reading is one paragraph; a part of a verse cut after a comma or a semicolon ends with a
+# full stop. Corrected after a comparison with another edition: week 1 Monday Morning Prayer
+# 2 Thess 3:10b-13 (the index: 1 Thess), week 4 Friday None 1 John 4:9-11 (the index: 3:9-11).
+# Where WEBC numbers the verses differently: Amos 5:8, 9b ("the LORD is his name" ends 5:8 in WEBC),
+# Est 10:6b (WEBC 10:9), Gal 2:19b-20 (WEBC 2:20), Dan 6:27b-28a (WEBC 6:26b-27a), Tob 4:19 (only
+# its first sentence; WEBC's verse goes on), Jer 14:9a (WEBC 14:9c-e), Rom 12:20a (WEBC 12:20b-c).
+#
+# Seasonal variants not used yet (the plan follows Ordinary Time):
+#   - Office of Readings, Saturday of weeks 1 and 2 and Friday and Saturday of week 4: in Advent,
+#     Christmas, Lent and Easter Ps 105, Ps 106 and Ps 78 (see the source table);
+#   - Evening Prayer II of Sundays in Lent: the canticle 1 Pet 2:21-24 instead of Rev 19:1-7.
+
+# Invitatory psalms; `stanzas`: verses that begin a stanza (the antiphon is repeated between them).
+invitatory:
+  - {ref: Ps 95, stanzas: [1, 3, 6, 8, 10]}
+  - {ref: Ps 100, stanzas: [1, 3, 4, 5]}
+  - {ref: Ps 67, stanzas: [2, 4, 6]}
+  - {ref: Ps 24, stanzas: [1, 3, 5, 7, 9]}
+
+# Complementary psalmody for the daytime hours (Midmorning, Midday, Midafternoon).
+complementary:
+  terce: [Ps 120, Ps 121, Ps 122]
+  sext: [Ps 123, Ps 124, Ps 125]
+  none: [Ps 126, Ps 127, Ps 128]
+
+# Night Prayer by weekday; the same in every week.
+night-prayer:
+  6: [Ps 4, Ps 134]
+  0: [Ps 91]
+  1: [Ps 86]
+  2: [Ps 143:1-11]
+  3: [Ps 31:2-6, Ps 130]
+  4: [Ps 16]
+  5: [Ps 88]
+
+night-prayer-readings:
+  6: Deut 6:4-7
+  0: Rev 22:4-5
+  1: 1 Thess 5:9-10
+  2: {ref: 1 Pet 5:8-9a, parts: {"5:9a": "steadfast in your faith,"}}
+  3: Eph 4:26-27
+  4: 1 Thess 5:23
+  5: {ref: Jer 14:9a, webc: "JER 14:9c-9e"}
+
+weeks:
+  1:
+    0:
+      office-of-readings: [Ps 1, Ps 2, Ps 3]
+      morning-prayer: [Ps 63:2-9, {ref: "Dan 3:57-88, 56", webc: "DAG 3:58-88, 57"}, Ps 149]
+      daytime: [Ps 118:1-9, Ps 118:10-18, Ps 118:19-29]
+      evening-prayer: ["Ps 110:1-5, 7", Ps 114, Rev 19:1-7]
+    1:
+      office-of-readings: [Ps 6, Ps 9:2-11, Ps 9:12-21]
+      morning-prayer: ["Ps 5:2-10, 12-13", 1 Chr 29:10-13, Ps 29]
+      daytime: [Ps 19:8-15, Ps 7:2-10, Ps 7:11-18]
+      evening-prayer: [Ps 11, Ps 15, Eph 1:3-10]
+    2:
+      office-of-readings: [Ps 10:1-11, Ps 10:12-18, Ps 12]
+      morning-prayer: [Ps 24, Tob 13:1-8, Ps 33]
+      daytime: [Ps 119:1-8, Ps 13, Ps 14]
+      evening-prayer: [Ps 20, "Ps 21:2-8, 14", "Rev 4:11; 5:9, 10, 12"]
+    3:
+      office-of-readings: [Ps 18:2-7, Ps 18:8-20, Ps 18:21-30]
+      morning-prayer: [Ps 36, {ref: "Jdt 16:2-3a, 13-15", parts: {"16:3a": "the God that crushes battles."}}, Ps 47]
+      daytime: [Ps 119:9-16, Ps 17:1-9a, Ps 17:9b-15]
+      evening-prayer: [Ps 27:1-6, Ps 27:7-14, Col 1:12-20]
+    4:
+      office-of-readings: [Ps 18:31-35, Ps 18:36-46, Ps 18:47-51]
+      morning-prayer: [Ps 57, Jer 31:10-14, Ps 48]
+      daytime: [Ps 119:17-24, Ps 25:1-11, Ps 25:12-22]
+      evening-prayer: [Ps 30, Ps 32, {ref: "Rev 11:17-18; 12:10b-12a", parts: {"12:10b": "Now the salvation", "12:12a": "you who dwell in them."}}]
+    5:
+      office-of-readings: [{ref: "Ps 35:1-2, 3c, 9-12", parts: {"35:3c": "Tell my soul, “I am your salvation.”"}}, Ps 35:13-16, "Ps 35:17-19, 22-23, 27-28"]
+      morning-prayer: [Ps 51, Isa 45:15-25, Ps 100]
+      daytime: [Ps 119:25-32, Ps 26, "Ps 28:1-3, 6-9"]
+      evening-prayer: [Ps 41, Ps 46, Rev 15:3-4]
+    6:
+      office-of-readings: [Ps 131, Ps 132:1-10, Ps 132:11-18]
+      morning-prayer: [Ps 119:145-152, {ref: "Exod 15:1-4a, 8-13, 17-18", parts: {"15:4a": "into the sea."}}, Ps 117]
+      daytime: [Ps 119:33-40, Ps 34:2-11, Ps 34:12-23]
+      evening-prayer: [Ps 141:1-9, Ps 142, Phil 2:6-11]
+  2:
+    0:
+      office-of-readings: [Ps 104:1-12, Ps 104:13-23, Ps 104:24-35]
+      morning-prayer: [Ps 118, {ref: "Dan 3:52-57", webc: "DAG 3:52-57"}, Ps 150]
+      daytime: [Ps 23, Ps 76:2-7, Ps 76:8-13]
+      evening-prayer: ["Ps 110:1-5, 7", Ps 115, Rev 19:1-7]
+    1:
+      office-of-readings: [Ps 31:2-9, Ps 31:10-17, Ps 31:20-25]
+      morning-prayer: [Ps 42, {ref: "Sir 36:1-5, 10-13", webc: "SIR 36:1-5, 11-14"}, Ps 19:2-7]
+      daytime: [Ps 119:41-48, Ps 40:2-9, "Ps 40:10-14, 17-18"]
+      evening-prayer: [Ps 45:2-10, Ps 45:11-18, Eph 1:3-10]
+    2:
+      office-of-readings: [Ps 37:1-11, Ps 37:12-29, Ps 37:30-40]
+      morning-prayer: [Ps 43, "Isa 38:10-14, 17-20", Ps 65]
+      daytime: [Ps 119:49-56, Ps 53, "Ps 54:3-6, 8-9"]
+      evening-prayer: [Ps 49:2-13, Ps 49:14-21, "Rev 4:11; 5:9, 10, 12"]
+    3:
+      office-of-readings: [Ps 39:2-7, Ps 39:8-14, Ps 52]
+      morning-prayer: [Ps 77, 1 Sam 2:1-10, Ps 97]
+      daytime: [Ps 119:57-64, Ps 55:2-12, "Ps 55:13-15, 17-24"]
+      evening-prayer: [Ps 62, Ps 67, Col 1:12-20]
+    4:
+      office-of-readings: [Ps 44:2-9, Ps 44:10-17, Ps 44:18-27]
+      morning-prayer: [Ps 80, Isa 12:1-6, Ps 81]
+      daytime: [Ps 119:65-72, "Ps 56:2-7b, 9-14", Ps 57]
+      evening-prayer: [Ps 72:2-11, Ps 72:12-19, {ref: "Rev 11:17-18; 12:10b-12a", parts: {"12:10b": "Now the salvation", "12:12a": "you who dwell in them."}}]
+    5:
+      office-of-readings: [Ps 38:2-5, Ps 38:6-13, Ps 38:14-23]
+      morning-prayer: [Ps 51, {ref: "Hab 3:2-4, 13a, 15-19", parts: {"3:13a": "for the salvation of your anointed."}}, Ps 147:12-20]
+      daytime: [Ps 119:73-80, "Ps 59:2-5, 10-11, 17-18", Ps 60]
+      evening-prayer: [Ps 116:1-9, Ps 121, Rev 15:3-4]
+    6:
+      office-of-readings: [Ps 136:1-9, Ps 136:10-15, Ps 136:16-26]
+      morning-prayer: [Ps 92, Deut 32:1-12, Ps 8]
+      daytime: [Ps 119:81-88, Ps 61, Ps 64]
+      evening-prayer: [Ps 119:105-112, Ps 16, Phil 2:6-11]
+  3:
+    0:
+      office-of-readings: [Ps 145:1-9, {ref: Ps 145:10-13a, parts: {"145:13a": "throughout all generations.", "145:13b": "The LORD is faithful"}}, {ref: Ps 145:13b-21, parts: {"145:13a": "throughout all generations.", "145:13b": "The LORD is faithful"}}]
+      morning-prayer: [Ps 93, {ref: "Dan 3:57-88, 56", webc: "DAG 3:58-88, 57"}, Ps 148]
+      daytime: [Ps 118:1-9, Ps 118:10-18, Ps 118:19-29]
+      evening-prayer: ["Ps 110:1-5, 7", Ps 111, Rev 19:1-7]
+    1:
+      office-of-readings: [Ps 50:1-6, Ps 50:7-15, Ps 50:16-23]
+      morning-prayer: [Ps 84, Isa 2:2-5, Ps 96]
+      daytime: [Ps 119:89-96, Ps 71:1-13, Ps 71:14-24]
+      evening-prayer: [Ps 123, Ps 124, Eph 1:3-10]
+    2:
+      office-of-readings: [Ps 68:2-11, Ps 68:12-24, Ps 68:25-36]
+      morning-prayer: [Ps 85, "Isa 26:1-4, 7-9, 12", Ps 67]
+      daytime: [Ps 119:97-104, Ps 74:1-12, Ps 74:13-23]
+      evening-prayer: [Ps 125, Ps 131, "Rev 4:11; 5:9, 10, 12"]
+    3:
+      office-of-readings: [Ps 89:2-19, Ps 89:20-30, Ps 89:31-38]
+      morning-prayer: [Ps 86, Isa 33:13-16, Ps 98]
+      daytime: [Ps 119:105-112, Ps 70, Ps 75]
+      evening-prayer: [Ps 126, Ps 127, Col 1:12-20]
+    4:
+      office-of-readings: [Ps 89:39-46, Ps 89:47-53, Ps 90]
+      morning-prayer: [Ps 87, Isa 40:10-17, Ps 99]
+      daytime: [Ps 119:113-120, "Ps 79:1-5, 8-11, 13", Ps 80]
+      evening-prayer: [Ps 132:1-10, Ps 132:11-18, {ref: "Rev 11:17-18; 12:10b-12a", parts: {"12:10b": "Now the salvation", "12:12a": "you who dwell in them."}}]
+    5:
+      office-of-readings: [Ps 69:2-13, Ps 69:14-22, Ps 69:30-37]
+      morning-prayer: [Ps 51, Jer 14:17-21, Ps 100]
+      daytime: [Ps 22:2-12, Ps 22:13-23, Ps 22:24-32]
+      evening-prayer: [Ps 135:1-12, Ps 135:13-21, Rev 15:3-4]
+    6:
+      office-of-readings: [Ps 107:1-16, Ps 107:17-32, Ps 107:33-43]
+      morning-prayer: [Ps 119:145-152, "Wis 9:1-6, 9-11", Ps 117]
+      daytime: [Ps 119:121-128, Ps 34:2-11, Ps 34:12-23]
+      evening-prayer: [Ps 113, Ps 116:10-19, Phil 2:6-11]
+  4:
+    0:
+      office-of-readings: [Ps 24, Ps 66:2-12, Ps 66:13-20]
+      morning-prayer: [Ps 118, {ref: "Dan 3:52-57", webc: "DAG 3:52-57"}, Ps 150]
+      daytime: [Ps 23, Ps 76:2-7, Ps 76:8-13]
+      evening-prayer: ["Ps 110:1-5, 7", Ps 112, Rev 19:1-7]
+    1:
+      office-of-readings: [Ps 73:1-12, Ps 73:13-20, Ps 73:21-28]
+      morning-prayer: [Ps 90, Isa 42:10-16, Ps 135:1-12]
+      daytime: [Ps 119:129-136, Ps 82, Ps 120]
+      evening-prayer: [Ps 136:1-9, Ps 136:10-26, Eph 1:3-10]
+    2:
+      office-of-readings: [Ps 102:2-12, Ps 102:13-23, Ps 102:24-29]
+      morning-prayer: [Ps 101, {ref: "Dan 3:26, 27, 29, 34-41", webc: "DAG 3:26, 27, 29, 34-41"}, Ps 144:1-10]
+      daytime: [Ps 119:137-144, Ps 88:2-8, Ps 88:9-19]
+      evening-prayer: [Ps 137:1-6, Ps 138, "Rev 4:11; 5:9, 10, 12"]
+    3:
+      office-of-readings: [Ps 103:1-7, Ps 103:8-16, Ps 103:17-22]
+      morning-prayer: [Ps 108, "Isa 61:10-62:5", Ps 146]
+      daytime: [Ps 119:145-152, Ps 94:1-11, Ps 94:12-23]
+      evening-prayer: [Ps 139:1-12, "Ps 139:13-18, 23-24", {ref: "Rev 11:17-18; 12:10b-12a", parts: {"12:10b": "Now the salvation", "12:12a": "you who dwell in them."}}]
+    4:
+      office-of-readings: [Ps 44:2-9, Ps 44:10-17, Ps 44:18-27]
+      morning-prayer: [Ps 143:1-11, {ref: Isa 66:10-14a, parts: {"66:14a": "like the tender grass."}}, Ps 147:1-11]
+      daytime: [Ps 119:153-160, Ps 128, Ps 129]
+      evening-prayer: [Ps 144:1-8, Ps 144:9-15, Rev 15:3-4]
+    5:
+      office-of-readings: [Ps 55:2-10a, Ps 55:10b-15, Ps 55:17-24]
+      morning-prayer: [Ps 51, "Tob 13:8-11, 13-15", Ps 147:12-20]
+      daytime: [Ps 119:161-168, Ps 133, "Ps 140:2-9, 13-14"]
+      evening-prayer: [{ref: Ps 145:1-13a, parts: {"145:13a": "throughout all generations.", "145:13b": "The LORD is faithful"}}, {ref: Ps 145:13b-21, parts: {"145:13a": "throughout all generations.", "145:13b": "The LORD is faithful"}}, Rev 15:3-4]
+    6:
+      office-of-readings: [Ps 50:1-6, Ps 50:7-15, Ps 50:16-23]
+      morning-prayer: [Ps 92, Ezek 36:24-28, Ps 8]
+      daytime: [Ps 119:169-176, Ps 45:2-10, Ps 45:11-18]
+      evening-prayer: [Ps 122, Ps 130, Phil 2:6-11]
+
+# Short readings by week and weekday (weekday 6 evening-prayer: Evening Prayer I of the Sunday).
+readings:
+  1:
+    0:
+      morning-prayer: "Rev 7:10, 12"
+      terce: 1 John 4:16
+      sext: {ref: Gal 6:7b-8, parts: {"6:7b": "whatever a man sows"}}
+      none: Gal 6:9-10
+      evening-prayer: 2 Cor 1:3-4
+    1:
+      morning-prayer: {ref: 2 Thess 3:10b-13, parts: {"3:10b": "If anyone is not willing"}}
+      terce: "Rom 13:8, 10"
+      sext: {ref: "Jas 1:19b-20, 26", parts: {"1:19b": "let every man be swift"}}
+      none: {ref: 1 Pet 1:17b-19, parts: {"1:17b": "pass the time"}}
+      evening-prayer: {ref: Col 1:9b-11, parts: {"1:9b": "that you may be filled"}}
+    2:
+      morning-prayer: {ref: "Rom 13:11b, 12-13a", parts: {"13:11b": "it is already time", "13:13a": "as in the day;"}}
+      terce: Jer 17:7-8
+      sext: Prov 3:13-15
+      none: Job 5:17-18
+      evening-prayer: {ref: "1 John 3:1a, 2", parts: {"3:1a": "children of God!"}}
+    3:
+      morning-prayer: {ref: "Tob 4:15a, 16a, 18a, 19", webc: "TOB 4:15a, 16a, 18a, 19a", parts: {"4:15a": "do to no man.", "4:16a": "who are naked.", "4:18a": "who is wise,", "4:19a": "may prosper;"}}
+      terce: 1 Pet 1:13-14
+      sext: 1 Pet 1:15-16
+      none: {ref: "Jas 4:7-8a, 10", parts: {"4:8a": "draw near to you."}}
+      evening-prayer: "Jas 1:22, 25"
+    4:
+      morning-prayer: Isa 66:1-2
+      terce: Amos 4:13
+      sext: {ref: "Amos 5:8, 9b", webc: "AMO 5:8"}
+      none: Amos 9:6
+      evening-prayer: 1 Pet 1:6-9
+    5:
+      morning-prayer: Eph 4:29-32
+      terce: {ref: Phil 2:2b-4, parts: {"2:2b": "being like-minded"}}
+      sext: 2 Cor 13:4
+      none: Col 3:12-14
+      evening-prayer: Rom 15:1-3
+    6:
+      morning-prayer: 2 Pet 1:10-11
+      terce: 1 Kgs 8:60-61
+      sext: Jer 17:9-10
+      none: {ref: "Wis 7:27a; 8:1", parts: {"7:27a": "she renews all things."}}
+      evening-prayer: Rom 11:33-36
+  2:
+    0:
+      morning-prayer: Ezek 36:25-27
+      terce: "Rom 5:1-2, 5"
+      sext: Rom 8:26
+      none: 2 Cor 1:21-22
+      evening-prayer: 2 Thess 2:13-14
+    1:
+      morning-prayer: Jer 15:16
+      terce: Jer 31:33
+      sext: Jer 32:40
+      none: Ezek 34:31
+      evening-prayer: 1 Thess 2:13
+    2:
+      morning-prayer: 1 Thess 5:4-5
+      terce: 1 Cor 12:4-6
+      sext: 1 Cor 12:12-13
+      none: {ref: "1 Cor 12:24b, 25-26", parts: {"12:24b": "But God composed"}}
+      evening-prayer: {ref: Rom 3:23-25a, parts: {"3:25a": "a demonstration of his righteousness"}}
+    3:
+      morning-prayer: "Rom 8:35, 37"
+      terce: {ref: Deut 1:16-17a, parts: {"1:17a": "the judgment is God’s."}}
+      sext: Isa 55:8-9
+      none: {ref: 1 Sam 16:7b, parts: {"16:7b": "I don’t see as man sees."}}
+      evening-prayer: {ref: 1 Pet 5:5b-7, parts: {"5:5b": "all of you clothe"}}
+    4:
+      morning-prayer: Rom 14:17-19
+      terce: Gal 5:13-14
+      sext: Gal 5:16-17
+      none: {ref: "Gal 5:22, 23a, 25", parts: {"5:23a": "self-control."}}
+      evening-prayer: 1 Pet 1:22-23
+    5:
+      morning-prayer: Eph 2:13-16
+      terce: {ref: Deut 1:31b, parts: {"1:31b": "the LORD your God carried you"}}
+      sext: Bar 4:28-29
+      none: Wis 1:13-15
+      evening-prayer: {ref: 1 Cor 2:7-10a, parts: {"2:10a": "through the Spirit."}}
+    6:
+      morning-prayer: {ref: Rom 12:14-16a, parts: {"12:16a": "associate with the humble."}}
+      terce: {ref: Deut 8:5b-6, parts: {"8:5b": "as a man disciplines his son"}}
+      sext: {ref: 1 Kgs 2:2b-3, parts: {"2:2b": "You be strong therefore"}}
+      none: {ref: Jer 6:16a, parts: {"6:16a": "rest for your souls."}}
+      evening-prayer: {ref: Col 1:2b-6a, parts: {"1:2b": "Grace to you", "1:6a": "as it does in you also,"}}
+  3:
+    0:
+      morning-prayer: {ref: Ezek 37:12b-14, parts: {"37:12b": "The Lord GOD says:"}}
+      terce: Rom 8:15-16
+      sext: Rom 8:22-23
+      none: 2 Tim 1:9
+      evening-prayer: 1 Pet 1:3-5
+    1:
+      morning-prayer: Jas 2:12-13
+      terce: 2 Cor 13:11
+      sext: Rom 6:22
+      none: Col 1:21-22
+      evening-prayer: Jas 4:11-12
+    2:
+      morning-prayer: 1 John 4:14-15
+      terce: Jer 22:3
+      sext: Deut 15:7-8
+      none: Prov 22:22-23
+      evening-prayer: Rom 12:9-12
+    3:
+      morning-prayer: {ref: "Job 1:21; 2:10b", parts: {"2:10b": "Shall we receive good"}}
+      terce: 1 Cor 13:4-7
+      sext: "1 Cor 13:8-9, 13"
+      none: Col 3:14-15
+      evening-prayer: Eph 3:20-21
+    4:
+      morning-prayer: {ref: 1 Pet 4:10-11a, parts: {"4:11a": "through Jesus Christ,"}}
+      terce: Wis 19:22
+      sext: Deut 4:7
+      none: {ref: Est 10:6b, webc: ESG 10:9}
+      evening-prayer: 1 Pet 3:8-9
+    5:
+      morning-prayer: {ref: 2 Cor 12:9b-10, parts: {"12:9b": "Most gladly"}}
+      terce: {ref: Rom 1:16b-17, parts: {"1:16b": "it is the power of God"}}
+      sext: Rom 3:21-22
+      none: Eph 2:8-9
+      evening-prayer: Jas 1:2-4
+    6:
+      morning-prayer: Phil 2:14-15
+      terce: 1 Sam 15:22
+      sext: "Gal 5:26; 6:2"
+      none: Mic 6:8
+      evening-prayer: Heb 13:20-21
+  4:
+    0:
+      morning-prayer: "2 Tim 2:8, 11-13"
+      terce: 1 Cor 6:19-20
+      sext: Deut 10:12
+      none: {ref: Song 8:6b-7a, parts: {"8:6b": "for love is strong as death.", "8:7a": "neither can floods drown it."}}
+      evening-prayer: Heb 12:22-24
+    1:
+      morning-prayer: Jdt 8:25-27
+      terce: Lev 20:26
+      sext: "Wis 15:1, 3"
+      none: {ref: Bar 4:21b-22, parts: {"4:21b": "Cry to God"}}
+      evening-prayer: 1 Thess 3:12-13
+    2:
+      morning-prayer: Isa 55:1
+      terce: 1 John 3:17-18
+      sext: "Deut 30:11, 14"
+      none: Isa 55:10-11
+      evening-prayer: Col 3:16
+    3:
+      morning-prayer: {ref: Deut 4:39-40a, parts: {"4:40a": "which I command you today,"}}
+      terce: "1 Cor 10:24, 31"
+      sext: Col 3:17
+      none: Col 3:23-24
+      evening-prayer: 1 John 2:3-6
+    4:
+      morning-prayer: Rom 8:18-21
+      terce: 1 John 3:23-24
+      sext: Wis 1:1-2
+      none: {ref: Heb 12:1b-2, parts: {"12:1b": "lay aside every weight"}}
+      evening-prayer: Col 1:23
+    5:
+      morning-prayer: {ref: Gal 2:19b-20, webc: GAL 2:20}
+      terce: {ref: "Rom 12:17a, 19b, 20a, 21", parts: {"12:17a": "evil for evil.", "12:19b": "For it is written"}, webc: "ROM 12:17a, 19b, 20b-20c, 21"}
+      sext: 1 John 3:16
+      none: 1 John 4:9-11
+      evening-prayer: Rom 8:1-2
+    6:
+      morning-prayer: {ref: 2 Pet 3:13-15a, parts: {"3:15a": "as salvation;"}}
+      terce: {ref: Dan 6:27b-28a, webc: DAG 6:26b-27a, parts: {"6:26b": "for he is the living God", "6:27a": "in heaven and in earth,"}}
+      sext: Rom 15:5-7
+      none: {ref: "Phil 4:8, 9b", parts: {"4:9b": "and the God of peace"}}
+      evening-prayer: 2 Pet 1:19-21
+
+# Hymns (texts in psalter/hymns.yaml). Which Latin hymn each hour sings follows the psalter of the
+# Liturgia Horarum as printed in the Liber Hymnarius (1983), from its index in sources.yaml:
+# liber-hymnarius-index (facts only). The Office of Readings takes the hymn for the night.
+# Weeks 2 and 4 list only what differs from weeks 1 and 3. Where no public-domain translation was
+# found, the hour keeps the hymn of weeks 1 and 3; where weeks 1 and 3 have none, the hymn of the
+# Roman Breviary for the same hour is used:
+#   - weeks 1 and 3: Tuesday Morning Prayer (Pergrata mundo) → Ales diei nuntius; Thursday Morning
+#     Prayer (Sol ecce surgit igneus) → Lux ecce surgit aurea;
+#   - weeks 2 and 4: the Office of Readings of Sunday (Mediae noctis), Monday (Ipsum nunc nobis),
+#     Wednesday (O sator rerum), Friday (Galli cantu) and Saturday (Lux aeterna); Morning Prayer of
+#     Monday to Saturday except Thursday; Evening Prayer I and of Monday to Friday; the daytime hours
+#     (Certum tenentes, Dicamus laudes, Ternis horarum).
+hymns:
+  daytime: {terce: nunc-sancte, sext: rector-potens, none: rerum-deus}
+  night-prayer: te-lucis
+  weeks-1-3:
+    0: {office-of-readings: primo-die, morning-prayer: aeterne-rerum, evening-prayer: lucis-creator}
+    1: {office-of-readings: somno-refectis, morning-prayer: splendor-paternae, evening-prayer: immense-caeli}
+    2: {office-of-readings: consors-paterni, morning-prayer: ales-diei, evening-prayer: telluris-alme}
+    3: {office-of-readings: rerum-creator, morning-prayer: nox-et-tenebrae, evening-prayer: caeli-deus}
+    4: {office-of-readings: nox-atra, morning-prayer: lux-ecce, evening-prayer: magnae-deus}
+    5: {office-of-readings: tu-trinitatis, morning-prayer: aeterna-caeli, evening-prayer: hominis-superne}
+    6: {office-of-readings: summae-parens, morning-prayer: aurora-iam, evening-prayer: deus-creator}
+  weeks-2-4:
+    0: {morning-prayer: ecce-iam-noctis, evening-prayer: iam-sol}
+    2: {office-of-readings: nocte-surgentes}
+    4: {office-of-readings: ales-diei, morning-prayer: iam-lucis}
