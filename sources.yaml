@@ -255,6 +255,7 @@
   title: Prayers and antiphons translated from the Latin for this repository
   author: The contributors of this repository (translations); Latin texts of the Roman Missal and the Roman Breviary before 1962
   license: CC BY-SA 4.0 (the translations); public domain (the Latin texts)
+  url: https://www.divinumofficium.com/
   notes: >-
     The collects of the seasons, of the saints and of the Commons, and the "O" antiphons
     (seasons/collects.yaml), translated directly from the
@@ -265,6 +266,7 @@
   title: romcal, the General Roman Calendar
   author: Julian Pereira and the contributors of romcal
   license: MIT (Copyright (c) 2018 Julian Pereira); only facts and the names of the celebrations are taken
+  url: https://github.com/romcal/romcal
   notes: >-
     The celebrations of the General Roman Calendar in seasons/saints.yaml (calendar): their dates, ranks
     and English names, as the romcal project lists them (general-roman-index.ts and locales/en.ts). A
