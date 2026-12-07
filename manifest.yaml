@@ -3,3 +3,4 @@ package.name: Breviary Prayer Book (open texts)
 package.language: en
 schema.version: "1"
 package.require-sources: "true"
+package.repository: buliasz/liturgia-horarum-texts
