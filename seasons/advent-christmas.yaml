@@ -1,0 +1,391 @@
+# Advent and the Christmas season: what tools/seasons.py (called by tools/generate_psalter.py) writes in
+# seasons/<key>/… and sanctorale/<MM>/… . Facts only, the texts come from the sources named:
+#
+# - first: the biblical reading of the Office of Readings (the index of catholic-resources.org,
+#   sources.yaml: catholic-resources-office-of-readings), quoted from the World English Bible (Catholic);
+#   the index has no reading of its own for the fourth Sunday of Advent and the second Sunday after
+#   Christmas (the Liturgy of the Hours reads there the reading of the date): one of the readings of the
+#   season is repeated;
+# - second: the second reading, from the Fathers in the editions of seasons/fathers.yaml (`works` there and
+#   below). Where the index names a reading that has no free English translation, another passage of the
+#   Fathers on the same mystery is read (most often a sermon of Saint Leo the Great);
+# - short readings: the index of short readings of catholic-resources.org (catholic-resources-short-readings);
+#   a part of a verse given by a letter is read whole when the verse is not divided into lines in WEBC;
+# - antiphons of the gospel canticles and of the invitatory, responsories: verses of the Gospels and of the
+#   Psalms chosen for this repository (written-for-this-repository), or the "O" antiphons translated from
+#   the Latin (seasons/collects.yaml, `antiphons`);
+# - prayers: seasons/collects.yaml; intercessions: seasons/intercessions.yaml; hymns: seasons/hymns.yaml
+#   (or psalter/hymns.yaml).
+#
+# `seasons` gives what the days of a season have in common; `keys` the season files (one file for each
+# psalter week and weekday the key has in the calendar, tools/calendar_keys.py); `celebrations` the
+# celebrations of a date (sanctorale). A Sunday key gives Evening Prayer I under weekday 6.
+
+works:
+  leo-sermon-12:
+    {file: npnf212, at: ["Sermon XII."], until: "Sermon XVI.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the fast of the tenth month by Saint Leo the Great, pope"}
+  leo-sermon-16:
+    {file: npnf212, at: ["Sermon XVI."], until: "Sermon XVII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the fast of the tenth month by Saint Leo the Great, pope"}
+  leo-sermon-17:
+    {file: npnf212, at: ["Sermon XVII."], until: "Sermon XIX.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the fast of the tenth month by Saint Leo the Great, pope"}
+  leo-sermon-19:
+    {file: npnf212, at: ["Sermon XIX."], until: "Sermon XXI.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the fast of the tenth month by Saint Leo the Great, pope"}
+  leo-sermon-21:
+    {file: npnf212, at: ["Sermon XXI."], until: "Sermon XXII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Nativity of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-22:
+    {file: npnf212, at: ["Sermon XXII."], until: "Sermon XXIII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Nativity of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-23:
+    {file: npnf212, at: ["Sermon XXIII."], until: "Sermon XXIV.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Nativity of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-24:
+    {file: npnf212, at: ["Sermon XXIV."], until: "Sermon XXVI.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Nativity of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-26:
+    {file: npnf212, at: ["Sermon XXVI."], until: "Sermon XXVII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Nativity of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-28:
+    {file: npnf212, at: ["Sermon XXVIII."], until: "Sermon XXXI.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Nativity of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-31:
+    {file: npnf212, at: ["Sermon XXXI."], until: "Sermon XXXIII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Epiphany by Saint Leo the Great, pope"}
+  leo-sermon-33:
+    {file: npnf212, at: ["Sermon XXXIII."], until: "Sermon XXXIV.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Epiphany by Saint Leo the Great, pope"}
+  leo-sermon-34:
+    {file: npnf212, at: ["Sermon XXXIV."], until: "Sermon XXXVI.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Epiphany by Saint Leo the Great, pope"}
+  leo-sermon-36:
+    {file: npnf212, at: ["Sermon XXXVI."], until: "Sermon XXXIX.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Epiphany by Saint Leo the Great, pope"}
+  leo-letter-31:
+    {file: npnf212, at: ["Letter XXXI."], until: "Letter XXXII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a letter to Pulcheria Augusta by Saint Leo the Great, pope"}
+  cyril-lecture-12:
+    {file: npnf207, at: ["Lecture XII."], until: "Lecture XIII.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  cyril-lecture-15:
+    {file: npnf207, at: ["Lecture XV."], until: "Lecture XVI.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  gregory-nazianzen-38:
+    {file: npnf207, at: ["Oration XXXVIII."], until: "Oration XXXIX.", sections: roman-text, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Nativity of the Lord by Saint Gregory Nazianzen, bishop"}
+  gregory-nazianzen-39:
+    {file: npnf207, at: ["Oration XXXIX."], until: "Oration XL.", sections: roman-text, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Holy Lights by Saint Gregory Nazianzen, bishop"}
+  gregory-nazianzen-45:
+    {file: npnf207, at: ["Oration XLV."], until: "Oration on the Nativity, cc. XIII-XIV.", sections: roman-text,
+     source: nicene-post-nicene-fathers, title: "a sermon on Easter by Saint Gregory Nazianzen, bishop"}
+  augustine-psalm-38:
+    {file: npnf108, at: ["Psalm XXXVIII."], until: "Psalm XXXIX.", source: nicene-post-nicene-fathers,
+     title: "the Expositions on the Psalms by Saint Augustine, bishop"}
+  augustine-psalm-110:
+    {file: npnf108, at: ["Psalm CX."], until: "Psalm CXI.", source: nicene-post-nicene-fathers,
+     title: "the Expositions on the Psalms by Saint Augustine, bishop"}
+  augustine-john-17:
+    {file: npnf107, at: ["Tractate XVII."], until: "Tractate XVIII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-1-john-1:
+    {file: npnf107, at: ["Homily I."], until: "Homily II.", source: nicene-post-nicene-fathers,
+     title: "the Homilies on the First Letter of John by Saint Augustine, bishop"}
+  irenaeus-4-20:
+    {file: anf01, at: ["Against Heresies: Book IV", "Chapter XX.--That one God formed all things..."],
+     until: "Chapter XXI.--Abraham's faith...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-5-19:
+    {file: anf01, at: ["Against Heresies: Book V", "Chapter XIX.--A comparison is instituted..."],
+     until: "Chapter XX.--Those pastors are to be heard...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-5-20:
+    {file: anf01, at: ["Against Heresies: Book V", "Chapter XX.--Those pastors are to be heard..."],
+     until: "Chapter XXI.--Christ is the head...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-5-21:
+    {file: anf01, at: ["Against Heresies: Book V", "Chapter XXI.--Christ is the head..."],
+     until: "Chapter XXII.--The true Lord...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  hippolytus-noetus:
+    {file: anf05, at: ["Against the Heresy of One Noetus."], until: "The Discourse on the Holy Theophany.",
+     source: ante-nicene-fathers, title: "the treatise Against the Heresy of Noetus by Saint Hippolytus, priest and martyr"}
+  hippolytus-theophany:
+    {file: anf05, at: ["The Discourse on the Holy Theophany."], until: "Fragments of Discourses or Homilies.",
+     source: ante-nicene-fathers, title: "the discourse on the Holy Theophany attributed to Saint Hippolytus, priest and martyr"}
+  hippolytus-refutation-10-29:
+    {file: anf05, at: ["Chapter XXIX.--The Doctrine of the Truth Continued."], until: "Chapter XXX.--The Author's Concluding Address.",
+     first: 1, source: ante-nicene-fathers, title: "the Refutation of All Heresies by Saint Hippolytus, priest and martyr"}
+  cyprian-patience:
+    {file: anf05, at: ["Treatise IX."], until: "Treatise X.", source: ante-nicene-fathers,
+     title: "the treatise On the Advantage of Patience by Saint Cyprian, bishop and martyr"}
+  imitation-2-2:
+    {file: imitation-benham, gutenberg: true, at: ["THE SECOND BOOK", "CHAPTER II", "Of lowly submission"], until: "CHAPTER III",
+     first: 1, source: imitation-of-christ-benham, title: "the Imitation of Christ"}
+  imitation-2-3:
+    {file: imitation-benham, gutenberg: true, at: ["THE SECOND BOOK", "CHAPTER III", "Of the good, peaceable man"], until: "CHAPTER IV",
+     first: 1, source: imitation-of-christ-benham, title: "the Imitation of Christ"}
+
+seasons:
+  advent:
+    hymns: {office-of-readings: verbum-supernum-prodiens-advent, morning-prayer: en-clara-vox, evening-prayer: creator-alme-siderum}
+    invitatory: {ref: Isa 40:3, lines: "2"}
+    responsories:
+      morning-prayer: {ref: Ps 85:7-8, lines: [3, 4, 1]}
+      evening-prayer: {ref: Ps 80:3-4, lines: [1, 2, 3]}
+    intercessions:
+      morning-prayer: [advent-morning-1, advent-morning-2]
+      evening-prayer: [advent-evening-1, advent-evening-2]
+    oor-responsories:
+      # by weekday (Sunday first), after the first and after the second reading
+      1: [{ref: Isa 40:10}, {ref: Isa 35:4, lines: [3, 4, 2]}, {ref: Isa 45:8}, {ref: Isa 60:1-2, lines: [1, 2, 5]},
+          {ref: Isa 11:1-2}, {ref: Isa 26:8-9}, {ref: Isa 52:7, lines: [1, 2, 5]}]
+      2: [{ref: Ps 24:7}, {ref: Ps 85:10-11}, {ref: Ps 72:6-7}, {ref: Ps 130:5-6, lines: [1, 3, 4]},
+          {ref: Ps 98:8-9, lines: [3, 4, 5]}, {ref: Ps 25:1-3, lines: [1, 2, 5]}, {ref: Ps 102:13-14, lines: [3, 4, 1]}]
+    short-readings:
+      0: {morning-prayer: Rom 13:11-12, terce: Rom 13:13-14a, sext: 1 Thess 3:12-13, none: "2 Thess 1:6a, 7, 10a",
+          evening-prayer: Phil 4:4-5, evening-prayer-1: 1 Thess 5:23-24}
+      1: {morning-prayer: Isa 2:3b, terce: Isa 10:20-21, sext: "Isa 10:24a, 27", none: Isa 13:22b-14:1a, evening-prayer: Phil 3:20b-21}
+      2: {morning-prayer: Gen 49:10, terce: Jer 23:5, sext: Jer 23:6, none: Ezek 34:15-16, evening-prayer: 1 Cor 1:7b-9}
+      3: {morning-prayer: Isa 7:14b-15, terce: Isa 2:11-12, sext: Isa 12:2, none: Dan 9:19, evening-prayer: 1 Cor 4:5}
+      4: {morning-prayer: Isa 45:8, terce: Mic 5:3-4a, sext: "Hag 2:6b, 9", none: Mal 3:20, evening-prayer: "Jas 5:7-8, 9b"}
+      5: {morning-prayer: "Jer 30:21a, 22", terce: "Jer 29:11, 13", sext: Jer 30:18a, none: Bar 3:5-6a, evening-prayer: 2 Pet 3:8b-9}
+      6: {morning-prayer: Isa 11:1-3a, terce: Isa 4:2, sext: Isa 4:3, none: Isa 61:11}
+  late-advent:
+    like: advent
+    invitatory: {ref: Phil 4:5}
+  christmas:
+    hymns: {office-of-readings: jesu-redemptor-omnium, morning-prayer: a-solis-ortus, evening-prayer: jesu-redemptor-omnium}
+    invitatory: {ref: Luke 2:11}
+    responsories:
+      morning-prayer: {ref: Ps 98:2-3, lines: [1, 2, 4]}
+      evening-prayer: {ref: Ps 2:7, lines: [2, 3, 1]}
+    oor-responsories:
+      1: [{ref: Ps 98:1}, {ref: Ps 96:1-3, lines: [1, 2, 6]}, {ref: Isa 61:10}, {ref: Zech 9:9}, {ref: Mic 5:1},
+          {ref: Ps 85:12-13}, {ref: Ps 72:17-19, lines: [1, 2, 4]}]
+      2: [{ref: Ps 19:6-7}, {ref: Ps 45:3}, {ref: Ps 72:17-19, lines: [5, 6, 7]}, {ref: Isa 60:1-2},
+          {ref: Isa 40:9, lines: [2, 3, 4]}, {ref: Isa 11:1-2}, {ref: Ps 118:26-27}]
+    intercessions:
+      morning-prayer: [christmas-morning-1, christmas-morning-2]
+      evening-prayer: [christmas-evening-1, christmas-evening-2]
+    short-readings:
+      # The days from 2 January to the Epiphany; the same texts follow the Epiphany.
+      1: {morning-prayer: Isa 49:8-9, terce: 1 Tim 1:15, sext: Rev 21:23-24, none: 1 John 1:5, evening-prayer: Col 1:13-15}
+      2: {morning-prayer: Isa 62:11-12, terce: Isa 2:3-4, sext: Isa 9:1, none: Isa 60:4-5, evening-prayer: "1 John 1:5b, 7"}
+      3: {morning-prayer: Isa 45:22-23, terce: Jer 31:7-8, sext: Jer 31:11-12, none: Zech 8:7-8, evening-prayer: Rom 8:3-4}
+      4: {morning-prayer: Wis 7:26-27, terce: Ezek 20:41-42a, sext: Ezek 34:11-12, none: Mic 2:12, evening-prayer: 1 John 5:20}
+      5: {morning-prayer: Isa 61:1-2a, terce: Isa 11:1-3a, sext: Isa 42:1, none: Isa 49:6, evening-prayer: Acts 10:37-38}
+      6: {morning-prayer: Isa 9:5, terce: Deut 4:7, sext: Isa 12:5-6, none: Tob 14:6-7}
+      octave: {morning-prayer: Heb 1:1-2, terce: Titus 2:11-12, sext: 1 John 4:9, none: Acts 10:36, evening-prayer: 1 John 1:1-3}
+  epiphany:
+    like: christmas
+    hymns: {office-of-readings: crudelis-herodes, morning-prayer: o-sola-magnarum-urbium, evening-prayer: crudelis-herodes}
+    invitatory: {ref: Matt 2:2}
+    oor-responsories:
+      1: [{ref: Isa 60:6, lines: [3, 4, 5]}, {ref: Isa 60:1-2}, {ref: Ps 72:10-11}, {ref: Isa 60:6, lines: [3, 4, 5]},
+          {ref: Isa 60:1-2}, {ref: Ps 72:10-11}, {ref: Isa 60:6, lines: [3, 4, 5]}]
+      2: [{ref: Ps 72:10-11, lines: [3, 4, 1]}, {ref: Ps 96:1-3, lines: [1, 2, 6]}, {ref: Ps 98:1},
+          {ref: Ps 72:10-11, lines: [3, 4, 1]}, {ref: Ps 96:1-3, lines: [1, 2, 6]}, {ref: Ps 98:1}, {ref: Ps 72:10-11, lines: [3, 4, 1]}]
+    responsories:
+      morning-prayer: {ref: Ps 72:10-11, lines: [3, 4, 1]}
+      evening-prayer: {ref: Ps 72:10-11, lines: [1, 2, 3]}
+    intercessions:
+      morning-prayer: [epiphany-morning]
+      evening-prayer: [epiphany-evening]
+
+keys:
+  advent-sunday-1:
+    season: advent
+    collect: advent-1
+    days:
+      0: {first: Isa 1:1-18, second: {work: cyril-lecture-15, sections: "1-3", address: "15, 1-3"},
+          morning-prayer: {ref: Matt 24:42}, evening-prayer: {ref: Luke 21:28}}
+      6: {evening-prayer: {ref: Mark 13:33}}
+  advent-week-1:
+    season: advent
+    collect: advent-1
+    days:
+      1: {first: "Isa 1:21-27; 2:1-5", second: {work: leo-sermon-19, sections: "1", address: "19, 1"}}
+      2: {first: "Isa 2:6-22; 4:2-6", second: {work: gregory-nazianzen-45, sections: "9", address: "45, 9"}}
+      3: {first: Isa 5:1-7, second: {work: leo-sermon-12, sections: "1", address: "12, 1"}}
+      4: {first: "Isa 16:1-5; 17:4-8", second: {work: leo-sermon-12, sections: "2", address: "12, 2"}}
+      5: {first: Isa 19:16-25, second: {work: leo-sermon-12, sections: "3", address: "12, 3"}}
+      6: {first: Isa 21:6-12, second: {work: cyprian-patience, sections: "13; 15", address: "13. 15"}}
+  advent-sunday-2:
+    season: advent
+    collect: advent-2
+    days:
+      0: {first: Isa 22:8b-23, second: {work: cyril-lecture-15, sections: "19-20", address: "15, 19-20"},
+          morning-prayer: {ref: Matt 3:2}, evening-prayer: {ref: Luke 3:6}}
+      6: {evening-prayer: {ref: Isa 40:3, lines: "2-3"}}
+  advent-week-2:
+    season: advent
+    collect: advent-2
+    days:
+      1: {first: Isa 24:1-18, second: {work: leo-sermon-16, sections: "1-2", address: "16, 1-2"}}
+      2: {first: Isa 24:19-25:5, second: {work: leo-sermon-17, sections: "1", address: "17, 1"}}
+      3: {first: Isa 25:6-26:6, second: {work: augustine-psalm-110, sections: "1-3", address: "Ps 109 (110), 1-3"}}
+      4: {first: Isa 26:7-21, second: {work: leo-sermon-19, sections: "2", address: "19, 2"}}
+      5: {first: Isa 27:1-13, second: {parts: [{work: irenaeus-5-19, sections: "1"}, {work: irenaeus-5-20, sections: "2"},
+          {work: irenaeus-5-21, sections: "1"}], address: "5, 19, 1; 20, 2; 21, 1"}}
+      6: {first: Isa 29:1-8, second: {work: leo-sermon-19, sections: "3", address: "19, 3"}}
+  advent-sunday-3:
+    season: advent
+    collect: advent-3
+    days:
+      0: {first: Isa 29:13-24, second: {work: cyril-lecture-12, sections: "7-8", address: "12, 7-8"},
+          morning-prayer: {ref: Matt 11:3}, evening-prayer: {ref: Matt 11:11}}
+      6: {evening-prayer: {ref: Phil 4:4}}
+  advent-week-3:
+    season: advent
+    collect: advent-3
+    days:
+      1: {first: Isa 30:18-26, second: {work: cyril-lecture-12, sections: "15-16", address: "12, 15-16"}}
+      2: {first: "Isa 30:27-33; 31:4-9", second: {parts: [{work: imitation-2-2, sections: "1-2"}, {work: imitation-2-3, sections: "1-3"}],
+          address: "2, 2-3"}}
+      3: {first: "Isa 31:1-3; 32:1-8", second: {work: irenaeus-4-20, sections: "4-5", address: "4, 20, 4-5"}, collect: advent-3-wednesday}
+      4: {first: Isa 32:15-33:6, second: {work: cyril-lecture-12, sections: "20-21", address: "12, 20-21"}}
+      5: {first: Isa 33:7-24, second: {work: augustine-psalm-38, sections: "13-14", address: "Ps 37 (38), 13-14"}, collect: advent-3-friday}
+      6: {first: Isa 33:7-24, second: {work: leo-sermon-24, sections: "1", address: "24, 1"}, collect: advent-3-saturday}
+  advent-sunday-4:
+    season: advent
+    collect: advent-4
+    days:
+      0: {first: "Isa 51:17-52:2, 7-10", second: {work: leo-sermon-22, sections: "2", address: "22, 2"},
+          morning-prayer: {ref: Luke 1:38}, evening-prayer: {ref: Matt 1:23}}
+      6: {evening-prayer: {ref: Isa 7:14}}
+  advent-week-4:
+    # Its weekdays are always the days from 17 to 24 December (celebrations below); the file is a fallback.
+    season: late-advent
+    collect: advent-4
+    days:
+      1: {first: Isa 45:1-13, second: {work: leo-letter-31, sections: "2-3", address: "31, 2-3"}}
+      2: {first: Isa 46:1-13, second: {work: leo-letter-31, sections: "2-3", address: "31, 2-3"}}
+      3: {first: Isa 47:1-15, second: {work: leo-letter-31, sections: "2-3", address: "31, 2-3"}}
+      4: {first: Isa 48:1-11, second: {work: leo-letter-31, sections: "2-3", address: "31, 2-3"}}
+      5: {first: Isa 49:14-50:1, second: {work: leo-letter-31, sections: "2-3", address: "31, 2-3"}}
+      6: {first: Isa 51:1-11, second: {work: leo-letter-31, sections: "2-3", address: "31, 2-3"}}
+  christmas-octave:
+    # The Sunday within the octave is the feast of the Holy Family (with Evening Prayer I on Saturday);
+    # the weekdays are celebrations of their own (sanctorale); this file is a fallback for them.
+    season: christmas
+    collect: christmas-day
+    short-readings: octave
+    days:
+      0: {first: Eph 5:21-6:4, second: {work: gregory-nazianzen-38, sections: "16-17", address: "38, 16-17"},
+          name: holy-family, collect: holy-family,
+          short-readings: {morning-prayer: Deut 5:16, terce: Col 3:12-13, sext: Col 3:14-15, none: Col 3:17, evening-prayer: Phil 2:6-7},
+          morning-prayer: {ref: Luke 2:52}, evening-prayer: {ref: Matt 2:14}}
+      1: {first: Col 1:1-14, second: {work: leo-sermon-23, sections: "1-2", address: "23, 1-2"}}
+      2: {first: Col 1:1-14, second: {work: leo-sermon-23, sections: "1-2", address: "23, 1-2"}}
+      3: {first: Col 1:1-14, second: {work: leo-sermon-23, sections: "1-2", address: "23, 1-2"}}
+      4: {first: Col 1:1-14, second: {work: leo-sermon-23, sections: "1-2", address: "23, 1-2"}}
+      5: {first: Col 1:1-14, second: {work: leo-sermon-23, sections: "1-2", address: "23, 1-2"}}
+      6: {first: Col 1:1-14, second: {work: leo-sermon-23, sections: "1-2", address: "23, 1-2"},
+          evening-prayer: {ref: Luke 2:51}, evening-collect: holy-family,
+          evening-short-reading: 2 Cor 8:9}
+  christmas-sunday-2:
+    season: christmas
+    collect: holy-name
+    short-readings: octave
+    days:
+      0: {first: Col 1:15-2:3, second: {work: gregory-nazianzen-38, sections: "13", address: "38, 13"},
+          morning-prayer: {ref: John 1:12}, evening-prayer: {ref: John 1:16}}
+      6: {evening-prayer: {ref: John 1:5}, evening-short-reading: 1 John 5:20}
+  christmas-season:
+    # The weekdays from 2 January to the Baptism of the Lord (before and after the Epiphany).
+    season: christmas
+    collect: christmas-sunday
+    days:
+      1: {first: Col 2:16-3:4, second: {work: leo-sermon-22, sections: "3-4", address: "22, 3-4"}}
+      2: {first: Col 3:5-16, second: {work: augustine-john-17, sections: "7-9", address: "17, 7-9"}}
+      3: {first: Col 3:17-4:1, second: {work: leo-sermon-24, sections: "6", address: "24, 6"}}
+      4: {first: Col 4:2-18, second: {work: leo-sermon-28, sections: "2-3", address: "28, 2-3"}}
+      5: {first: Isa 42:1-8, second: {work: leo-sermon-34, sections: "3", address: "34, 3"}}
+      6: {first: Isa 61:1-11, second: {work: leo-sermon-26, sections: "4", address: "26, 4"}}
+  baptism-of-the-lord:
+    season: epiphany
+    collect: baptism-of-the-lord
+    short-readings: {morning-prayer: Isa 61:1-2a, terce: Isa 11:1-3a, sext: Isa 42:1, none: Isa 49:6, evening-prayer: Acts 10:37-38}
+    days:
+      0: {first: "Isa 42:1-9; 49:1-9", second: {work: gregory-nazianzen-39, sections: "15-16; 20", address: "39, 15-16. 20"},
+          morning-prayer: {ref: Mark 1:11}, evening-prayer: {ref: John 1:29}}
+      6: {evening-prayer: {ref: John 1:32}, evening-short-reading: Acts 10:37-38}
+
+# Celebrations of a date. `eve` adds Evening Prayer I on the day before (a file of its own).
+celebrations:
+  - {date: "12-17", name: "17 December", season: late-advent, collect: advent-3-wednesday, rule: replaces-feria,
+     first: Isa 45:1-13, second: {work: leo-letter-31, sections: "2-3", address: "31, 2-3"},
+     short-readings: 6, evening-short-reading: 1 Thess 5:23-24,
+     morning-prayer: {ref: Matt 1:1}, evening-prayer: {antiphon: o-sapientia}}
+  - {date: "12-18", name: "18 December", season: late-advent, collect: advent-4, rule: replaces-feria,
+     first: Isa 46:1-13, second: {work: Diogn, ref: "8:5-9:6", address: "8, 5-9, 6"},
+     short-readings: 0, morning-prayer: {ref: Matt 1:21}, evening-prayer: {antiphon: o-adonai}}
+  - {date: "12-19", name: "19 December", season: late-advent, collect: advent-3-friday, rule: replaces-feria,
+     first: "Isa 47:1, 3b-15", second: {work: irenaeus-3-20, sections: "2-3", address: "3, 20, 2-3"},
+     short-readings: 1, morning-prayer: {ref: Luke 1:14}, evening-prayer: {antiphon: o-radix}}
+  - {date: "12-20", name: "20 December", season: late-advent, collect: advent-2, rule: replaces-feria,
+     first: Isa 48:1-11, second: {work: leo-sermon-22, sections: "2", address: "22, 2"},
+     short-readings: 2, morning-prayer: {ref: Luke 1:31}, evening-prayer: {antiphon: o-clavis}}
+  - {date: "12-21", name: "21 December", season: late-advent, collect: advent-3, rule: replaces-feria,
+     first: "Isa 48:12-21; 49:9b-13", second: {work: leo-sermon-24, sections: "2-3", address: "24, 2-3"},
+     short-readings: 3, morning-prayer: {ref: Luke 1:45}, evening-prayer: {antiphon: o-oriens}}
+  - {date: "12-22", name: "22 December", season: late-advent, collect: advent-3-saturday, rule: replaces-feria,
+     first: Isa 49:14-50:1, second: {work: leo-sermon-26, sections: "3", address: "26, 3"},
+     short-readings: 4, morning-prayer: {ref: Luke 1:48}, evening-prayer: {antiphon: o-rex-gentium}}
+  - {date: "12-23", name: "23 December", season: late-advent, collect: advent-4, rule: replaces-feria,
+     first: Isa 51:1-11, second: {work: hippolytus-noetus, sections: "9-12", address: "9-12"},
+     short-readings: 5, morning-prayer: {ref: Luke 1:76}, evening-prayer: {antiphon: o-emmanuel}}
+  - {date: "12-24", name: "24 December", season: late-advent, collect: christmas-eve, rule: replaces-feria,
+     first: "Isa 51:17-52:2, 7-10", second: {work: leo-sermon-22, sections: "1", address: "22, 1"},
+     short-readings: 6, morning-prayer: {ref: Luke 1:69}, hours: [invitatory, office-of-readings, morning-prayer, terce, sext, none]}
+  - {date: "12-25", name: "THE NATIVITY OF THE LORD", rank: solemnity, season: christmas, psalmody: sunday,
+     collect: {default: christmas-day, office-of-readings: christmas-night, morning-prayer: christmas-dawn},
+     first: Isa 11:1-10, second: {work: leo-sermon-21, sections: "1-3", address: "21, 1-3"},
+     short-readings: {morning-prayer: Heb 1:1-2, terce: Titus 2:11-12, sext: 1 John 4:9, none: Acts 10:36, evening-prayer: 1 John 1:1-3},
+     morning-prayer: {ref: Luke 2:14}, evening-prayer: {ref: John 1:14},
+     eve: {evening-prayer: {ref: Isa 9:5}, short-reading: Gal 4:4-5}}
+  - {date: "12-26", name: "SAINT STEPHEN, THE FIRST MARTYR", rank: feast, season: christmas, collect: stephen,
+     first: "Acts 6:8-7:2a, 44-49", second: {work: gregory-nazianzen-38, sections: "4", address: "38, 4"},
+     short-readings: {morning-prayer: Acts 6:2b-5a, terce: 1 Pet 5:10-11, sext: Jas 1:12, none: "Wis 3:1-2a, 3b", evening-prayer: "1 John 1:5b, 7"},
+     morning-prayer: {ref: Acts 7:59}, evening-prayer: {ref: Luke 2:19}, evening-collect: christmas-day}
+  - {date: "12-27", name: "SAINT JOHN, APOSTLE AND EVANGELIST", rank: feast, season: christmas, collect: john-apostle,
+     first: 1 John 1:1-2:3, second: {work: augustine-1-john-1, sections: "1; 3", address: "1, 1. 3"},
+     short-readings: {morning-prayer: Acts 4:19-20, terce: 2 Cor 5:19b-20, sext: "Acts 5:12a, 14", none: Acts 5:41-42, evening-prayer: Rom 8:3-4},
+     morning-prayer: {ref: John 21:24}, evening-prayer: {ref: Luke 2:17-18}, evening-collect: christmas-day}
+  - {date: "12-28", name: "THE HOLY INNOCENTS, MARTYRS", rank: feast, season: christmas, collect: holy-innocents,
+     hymns: {office-of-readings: audit-tyrannus, morning-prayer: salvete-flores-martyrum},
+     first: Exod 1:8-16, 22, second: {work: gregory-nazianzen-38, sections: "18", address: "38, 18"},
+     short-readings: {morning-prayer: Jer 31:15, terce: Lam 1:16, sext: Lam 2:11, none: "Jer 31:16a, 17a", evening-prayer: Eph 2:3b-5},
+     morning-prayer: {ref: Matt 2:18}, evening-prayer: {ref: Luke 2:20}, evening-collect: christmas-day}
+  - {date: "12-29", name: "29 December", season: christmas, collect: christmas-day, rule: replaces-feria,
+     first: Col 1:1-14, second: {work: leo-sermon-23, sections: "1-2", address: "23, 1-2"},
+     short-readings: octave, morning-prayer: {ref: Luke 2:30-31}, evening-prayer: {ref: Luke 2:32}}
+  - {date: "12-30", name: "30 December", season: christmas, collect: christmas-day, rule: replaces-feria,
+     first: Col 1:15-2:3, second: {work: hippolytus-refutation-10-29, sections: "1", address: "10, 29"},
+     short-readings: {morning-prayer: Isa 9:6, terce: Deut 4:7, sext: Isa 12:5-6, none: Tob 14:6-7, evening-prayer: 2 Pet 1:3-4},
+     morning-prayer: {ref: Luke 2:38}, evening-prayer: {ref: Luke 2:40}}
+  - {date: "12-30", name: "THE HOLY FAMILY OF JESUS, MARY AND JOSEPH", rank: feast, season: christmas, collect: holy-family,
+     rule: active-if-sunday, arg: "12-25", order: 2,
+     first: Eph 5:21-6:4, second: {work: gregory-nazianzen-38, sections: "16-17", address: "38, 16-17"},
+     short-readings: {morning-prayer: Deut 5:16, terce: Col 3:12-13, sext: Col 3:14-15, none: Col 3:17, evening-prayer: Phil 2:6-7},
+     morning-prayer: {ref: Luke 2:52}, evening-prayer: {ref: Matt 2:14}}
+  - {date: "12-31", name: "31 December", season: christmas, collect: christmas-day, rule: replaces-feria,
+     first: Col 2:4-15, second: {work: leo-sermon-26, sections: "2-3", address: "26, 2-3"},
+     short-readings: {morning-prayer: Isa 4:2-3, terce: Isa 45:13, sext: Isa 48:20, none: Isa 65:1},
+     morning-prayer: {ref: John 1:14}, hours: [invitatory, office-of-readings, morning-prayer, terce, sext, none]}
+  - {date: "01-01", name: "MARY, THE HOLY MOTHER OF GOD", rank: solemnity, season: christmas, psalmody: sunday,
+     collect: mary-mother-of-god,
+     first: Heb 2:9-17, second: {work: cyril-lecture-12, sections: "31-32", address: "12, 31-32"},
+     short-readings: {morning-prayer: "Mic 5:2-3a, 4a", terce: "Zeph 3:14, 15b", sext: Zech 9:9a, none: Bar 5:3-4, evening-prayer: Gal 4:4-5},
+     morning-prayer: {ref: Luke 2:21}, evening-prayer: {ref: Luke 2:19},
+     eve: {evening-prayer: {ref: Luke 2:16}, short-reading: Gal 4:4-5}}
+  - {date: "01-06", name: "THE EPIPHANY OF THE LORD", rank: solemnity, season: epiphany, psalmody: sunday,
+     collect: epiphany,
+     first: Isa 60:1-22, second: {work: leo-sermon-33, sections: "1-3", address: "33, 1-3"},
+     short-readings: {morning-prayer: Isa 52:7-10, terce: Rev 15:4, sext: Isa 49:6, none: Zech 2:11, evening-prayer: Titus 3:4-5},
+     morning-prayer: {ref: Matt 2:10}, evening-prayer: {ref: Isa 60:3},
+     eve: {evening-prayer: {ref: Matt 2:9}, short-reading: 2 Tim 1:9-10}}

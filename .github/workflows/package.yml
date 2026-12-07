@@ -31,6 +31,8 @@ jobs:
         run: ./gradlew :content-tool:installDist
       - name: Validate
         run: app/tools/content-tool/build/install/content-tool/bin/content-tool validate texts
+      - name: Coverage (every hour of every day, 2026-2030)
+        run: app/tools/content-tool/build/install/content-tool/bin/content-tool coverage texts
       - name: Build package
         if: startsWith(github.ref, 'refs/tags/v')
         run: app/tools/content-tool/build/install/content-tool/bin/content-tool build texts package.zip --version "${GITHUB_REF_NAME#v}"

@@ -3,9 +3,11 @@ season-week: ordinary-sunday-16
 psalter-week: 4
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -43,3 +45,39 @@ Yea, and it becometh you also not to presume upon the youth of your bishop, but 
 It is therefore meet that we not only be called Christians, but also be such; even as some persons have the bishop’s name on their lips, but in everything act apart from him. Such men appear to me not to keep a good conscience, for as much as they do not assemble themselves together lawfully according to commandment.
 
 Seeing then that all things have an end, and these two—life and death—are set before us together, and each man shall go to his own place; for just as there are two coinages, the one of God and the other of the world, and each of them hath its proper stamp impressed upon it, the unbelievers the stamp of this world, but the faithful in love the stamp of God the Father through Jesus Christ, through whom unless of our own free choice we accept to die unto His passion, His life is not in us.
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

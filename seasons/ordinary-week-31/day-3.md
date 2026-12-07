@@ -3,9 +3,11 @@ season-week: ordinary-week-31
 psalter-week: 3
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -43,3 +45,39 @@ For the name of Faith is in the form of speech one, but has two distinct senses.
 But there is a second kind of faith, which is bestowed by Christ as a gift of grace. For to one is given through the Spirit the word of wisdom, and to another the word of knowledge according to the same Spirit: to another faith, by the same Spirit, and to another gifts of healing. This faith then which is given of grace from the Spirit is not merely doctrinal, but also worketh things above man’s power. For whosoever hath this faith, shall say to this mountain, Remove hence to yonder place, and it shall remove. For whenever any one shall say this in faith, believing that it cometh to pass, and shall not doubt in his heart, then receiveth he the grace.
 
 And of this faith it is said, If ye have faith as a grain of mustard seed. For just as the grain of mustard seed is small in size, but fiery in its operation, and though sown in a small space has a circle of great branches, and when grown up is able even to shelter the fowls; so, likewise, faith in the swiftest moment works the greatest effects in the soul. For, when enlightened by faith, the soul hath visions of God, and as far as is possible beholds God, and ranges round the bounds of the universe, and before the end of this world already beholds the Judgment, and the payment of the promised rewards. Have thou therefore that faith in Him which cometh from thine own self, that thou mayest also receive from Him that faith which worketh things above man.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

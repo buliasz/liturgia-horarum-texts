@@ -3,8 +3,11 @@ season-week: ordinary-week-23
 psalter-week: 3
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -104,3 +107,52 @@ My heart turns over within me,\
 for I have grievously rebelled.\
 Abroad, the sword bereaves.\
 At home, it is like death.”
+
+## big_reading_2.title
+From the Confessions of Saint Augustine, bishop
+
+## big_reading_2.address
+8, 28-29
+
+## big_reading_2.text
+But when a profound reflection had, from the secret depths of my soul, drawn together and heaped up all my misery before the sight of my heart, there arose a mighty storm, accompanied by as mighty a shower of tears. Which, that I might pour forth fully, with its natural expressions, I stole away from Alypius; for it suggested itself to me that solitude was fitter for the business of weeping. So I retired to such a distance that even his presence could not be oppressive to me. Thus was it with me at that time, and he perceived it; for something, I believe, I had spoken, wherein the sound of my voice appeared choked with weeping, and in that state had I risen up. He then remained where we had been sitting, most completely astonished. I flung myself down, how, I know not, under a certain fig-tree, giving free course to my tears, and the streams of mine eyes gushed out, an acceptable sacrifice unto Thee. And, not indeed in these words, yet to this effect, spake I much unto Thee,—“But Thou, O Lord, how long?” “How long, Lord? Wilt Thou be angry for ever? Oh, remember not against us former iniquities;” for I felt that I was enthralled by them. I sent up these sorrowful cries,—“How long, how long? Tomorrow, and tomorrow? Why not now? Why is there not this hour an end to my uncleanness?”
+
+I was saying these things and weeping in the most bitter contrition of my heart, when, lo, I heard the voice as of a boy or girl, I know not which, coming from a neighbouring house, chanting, and oft repeating, “Take up and read; take up and read.” Immediately my countenance was changed, and I began most earnestly to consider whether it was usual for children in any kind of game to sing such words; nor could I remember ever to have heard the like. So, restraining the torrent of my tears, I rose up, interpreting it no other way than as a command to me from Heaven to open the book, and to read the first
+
+Chapter I should light upon. For I had heard of Antony, that, accidentally coming in whilst the gospel was being read, he received the admonition as if what was read were addressed to him, “Go and sell that thou hast, and give to the poor, and thou shalt have treasure in heaven; and come and follow me.” And by such oracle was he forthwith converted unto Thee. So quickly I returned to the place where Alypius was sitting; for there had I put down the volume of the apostles, when I rose thence. I grasped, opened, and in silence read that paragraph on which my eyes first fell,—“Not in rioting and drunkenness, not in chambering and wantonness, not in strife and envying; but put ye on the Lord Jesus Christ, and make not provision for the flesh, to fulfil the lusts thereof.” No further would I read, nor did I need; for instantly, as the sentence ended,—by a light, as it were, of security infused into my heart,—all the gloom of doubt vanished away.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

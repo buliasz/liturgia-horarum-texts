@@ -3,9 +3,11 @@ season-week: ordinary-week-15
 psalter-week: 3
 weekday: 6
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -61,3 +63,39 @@ But why make use of arguments? Let us use the examples He gives, and by the exam
 The Lord Jesus Himself proclaims: “This is My Body.” Before the blessing of the heavenly words another nature is spoken of, after the consecration the Body is signified. He Himself speaks of His Blood. Before the consecration it has another name, after it is called Blood. And you say, Amen, that is, It is true. Let the heart within confess what the mouth utters, let the soul feel what the voice speaks.
 
 Wherefore, too, the Church, beholding so great grace, exhorts her sons and her friends to come together to the sacraments, saying: “Eat, my friends, and drink and be inebriated, my brother.” What we eat and what we drink the Holy Spirit has elsewhere made plain by the prophet, saying, “Taste and see that the Lord is good, blessed is the man that hopeth in Him.” In that sacrament is Christ, because it is the Body of Christ, it is therefore not bodily food but spiritual. Whence the Apostle says of its type: “Our fathers ate spiritual food and drank spiritual drink,” for the Body of God is a spiritual body; the Body of Christ is the Body of the Divine Spirit, for the Spirit is Christ, as we read: “The Spirit before our face is Christ the Lord.” And in the Epistle of Peter we read: “Christ died for us.” Lastly, that food strengthens our heart, and that drink “maketh glad the heart of man,” as the prophet has recorded.
+
+## big_reading_1.responsory
+{R.} Teach me, LORD, the way of your statutes. {*} I will keep them to the end.\
+{V.} Give me understanding, and I will keep your law {*} I will keep them to the end.
+
+## big_reading_2.responsory
+{R.} To proclaim your loving kindness in the morning, {*} and your faithfulness every night.\
+{V.} It is a good thing to give thanks to the LORD {*} and your faithfulness every night.
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

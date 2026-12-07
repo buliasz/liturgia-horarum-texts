@@ -3,9 +3,11 @@ season-week: ordinary-week-14
 psalter-week: 2
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -47,3 +49,39 @@ For it is written; Cleave unto the saints, for they that cleave unto them shall 
 Take up the epistle of the blessed Paul the Apostle. What wrote he first unto you in the beginning of the Gospel? Of a truth he charged you in the Spirit concerning himself and Cephas and Apollos, because that even then ye had made parties. Yet that making of parties brought less sin upon you; for ye were partisans of Apostles that were highly reputed, and of a man approved in their sight.
 
 Let us therefore root this out quickly, and let us fall down before the Master and entreat Him with tears, that He may show Himself propitious and be reconciled unto us, and may restore us to the seemly and pure conduct which belongeth to our love of the brethren. For this is a gate of righteousness opened unto life, as it is written; Open me the gates of righteousness, that I may enter in thereby and praise the Lord. This is the gate of the Lord; the righteous shall enter in thereby. Seeing then that many gates are opened, this is that gate which is in righteousness, even that which is in Christ, whereby all are blessed that have entered in and direct their path in holiness and righteousness, performing all things without confusion. Let a man be faithful, let him be able to expound a deep saying, let him be wise in the discernment of words, let him be strenuous in deeds, let him be pure; for so much the more ought he to be lowly in mind, in proportion as he seemeth to be the greater; and he ought to seek the common advantage of all, and not his own.
+
+## big_reading_1.responsory
+{R.} I delight to do your will, my God. {*} Yes, your law is within my heart.\
+{V.} I have proclaimed glad news of righteousness in the great assembly {*} Yes, your law is within my heart.
+
+## big_reading_2.responsory
+{R.} Sing to the LORD a new song! {*} Sing to the LORD, all the earth.\
+{V.} Proclaim his salvation from day to day! {*} Sing to the LORD, all the earth.
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

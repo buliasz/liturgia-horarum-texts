@@ -3,9 +3,11 @@ season-week: ordinary-week-34
 psalter-week: 2
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - macarius-homilies-mason
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -33,3 +35,39 @@ As once God was wroth with the Jews, and gave Jerusalem openly over to its enemi
 Alas for the street, if no one walks in it, nor hears in it the voice of man, because it becomes the habitation of wild beasts. Alas for the soul when the Lord takes not His way in it, and drives not out of it with His voice the spiritual wild beasts of wickedness. Alas for the house when the master does not live in it. Alas for the land when it has not the husbandman to till it. Alas for the ship when it has not the steersman, because it is carried along by the waves and surges of the sea and is lost. Alas for the soul when it has not Christ, the true steersman, in it, because finding itself in the sea of the bitterness of darkness, and tossed by the surge of passions, and storm-beaten by the winds of evil spirits, it ends by gaining perdition. Alas for the soul, when it has not Christ to till it carefully, that it may be able to bring forth good fruits of the Spirit; because left desolate, and filled with thorns and thistles, its fruit in the end is the burning of fire. Alas for the soul when it has not Christ, its Master, living in it; because, left desolate, and being filled with the noisome odour of passions, it finds itself the habitation of iniquity.
 
 As the husbandman, when he goes to till the ground, must take the proper tools and clothing for tilling, so Christ, the King, the heavenly and true husbandman, in coming to humanity, which had been laid desolate by sin, put on the body, and carried the cross for His tool, and so tilled the desolate soul, and took out of it the thorns and thistles of evil spirits, and plucked up the tares of sin, and burned up with fire every weed of its sins; and thus tilling it with the wood of the cross He planted in it that fairest paradise of the Spirit, bearing every fruit that is sweet and desirable for God as its owner.
+
+## big_reading_1.responsory
+{R.} See if there is any wicked way in me, {*} and lead me in the everlasting way.\
+{V.} Search me, God, and know my heart {*} and lead me in the everlasting way.
+
+## big_reading_2.responsory
+{R.} The LORD is gracious, merciful, {*} slow to anger, and of great loving kindness.\
+{V.} The LORD is good to all {*} slow to anger, and of great loving kindness.
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -3,9 +3,11 @@ season-week: ordinary-week-11
 psalter-week: 3
 weekday: 5
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -57,3 +59,39 @@ From the treatise On the Lord’s Prayer by Saint Cyprian, bishop and martyr
 He has clearly joined herewith and added the law, and has bound us by a certain condition and engagement, that we should ask that our debts be forgiven us in such a manner as we ourselves forgive our debtors, knowing that that which we seek for our sins cannot be obtained unless we ourselves have acted in a similar way in respect of our debtors. Therefore also He says in another place, “With what measure ye mete, it shall be measured to you again.” And the servant who, after having had all his debt forgiven him by his master, would not forgive his fellow-servant, is cast back into prison; because he would not forgive his fellow-servant, he lost the indulgence that had been shown to himself by his lord. And these things Christ still more urgently sets forth in His precepts with yet greater power of His rebuke. “When ye stand praying,” says He, “forgive if ye have aught against any, that your Father which is in heaven may forgive you your trespasses. But if ye do not forgive, neither will your Father which is in heaven forgive you your trespasses.” There remains no ground of excuse in the day of judgment, when you will be judged according to your own sentence; and whatever you have done, that you also will suffer. For God commands us to be peacemakers, and in agreement, and of one mind in His house; and such as He makes us by a second birth, such He wishes us when new-born to continue, that we who have begun to be sons of God may abide in God’s peace, and that, having one spirit, we should also have one heart and one mind. Thus God does not receive the sacrifice of a person who is in disagreement, but commands him to go back from the altar and first be reconciled to his brother, that so God also may be appeased by the prayers of a peace-maker. Our peace and brotherly agreement is the greater sacrifice to God,—and a people united in one in the unity of the Father, and of the Son, and of the Holy Spirit.
 
 For even in the sacrifices which Abel and Cain first offered, God looked not at their gifts, but at their hearts, so that he was acceptable in his gift who was acceptable in his heart. Abel, peaceable and righteous in sacrificing in innocence to God, taught others also, when they bring their gift to the altar, thus to come with the fear of God, with a simple heart, with the law of righteousness, with the peace of concord. With reason did he, who was such in respect of God’s sacrifice, become subsequently himself a sacrifice to God; so that he who first set forth martyrdom, and initiated the Lord’s passion by the glory of his blood, had both the Lord’s righteousness and His peace. Finally, such are crowned by the Lord, such will be avenged with the Lord in the day of judgment; but the quarrelsome and disunited, and he who has not peace with his brethren, in accordance with what the blessed apostle and the Holy Scripture testifies, even if he have been slain for the name of Christ, shall not be able to escape the crime of fraternal dissension, because, as it is written, “He who hateth his brother is a murderer,” and no murderer attains to the kingdom of heaven, nor does he live with God. He cannot be with Christ, who had rather be an imitator of Judas than of Christ. How great is the sin which cannot even be washed away by a baptism of blood—how heinous the crime which cannot be expiated by martyrdom!
+
+## big_reading_1.responsory
+{R.} Blessed are those whose ways are blameless, {*} who walk according to the LORD’s law.\
+{V.} Who seek him with their whole heart {*} who walk according to the LORD’s law.
+
+## big_reading_2.responsory
+{R.} The LORD is near to all those who call on him, {*} to all who call on him in truth.\
+{V.} He will fulfill the desire of those who fear him {*} to all who call on him in truth.
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Know that the LORD, he is God. It is he who has made us, and we are his.
 
 # office-of-readings
 
@@ -44,6 +49,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+LORD, don’t rebuke me in your wrath.
+
 ## psalm_1.psalm_name
 Psalm 38:2-5
 
@@ -56,6 +64,12 @@ There is no soundness in my flesh because of your indignation,
   neither is there any health in my bones because of my sin.
 For my iniquities have gone over my head.
   As a heavy burden, they are too heavy for me.
+
+## psalm_1.closing_antiphon
+LORD, don’t rebuke me in your wrath.
+
+## psalm_2.opening_antiphon
+My wounds are loathsome and corrupt.
 
 ## psalm_2.psalm_name
 Psalm 38:6-13
@@ -79,6 +93,12 @@ My lovers and my friends stand aloof from my plague.
 They also who seek after my life lay snares.
   Those who seek my hurt speak mischievous things,
   and meditate deceits all day long.
+
+## psalm_2.closing_antiphon
+My wounds are loathsome and corrupt.
+
+## psalm_3.opening_antiphon
+But I, as a deaf man, don’t hear.
 
 ## psalm_3.psalm_name
 Psalm 38:14-23
@@ -104,6 +124,13 @@ Don’t forsake me, LORD.
   My God, don’t be far from me.
 Hurry to help me,
   Lord, my salvation.
+
+## psalm_3.closing_antiphon
+But I, as a deaf man, don’t hear.
+
+## verset
+<div>{V.} Teach me, LORD, the way of your statutes.\</div>
+<div>{R.} I will keep them to the end.\\</div>
 
 # morning-prayer
 
@@ -137,6 +164,9 @@ To God the Father glory be,
 And to his only Son;
 The same, O Holy Ghost! to Thee,
 While ceaseless ages run.
+
+## psalm_1.opening_antiphon
+Have mercy on me, God, according to your loving kindness.
 
 ## psalm_1.psalm_name
 Psalm 51
@@ -185,6 +215,12 @@ Then you will delight in the sacrifices of righteousness,
   in burnt offerings and in whole burnt offerings.
 Then they will offer bulls on your altar.
 
+## psalm_1.closing_antiphon
+Have mercy on me, God, according to your loving kindness.
+
+## psalm_2.opening_antiphon
+LORD, I have heard of your fame.
+
 ## psalm_2.psalm_name
 Canticle (Hab 3:2-4, 13a, 15-19)
 
@@ -224,6 +260,12 @@ GOD, the Lord, is my strength.
 
 For the music director, on my stringed instruments.
 
+## psalm_2.closing_antiphon
+LORD, I have heard of your fame.
+
+## psalm_3.opening_antiphon
+Praise the LORD, Jerusalem! Praise your God, Zion!
+
 ## psalm_3.psalm_name
 Psalm 147:12-20
 
@@ -248,11 +290,47 @@ He has not done this for just any nation.
   They don’t know his ordinances.
 Praise the LORD!
 
+## psalm_3.closing_antiphon
+Praise the LORD, Jerusalem! Praise your God, Zion!
+
 ## reading_address
 Eph 2:13-16
 
 ## reading
 But now in Christ Jesus you who once were far off are made near in the blood of Christ. For he is our peace, who made both one, and broke down the middle wall of separation, having abolished in his flesh the hostility, the law of commandments contained in ordinances, that he might create in himself one new man of the two, making peace, and might reconcile them both in one body to God through the cross, having killed the hostility through it.
+
+## responsory
+{V.} Create in me a clean heart, O God. {*} Renew a right spirit within me.\
+{R.} Create in me a clean heart, O God. {/} Renew a right spirit within me.\
+{V.} Don’t throw me from your presence.\
+{R.} Renew a right spirit within me.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Create in me a clean heart, O God. {/} Renew a right spirit within me.
+
+## opening_canticle_antiphon
+To shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.
+
+## closing_canticle_antiphon
+To shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.
+
+## intercessions
+On this day of the passion of the Lord let us look upon Christ crucified and pray\
+//By your cross, save us, O Lord.//\\
+
+Lord Jesus, you were obedient to the Father unto death,\
+{**-**} make us obedient to his will today.\\
+
+You stretched out your arms on the cross,\
+{**-**} draw all people to yourself.\\
+
+You forgave those who crucified you,\
+{**-**} teach us to forgive those who have hurt us.\\
+
+You gave your mother to the beloved disciple,\
+{**-**} let us welcome her into our homes.\\
+
+You were pierced for our sins,\
+{**-**} give comfort to all who suffer in body or in mind.\\
 
 # terce
 
@@ -272,6 +350,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Your hands have made me and formed me.
+
 ## psalm_1.psalm_name
 Psalm 119:73-80 (X Yodh)
 
@@ -292,6 +373,12 @@ Let those who fear you turn to me.
   They will know your statutes.
 Let my heart be blameless toward your decrees,
   that I may not be disappointed.
+
+## psalm_1.closing_antiphon
+Your hands have made me and formed me.
+
+## psalm_2.opening_antiphon
+Deliver me from my enemies, my God.
 
 ## psalm_2.psalm_name
 Psalm 59:2-5, 10-11, 17-18
@@ -317,6 +404,12 @@ For you have been my high tower,
   a refuge in the day of my distress.
 To you, my strength, I will sing praises.
   For God is my high tower, the God of my mercy.
+
+## psalm_2.closing_antiphon
+Deliver me from my enemies, my God.
+
+## psalm_3.opening_antiphon
+God, you have rejected us. You have broken us down.
 
 ## psalm_3.psalm_name
 Psalm 60
@@ -357,11 +450,18 @@ Give us help against the adversary,
 Through God we will do valiantly,
   for it is he who will tread down our adversaries.
 
+## psalm_3.closing_antiphon
+God, you have rejected us. You have broken us down.
+
 ## reading_address
 Deut 1:31b
 
 ## reading
 “The LORD your God carried you, as a man carries his son, in all the way that you went, until you came to this place.”
+
+## verset
+<div>{V.} Create in me a clean heart, O God.\</div>
+<div>{R.} Renew a right spirit within me.\\</div>
 
 # sext
 
@@ -381,6 +481,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Your hands have made me and formed me.
+
 ## psalm_1.psalm_name
 Psalm 119:73-80 (X Yodh)
 
@@ -401,6 +504,12 @@ Let those who fear you turn to me.
   They will know your statutes.
 Let my heart be blameless toward your decrees,
   that I may not be disappointed.
+
+## psalm_1.closing_antiphon
+Your hands have made me and formed me.
+
+## psalm_2.opening_antiphon
+Deliver me from my enemies, my God.
 
 ## psalm_2.psalm_name
 Psalm 59:2-5, 10-11, 17-18
@@ -426,6 +535,12 @@ For you have been my high tower,
   a refuge in the day of my distress.
 To you, my strength, I will sing praises.
   For God is my high tower, the God of my mercy.
+
+## psalm_2.closing_antiphon
+Deliver me from my enemies, my God.
+
+## psalm_3.opening_antiphon
+God, you have rejected us. You have broken us down.
 
 ## psalm_3.psalm_name
 Psalm 60
@@ -466,11 +581,18 @@ Give us help against the adversary,
 Through God we will do valiantly,
   for it is he who will tread down our adversaries.
 
+## psalm_3.closing_antiphon
+God, you have rejected us. You have broken us down.
+
 ## reading_address
 Bar 4:28-29
 
 ## reading
 For as it was your decision to go astray from God, return and seek him ten times more. For he who brought these calamities upon you will bring you everlasting joy again with your salvation.
+
+## verset
+<div>{V.} Oh taste and see that the LORD is good.\</div>
+<div>{R.} Blessed is the man who takes refuge in him.\\</div>
 
 # none
 
@@ -490,6 +612,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Your hands have made me and formed me.
+
 ## psalm_1.psalm_name
 Psalm 119:73-80 (X Yodh)
 
@@ -510,6 +635,12 @@ Let those who fear you turn to me.
   They will know your statutes.
 Let my heart be blameless toward your decrees,
   that I may not be disappointed.
+
+## psalm_1.closing_antiphon
+Your hands have made me and formed me.
+
+## psalm_2.opening_antiphon
+Deliver me from my enemies, my God.
 
 ## psalm_2.psalm_name
 Psalm 59:2-5, 10-11, 17-18
@@ -535,6 +666,12 @@ For you have been my high tower,
   a refuge in the day of my distress.
 To you, my strength, I will sing praises.
   For God is my high tower, the God of my mercy.
+
+## psalm_2.closing_antiphon
+Deliver me from my enemies, my God.
+
+## psalm_3.opening_antiphon
+God, you have rejected us. You have broken us down.
 
 ## psalm_3.psalm_name
 Psalm 60
@@ -575,11 +712,18 @@ Give us help against the adversary,
 Through God we will do valiantly,
   for it is he who will tread down our adversaries.
 
+## psalm_3.closing_antiphon
+God, you have rejected us. You have broken us down.
+
 ## reading_address
 Wis 1:13-15
 
 ## reading
 Because God didn’t make death, neither does he delight when the living perish. For he created all things that they might have being. The generative powers of the world are wholesome, and there is no poison of destruction in them, nor has Hades royal dominion upon earth; for righteousness is immortal.
+
+## verset
+<div>{V.} Into your hand I commend my spirit.\</div>
+<div>{R.} You redeem me, LORD, God of truth.\\</div>
 
 # evening-prayer
 
@@ -609,6 +753,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+I love the LORD, because he listens to my voice.
+
 ## psalm_1.psalm_name
 Psalm 116:1-9
 
@@ -633,6 +780,12 @@ For you have delivered my soul from death,
   and my feet from falling.
 I will walk before the LORD in the land of the living.
 
+## psalm_1.closing_antiphon
+I love the LORD, because he listens to my voice.
+
+## psalm_2.opening_antiphon
+I will lift up my eyes to the hills.
+
 ## psalm_2.psalm_name
 Psalm 121
 
@@ -655,6 +808,12 @@ The LORD will keep you from all evil.
 The LORD will keep your going out and your coming in,
   from this time forward, and forever more.
 
+## psalm_2.closing_antiphon
+I will lift up my eyes to the hills.
+
+## psalm_3.opening_antiphon
+Great and marvelous are your works, Lord God, the Almighty!
+
 ## psalm_3.psalm_name
 Canticle (Rev 15:3-4)
 
@@ -668,11 +827,47 @@ For you only are holy.
   For all the nations will come and worship before you.
   For your righteous acts have been revealed.”
 
+## psalm_3.closing_antiphon
+Great and marvelous are your works, Lord God, the Almighty!
+
 ## reading_address
 1 Cor 2:7-10a
 
 ## reading
 But we speak God’s wisdom in a mystery, the wisdom that has been hidden, which God foreordained before the worlds for our glory, which none of the rulers of this world has known. For had they known it, they wouldn’t have crucified the Lord of glory. But as it is written, “Things which an eye didn’t see, and an ear didn’t hear, which didn’t enter into the heart of man, these God has prepared for those who love him.” But to us, God revealed them through the Spirit.
+
+## responsory
+{V.} Out of the depths I have cried to you, LORD. {*} Lord, hear my voice.\
+{R.} Out of the depths I have cried to you, LORD. {/} Lord, hear my voice.\
+{V.} Let your ears be attentive to the voice of my petitions.\
+{R.} Lord, hear my voice.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Out of the depths I have cried to you, LORD. {/} Lord, hear my voice.
+
+## opening_canticle_antiphon
+He has given help to Israel, his servant, that he might remember mercy.
+
+## closing_canticle_antiphon
+He has given help to Israel, his servant, that he might remember mercy.
+
+## intercessions
+Let us pray to Christ, who died for us and rose again\
+//Lord, by your cross and resurrection, save us.//\\
+
+Lord Jesus, you bore our sins in your body on the cross,\
+{**-**} free us from the burden of our faults.\\
+
+You were laid in the tomb in the evening,\
+{**-**} give rest to those who are weary.\\
+
+You suffered with the persecuted of every age,\
+{**-**} strengthen Christians who suffer for your name.\\
+
+You made peace by the blood of your cross,\
+{**-**} end the wars and the hatreds of our time.\\
+
+You went down to the dead to bring them life,\
+{**-**} lead our departed into the glory of the Father.\\
 
 # night-prayer
 
@@ -691,6 +886,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+LORD, the God of my salvation.
 
 ## psalm_1.psalm_name
 Psalm 88
@@ -737,8 +935,14 @@ They came around me like water all day long.
 You have put lover and friend far from me,
   and my friends into darkness.
 
+## psalm_1.closing_antiphon
+LORD, the God of my salvation.
+
 ## reading_address
 Jer 14:9a
 
 ## reading
 “Yet you, LORD, are in the middle of us, and we are called by your name. Don’t leave us.”
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

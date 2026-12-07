@@ -3,8 +3,11 @@ season-week: ordinary-week-10
 psalter-week: 2
 weekday: 6
 source:
-  - world-english-bible-catholic
+  - ante-nicene-fathers
   - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -37,3 +40,50 @@ They said, “We are witnesses.”
 The people said to Joshua, “We will serve the LORD our God, and we will listen to his voice.”
 
 So Joshua made a covenant with the people that day, and made for them a statute and an ordinance in Shechem. Joshua wrote these words in the book of the law of God; and he took a great stone, and set it up there under the oak that was by the sanctuary of the LORD. Joshua said to all the people, “Behold, this stone shall be a witness against us, for it has heard all the LORD’s words which he spoke to us. It shall be therefore a witness against you, lest you deny your God.” So Joshua sent the people away, each to his own inheritance.
+
+## big_reading_2.title
+From the treatise On Jealousy and Envy by Saint Cyprian, bishop and martyr
+
+## big_reading_2.address
+17-18
+
+## big_reading_2.text
+To these rewards that you also may come who had been possessed with jealousy and rancour, cast away all that malice wherewith you were before held fast, and be reformed to the way of eternal life in the footsteps of salvation. Tear out from your breast thorns and thistles, that the Lord’s seed may enrich you with a fertile produce, that the divine and spiritual cornfield may abound to the plentifulness of a fruitful harvest. Cast out the poison of gall, cast out the virus of discords. Let the mind which the malice of the serpent had infected be purged; let all bitterness which had settled within be softened by the sweetness of Christ. If you take both meat and drink from the sacrament of the cross, let the wood which at Mara availed in a figure for sweetening the taste, avail to you in reality for soothing your softened breast; and you shall not strive for a medicine for your increasing health. Be cured by that whereby you had been wounded. Love those whom you previously had hated; favour those whom you envied with unjust disparagements. Imitate good men, if you are able to follow them; but if you are not able to follow them, at least rejoice with them, and congratulate those who are better than you. Make yourself a sharer with them in united love; make yourself their associate in the alliance of charity and the bond of brotherhood. Your debts shall be remitted to you when you yourself shall have forgiven. Your sacrifices shall be received when you shall come in peace to God. Your thoughts and deeds shall be directed from above, when you consider those things which are divine and righteous, as it is written: “Let the heart of a man consider righteous things, that his steps may be directed by the Lord.”
+
+And you have many things to consider. Think of paradise, whither Cain does not enter, who by jealousy slew his brother. Think of the heavenly kingdom, to which the Lord does not admit any but those who are of one heart and mind. Consider that those alone can be called sons of God who are peacemakers, who in heavenly birth and by the divine law are made one, and respond to the likeness of God the Father and of Christ. Consider that we are standing under the eyes of God, that we are pursuing the course of our conversation and our life, with God Himself looking on and judging, that we may then at length be able to attain to the result of beholding Him, if we now delight Him who sees us, by our actions, if we show ourselves worthy of His favour and indulgence; if we, who are always to please Him in His kingdom, previously please Him in the world.
+
+## big_reading_1.responsory
+{R.} Happy is he who has the God of Jacob for his help, {*} whose hope is in the LORD, his God.\
+{V.} Who made heaven and earth {*} whose hope is in the LORD, his God.
+
+## big_reading_2.responsory
+{R.} The LORD is my rock, my fortress, and my deliverer; {*} my God, my rock, in whom I take refuge.\
+{V.} My shield, and the horn of my salvation, my high tower {*} my God, my rock, in whom I take refuge.
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

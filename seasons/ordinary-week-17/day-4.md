@@ -3,9 +3,11 @@ season-week: ordinary-week-17
 psalter-week: 1
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +41,39 @@ For when the first Church was cast off, in the second, which is the Catholic Chu
 In this Holy Catholic Church receiving instruction and behaving ourselves virtuously, we shall attain the kingdom of heaven, and inherit eternal life; for which also we endure all toils, that we may be made partakers thereof from the Lord. For ours is no trifling aim, but our endeavour is for eternal life. Wherefore in the profession of the Faith, after the words, “And in the resurrection of the flesh,” that is, of the dead (of which we have discoursed), we are taught to believe also “in the life eternal,” for which as Christians we are striving.
 
 The real and true life then is the Father, who through the Son in the Holy Spirit pours forth as from a fountain His heavenly gifts to all; and through His love to man, the blessings of the life eternal are promised without fail to us men also.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

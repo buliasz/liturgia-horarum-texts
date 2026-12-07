@@ -3,9 +3,11 @@ season-week: ordinary-week-16
 psalter-week: 4
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +41,39 @@ But the true Mediator, whom in Thy secret mercy Thou hast pointed out to the hum
 How hast Thou loved us, O good Father, who sparedst not Thine only Son, but deliveredst Him up for us wicked ones! How hast Thou loved us, for whom He, who thought it no robbery to be equal with Thee, “became obedient unto death, even the death of the cross;” He alone “free among the dead,” that had power to lay down His life, and power to take it again; for us was He unto Thee both Victor and Victim, and the Victor as being the Victim; for us was He unto Thee both Priest and Sacrifice, and Priest as being the Sacrifice; of slaves making us Thy sons, by being born of Thee, and serving us. Rightly, then, is my hope strongly fixed on Him, that Thou wilt heal all my diseases by Him who sitteth at Thy right hand and maketh intercession for us; else should I utterly despair. For numerous and great are my infirmities, yea, numerous and great are they; but Thy medicine is greater. We might think that Thy Word was removed from union with man, and despair of ourselves had He not been “made flesh and dwelt among us.”
 
 Terrified by my sins and the load of my misery, I had resolved in my heart, and meditated flight into the wilderness; but Thou didst forbid me, and didst strengthen me, saying, therefore, Christ “died for all, that they which live should not henceforth live unto themselves, but unto Him which died for them.” Behold, O Lord, I cast my care upon Thee, that I may live, and “behold wondrous things out of Thy law.” Thou knowest my unskilfulness and my infirmities; teach me, and heal me. Thine only Son—He “in whom are hid all the treasures of wisdom and knowledge” —hath redeemed me with His blood. Let not the proud speak evil of me, because I consider my ransom, and eat and drink, and distribute; and poor, desire to be satisfied from Him, together with those who eat and are satisfied, and they praise the Lord that seek him.
+
+## big_reading_1.responsory
+{R.} Know that the LORD, he is God. {*} It is he who has made us, and we are his.\
+{V.} We are his people, and the sheep of his pasture {*} It is he who has made us, and we are his.
+
+## big_reading_2.responsory
+{R.} In you, LORD, I take refuge. {*} Let me never be disappointed.\
+{V.} Deliver me in your righteousness {*} Let me never be disappointed.
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -3,9 +3,11 @@ season-week: ordinary-week-8
 psalter-week: 4
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - library-of-the-fathers-moralia
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -90,3 +92,39 @@ For the upright man’s simplicity is laughed to scorn.
 It is the wisdom of this world to overlay the heart with inventions, to veil the sense with words; things that are false to shew for true, what is true to make out fallacious.
 
 But on the other hand it is the wisdom of the righteous, to pretend nothing in show, to discover the meaning by words; to love the truth as it is, to eschew falsehood; to set forth good deeds for nought, to bear evil more gladly than to do it; to seek no revenging of a wrong, to account opprobrium for the Truth’s sake to be a gain. But this simplicity of the righteous is ‘laughed to scorn,’ in that the goodness of purity is taken for folly with the wise men of this world. For doubtless every thing that is done from innocency is accounted foolish by them, and whatever truth sanctions in practice sounds weak to carnal wisdom.
+
+## big_reading_1.responsory
+{R.} Know that the LORD, he is God. {*} It is he who has made us, and we are his.\
+{V.} We are his people, and the sheep of his pasture {*} It is he who has made us, and we are his.
+
+## big_reading_2.responsory
+{R.} In you, LORD, I take refuge. {*} Let me never be disappointed.\
+{V.} Deliver me in your righteousness {*} Let me never be disappointed.
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

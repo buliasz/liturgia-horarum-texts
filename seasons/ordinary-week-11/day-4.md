@@ -3,9 +3,11 @@ season-week: ordinary-week-11
 psalter-week: 3
 weekday: 4
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -53,3 +55,39 @@ From the treatise On the Lord’s Prayer by Saint Cyprian, bishop and martyr
 As the prayer goes forward, we ask and say, “Give us this day our daily bread.” And this may be understood both spiritually and literally, because either way of understanding it is rich in divine usefulness to our salvation. For Christ is the bread of life; and this bread does not belong to all men, but it is ours. And according as we say, “Our Father,” because He is the Father of those who understand and believe; so also we call it “our bread,” because Christ is the bread of those who are in union with His body. And we ask that this bread should be given to us daily, that we who are in Christ, and daily receive the Eucharist for the food of salvation, may not, by the interposition of some heinous sin, by being prevented, as withheld and not communicating, from partaking of the heavenly bread, be separated from Christ’s body, as He Himself predicts, and warns, “I am the bread of life which came down from heaven. If any man eat of my bread, he shall live for ever: and the bread which I will give is my flesh, for the life of the world.” When, therefore, He says, that whoever shall eat of His bread shall live for ever; as it is manifest that those who partake of His body and receive the Eucharist by the right of communion are living, so, on the other hand, we must fear and pray lest any one who, being withheld from communion, is separate from Christ’s body should remain at a distance from salvation; as He Himself threatens, and says, “Unless ye eat the flesh of the Son of man, and drink His blood, ye shall have no life in you.” And therefore we ask that our bread—that is, Christ—may be given to us daily, that we who abide and live in Christ may not depart from His sanctification and body.
 
 After this we also entreat for our sins, saying, “And forgive us our debts, as we also forgive our debtors.” After the supply of food, pardon of sin is also asked for, that he who is fed by God may live in God, and that not only the present and temporal life may be provided for, but the eternal also, to which we may come if our sins are forgiven; and these the Lord calls debts, as He says in His Gospel, “I forgave thee all that debt, because thou desiredst me.” And how necessarily, how providently and salutarily, are we admonished that we are sinners, since we are compelled to entreat for our sins, and while pardon is asked for from God, the soul recalls its own consciousness of sin! Lest any one should flatter himself that he is innocent, and by exalting himself should more deeply perish, he is instructed and taught that he sins daily, in that he is bidden to entreat daily for his sins. Thus, moreover, John also in his epistle warns us, and says, “If we say that we have no sin, we deceive ourselves, and the truth is not in us; but if we confess our sins, the Lord is faithful and just to forgive us our sins.” In his epistle he has combined both, that we should entreat for our sins, and that we should obtain pardon when we ask. Therefore he said that the Lord was faithful to forgive sins, keeping the faith of His promise; because He who taught us to pray for our debts and sins, has promised that His fatherly mercy and pardon shall follow.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

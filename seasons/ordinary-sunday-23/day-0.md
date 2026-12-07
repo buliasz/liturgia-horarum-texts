@@ -3,9 +3,11 @@ season-week: ordinary-sunday-23
 psalter-week: 3
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -55,3 +57,39 @@ After this the Lord goes on to say: “blessed are they who hunger and thirst af
 “Blessed are the merciful, for God shall have mercy on them.” Recognize, Christian, the worth of thy wisdom, and understand to what rewards thou art called, and by what methods of discipline thou must attain thereto. Mercy wishes thee to be merciful, righteousness to be righteous, that the Creator may be seen in His creature, and the image of God may be reflected in the mirror of the human heart expressed by the lines of imitation. The faith of those who do good is free from anxiety: thou shalt have all thy desires, and shalt obtain without end what thou lovest. And since through thine alms-giving all things are pure to thee, to that blessedness also thou shalt attain which is promised in consequence where the Lord says:
 
 “Blessed are the pure in heart, for they shall see God.” Great is the happiness, beloved, of him for whom so great a reward is prepared. What, then, is it to have the heart pure, but to strive after those virtues which are mentioned above? And how great the blessedness of seeing God, what mind can conceive, what tongue declare? And yet this shall ensue when man’s nature is transformed, so that no longer “in a mirror,” nor “in a riddle,” but “face to face ” it sees the very Godhead “as He is,” which no man could see; and through the unspeakable joy of eternal contemplation obtains that “which eye has not seen, nor ear heard, neither has entered into the heart of man.” Rightly is this blessedness promised to purity of heart. For the brightness of the true light will not be able to be seen by the unclean sight: and that which will be happiness to minds that are bright and clean, will be a punishment to those that are stained. Therefore, let the mists of earth’s vanities be shunned, and your inward eyes purged from all the filth of wickedness, that the sight may be free to feed on this great manifestation of God. For to the attainment of this we understand what follows to lead.
+
+## big_reading_1.responsory
+{R.} Your word is a lamp to my feet, {*} and a light for my path.\
+{V.} I have sworn, and have confirmed it {*} and a light for my path.
+
+## big_reading_2.responsory
+{R.} The LORD is my light and my salvation. {*} Whom shall I fear?\
+{V.} The LORD is the strength of my life {*} Whom shall I fear?
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

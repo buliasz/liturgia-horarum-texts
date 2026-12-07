@@ -3,9 +3,11 @@ season-week: ordinary-week-15
 psalter-week: 3
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -77,3 +79,39 @@ The Church, having put on these garments through the laver of regeneration, says
 But Christ, beholding His Church, for whom He Himself, as you find in the book of the prophet Zechariah, had put on filthy garments, now clothed in white raiment, seeing, that is, a soul pure and washed in the laver of regeneration, says: “Behold, thou art fair, My love, behold thou art fair, thy eyes are like a dove’s,” in the likeness of which the Holy Spirit descended from heaven. The eyes are beautiful like those of a dove, because in the likeness of a dove the Holy Spirit descended from heaven.
 
 And then remember that you received the seal of the Spirit; the spirit of wisdom and understanding, the spirit of counsel and strength, the spirit of knowledge and godliness, and the spirit of holy fear, and preserved what you received. God the Father sealed you, Christ the Lord strengthened you, and gave the earnest of the Spirit in your heart, as you have learned in the lesson from the Apostle.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

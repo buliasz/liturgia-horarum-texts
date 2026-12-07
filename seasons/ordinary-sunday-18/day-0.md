@@ -3,9 +3,11 @@ season-week: ordinary-sunday-18
 psalter-week: 2
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -104,3 +106,39 @@ From the letter attributed to Barnabas
 I bid you greeting, sons and daughters, in the name of the Lord that loved us, in peace. Seeing that the ordinances of God are great and rich unto you, I rejoice with an exceeding great and overflowing joy at your blessed and glorious spirits; so innate is the grace of the spiritual gift that ye have received. Wherefore also I the more congratulate myself hoping to be saved, for that I truly see the Spirit poured out among you from the riches of the fount of the Lord. So greatly did the much-desired sight of you astonish me respecting you. Being therefore persuaded of this, and being conscious with myself that having said much among you I know that the Lord journeyed with me on the way of righteousness, and am wholly constrained also myself to this, to love you more than my own soul (for great faith and love dwelleth in you through the hope of the life which is His)—considering this therefore, that, if it shall be my care to communicate to you some portion of that which I received, it shall turn to my reward for having ministered to such spirits, I was eager to send you a trifle, that along with your faith ye might have your knowledge also perfect. Well then, there are three ordinances of the Lord; the hope of life, which is the beginning and end of our faith; and righteousness, which is the beginning and end of judgment; love shown in gladness and exultation, the testimony of works of righteousness. For the Lord made known to us by His prophets things past and present, giving us likewise the firstfruits of the taste of things future. And seeing each of these things severally coming to pass, according as He spake, we ought to offer a richer and higher offering to the fear of Him. But I, not as though I were a teacher, but as one of yourselves, will show forth a few things, whereby ye shall be gladdened in the present circumstances.
 
 Seeing then that the days are evil, and that the Active One himself has the authority, we ought to give heed to ourselves and to seek out the ordinances of the Lord. The aids of our faith then are fear and patience, and our allies are long-suffering and self-restraint. While these abide in a pure spirit in matters relating to the Lord, wisdom, understanding, science, knowledge rejoice with them. For He hath made manifest to us by all the prophets that He wanteth neither sacrifices nor whole burnt offerings nor oblations, saying at one time; What to Me is the multitude of your sacrifices, saith the Lord I am full of whole burnt-offerings, and the fat of lambs and the blood of bulls and of goats desire not, not though ye should come to be seen of Me. or who required these things at your hands? Ye shall continue no more to tread My court. If ye bring fine flour, it is in vain; incense is an abomination to Me; your new moons and your Sabbaths I cannot away with.
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

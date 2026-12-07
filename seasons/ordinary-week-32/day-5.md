@@ -3,9 +3,11 @@ season-week: ordinary-week-32
 psalter-week: 4
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -49,3 +51,39 @@ Now I do not think that I have given any mean counsel respecting continence, and
 Therefore, brethren, since we have found no small opportunity for repentance, seeing that we have time, let us turn again unto God that called us, while we have still One that receiveth us. For if we bid farewell to these enjoyments and conquer our soul in refusing to fulfill its evil lusts, we shall be partakers of the mercy of Jesus. But ye know that the day of judgment cometh even now as a burning oven, and the powers of the heavens shall melt, and all the earth as lead melting on the fire, and then shall appear the secret and open works of men. Almsgiving therefore is a good thing, even as repentance from sin Fasting is better than prayer, but almsgiving than both. And love covereth a multitude of sins, but prayer out of a good conscience delivereth from death. Blessed is every man that is found full of these. For almsgiving lifteth off the burden of sin.
 
 Let us therefore repent with our whole heart, lest any of us perish by the way. For if we have received commands, that we should make this our business, to tear men away from idols and to instruct them, how much more is it wrong that a soul which knoweth God already should perish! Therefore let us assist one another, that we may also lead the weak upward as touching that which is good, to the end that we all may be saved: and let us convert and admonish one another.
+
+## big_reading_1.responsory
+{R.} Know that the LORD, he is God. {*} It is he who has made us, and we are his.\
+{V.} We are his people, and the sheep of his pasture {*} It is he who has made us, and we are his.
+
+## big_reading_2.responsory
+{R.} In you, LORD, I take refuge. {*} Let me never be disappointed.\
+{V.} Deliver me in your righteousness {*} Let me never be disappointed.
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -3,9 +3,11 @@ season-week: ordinary-week-11
 psalter-week: 3
 weekday: 3
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -51,3 +53,39 @@ There follows in the prayer, Thy kingdom come. We ask that the kingdom of God ma
 We add, also, and say, “Thy will be done, as in heaven so in earth;” not that God should do what He wills, but that we may be able to do what God wills. For who resists God, that He may not do what He wills? But since we are hindered by the devil from obeying with our thought and deed God’s will in all things, we pray and ask that God’s will may be done in us; and that it may be done in us we have need of God’s good will, that is, of His help and protection, since no one is strong in his own strength, but he is safe by the grace and mercy of God. And further, the Lord, setting forth the infirmity of the humanity which He bore, says, “Father, if it be possible, let this cup pass from me;” and affording an example to His disciples that they should do not their own will, but God’s, He went on to say, “Nevertheless not as I will, but as Thou wilt.”
 
 Now that is the will of God which Christ both did and taught. Humility in conversation; stedfastness in faith; modesty in words; justice in deeds; mercifulness in works; discipline in morals; to be unable to do a wrong, and to be able to bear a wrong when done; to keep peace with the brethren; to love God with all one’s heart; to love Him in that He is a Father; to fear Him in that He is God; to prefer nothing whatever to Christ, because He did not prefer anything to us; to adhere inseparably to His love; to stand by His cross bravely and faithfully; when there is any contest on behalf of His name and honour, to exhibit in discourse that constancy wherewith we make confession; in torture, that confidence wherewith we do battle; in death, that patience whereby we are crowned;—this is to desire to be fellow-heirs with Christ; this is to do the commandment of God; this is to fulfil the will of the Father.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

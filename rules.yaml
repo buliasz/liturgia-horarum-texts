@@ -1,0 +1,113 @@
+# Calendar rules (docs/TEXT_FORMAT.md of the app), written by tools/seasons.py from the plans
+# of the seasons (seasons/advent-christmas.yaml, …). Do not edit by hand.
+- name: 17 December
+  rule: replaces-feria
+- name: 18 December
+  rule: replaces-feria
+- name: 19 December
+  rule: replaces-feria
+- name: 20 December
+  rule: replaces-feria
+- name: 21 December
+  rule: replaces-feria
+- name: 22 December
+  rule: replaces-feria
+- name: 23 December
+  rule: replaces-feria
+- name: 24 December
+  rule: replaces-feria
+- name: THE NATIVITY OF THE LORD
+  date: 12-25
+  rule: minor-hours-sunday-psalms
+- name: 29 December
+  rule: replaces-feria
+- name: 30 December
+  rule: replaces-feria
+- name: THE HOLY FAMILY OF JESUS, MARY AND JOSEPH
+  date: 12-30
+  rule: active-if-sunday
+  arg: 12-25
+- name: 31 December
+  rule: replaces-feria
+- name: MARY, THE HOLY MOTHER OF GOD
+  date: 01-01
+  rule: minor-hours-sunday-psalms
+- name: THE EPIPHANY OF THE LORD
+  date: 01-06
+  rule: minor-hours-sunday-psalms
+- name: THE ASCENSION OF THE LORD
+  date: 05-14
+  rule: easter-offset
+  arg: '39'
+- name: THE ASCENSION OF THE LORD
+  date: 05-14
+  rule: minor-hours-sunday-psalms
+- name: THE ASCENSION OF THE LORD
+  date: 05-13
+  rule: easter-offset
+  arg: '38'
+- name: THE MOST HOLY TRINITY
+  date: 05-31
+  rule: easter-offset
+  arg: '56'
+- name: THE MOST HOLY TRINITY
+  date: 05-31
+  rule: minor-hours-sunday-psalms
+- name: THE MOST HOLY TRINITY
+  date: 05-30
+  rule: easter-offset
+  arg: '55'
+- name: THE MOST HOLY BODY AND BLOOD OF CHRIST
+  date: 06-04
+  rule: easter-offset
+  arg: '60'
+- name: THE MOST HOLY BODY AND BLOOD OF CHRIST
+  date: 06-04
+  rule: minor-hours-sunday-psalms
+- name: THE MOST HOLY BODY AND BLOOD OF CHRIST
+  date: 06-03
+  rule: easter-offset
+  arg: '59'
+- name: THE MOST SACRED HEART OF JESUS
+  date: 06-12
+  rule: easter-offset
+  arg: '68'
+- name: THE MOST SACRED HEART OF JESUS
+  date: 06-12
+  rule: minor-hours-sunday-psalms
+- name: THE MOST SACRED HEART OF JESUS
+  date: 06-11
+  rule: easter-offset
+  arg: '67'
+- name: SAINT JOSEPH, SPOUSE OF THE BLESSED VIRGIN MARY
+  date: 03-19
+  rule: minor-hours-sunday-psalms
+- name: THE ANNUNCIATION OF THE LORD
+  date: 03-25
+  rule: minor-hours-sunday-psalms
+- name: BLESSED VIRGIN MARY, MOTHER OF THE CHURCH
+  date: 05-25
+  rule: easter-offset
+  arg: '50'
+- name: THE IMMACULATE HEART OF THE BLESSED VIRGIN MARY
+  date: 06-13
+  rule: easter-offset
+  arg: '69'
+- name: THE NATIVITY OF SAINT JOHN THE BAPTIST
+  date: 06-24
+  rule: minor-hours-sunday-psalms
+- name: SAINTS PETER AND PAUL, APOSTLES
+  date: 06-29
+  rule: minor-hours-sunday-psalms
+- name: THE ASSUMPTION OF THE BLESSED VIRGIN MARY
+  date: 08-15
+  rule: minor-hours-sunday-psalms
+- name: ALL SAINTS
+  date: 11-01
+  rule: minor-hours-sunday-psalms
+- name: THE COMMEMORATION OF ALL THE FAITHFUL DEPARTED
+  date: 11-02
+  rule: not-impeded
+- name: THE IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY
+  date: 12-08
+  rule: minor-hours-sunday-psalms

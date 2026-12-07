@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Make a joyful shout to God, all the earth! Sing to the glory of his name!
 
 # office-of-readings
 
@@ -39,6 +44,9 @@ And to his only Son;
 The same, O Holy Ghost! to Thee,
 While ceaseless ages run.
 
+## psalm_1.opening_antiphon
+We have heard with our ears, God.
+
 ## psalm_1.psalm_name
 Psalm 44:2-9
 
@@ -65,6 +73,12 @@ But you have saved us from our adversaries,
 In God we have made our boast all day long.
   We will give thanks to your name forever.
 
+## psalm_1.closing_antiphon
+We have heard with our ears, God.
+
+## psalm_2.opening_antiphon
+But now you rejected us, and brought us to dishonor.
+
 ## psalm_2.psalm_name
 Psalm 44:10-17
 
@@ -85,6 +99,12 @@ All day long my dishonor is before me,
   and shame covers my face,
   at the taunt of one who reproaches and verbally abuses,
   because of the enemy and the avenger.
+
+## psalm_2.closing_antiphon
+But now you rejected us, and brought us to dishonor.
+
+## psalm_3.opening_antiphon
+All this has come on us, yet we haven’t forgotten you.
 
 ## psalm_3.psalm_name
 Psalm 44:18-27
@@ -114,6 +134,13 @@ For our soul is bowed down to the dust.
 Rise up to help us.
   Redeem us for your loving kindness’ sake.
 
+## psalm_3.closing_antiphon
+All this has come on us, yet we haven’t forgotten you.
+
+## verset
+<div>{V.} How I love your law!\</div>
+<div>{R.} It is my meditation all day.\\</div>
+
 # morning-prayer
 
 ## hymn
@@ -141,6 +168,9 @@ To God the Father glory be,
 And to his sole-begotten Son;
 The same, O holy Ghost, to Thee,
 While everlasting ages run.
+
+## psalm_1.opening_antiphon
+Hear us, Shepherd of Israel, you who lead Joseph like a flock.
 
 ## psalm_1.psalm_name
 Psalm 80
@@ -191,6 +221,12 @@ So we will not turn away from you.
 Turn us again, LORD God of Armies.
   Cause your face to shine, and we will be saved.
 
+## psalm_1.closing_antiphon
+Hear us, Shepherd of Israel, you who lead Joseph like a flock.
+
+## psalm_2.opening_antiphon
+In that day you will say, I will give thanks to you, the LORD; for though you were angry with me.
+
 ## psalm_2.psalm_name
 Canticle (Isa 12:1-6)
 
@@ -201,6 +237,12 @@ Therefore with joy you will draw water out of the wells of salvation.
 In that day you will say, “Give thanks to the LORD! Call on his name! Declare his doings among the peoples! Proclaim that his name is exalted!
 Sing to the LORD, for he has done excellent things! Let this be known in all the earth!
 Cry aloud and shout, you inhabitant of Zion, for the Holy One of Israel is great among you!”
+
+## psalm_2.closing_antiphon
+In that day you will say, I will give thanks to you, the LORD; for though you were angry with me.
+
+## psalm_3.opening_antiphon
+Sing aloud to God, our strength!
 
 ## psalm_3.psalm_name
 Psalm 81
@@ -243,11 +285,47 @@ The haters of the LORD would cringe before him,
 But he would have also fed them with the finest of the wheat.
   I will satisfy you with honey out of the rock.”
 
+## psalm_3.closing_antiphon
+Sing aloud to God, our strength!
+
 ## reading_address
 Rom 14:17-19
 
 ## reading
 For God’s Kingdom is not eating and drinking, but righteousness, peace, and joy in the Holy Spirit. For he who serves Christ in these things is acceptable to God and approved by men. So then, let’s follow after things which make for peace, and things by which we may build one another up.
+
+## responsory
+{V.} The LORD is my light and my salvation. {*} Whom shall I fear?\
+{R.} The LORD is my light and my salvation. {/} Whom shall I fear?\
+{V.} The LORD is the strength of my life.\
+{R.} Whom shall I fear?\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} The LORD is my light and my salvation. {/} Whom shall I fear?
+
+## opening_canticle_antiphon
+Because of the tender mercy of our God, by which the dawn from on high will visit us.
+
+## closing_canticle_antiphon
+Because of the tender mercy of our God, by which the dawn from on high will visit us.
+
+## intercessions
+Christ gave himself to us in the bread of life. Let us thank him and pray\
+//Lord, feed your people.//\\
+
+Lord Jesus, at the Last Supper you washed the feet of your disciples,\
+{**-**} teach us to serve one another in humility.\\
+
+You give yourself as food for the journey,\
+{**-**} strengthen us for the work of this day.\\
+
+You chose apostles and sent them out,\
+{**-**} bless our bishops and priests and all who serve the Church.\\
+
+You long to give the bread of heaven to all,\
+{**-**} satisfy also those who hunger for daily bread.\\
+
+You prayed that all may be one,\
+{**-**} heal the divisions among those who bear your name.\\
 
 # terce
 
@@ -267,6 +345,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+You have treated your servant well.
+
 ## psalm_1.psalm_name
 Psalm 119:65-72 (IX Teth)
 
@@ -286,6 +367,12 @@ Their heart is as callous as the fat,
 It is good for me that I have been afflicted,
   that I may learn your statutes.
 The law of your mouth is better to me than thousands of pieces of gold and silver.
+
+## psalm_1.closing_antiphon
+You have treated your servant well.
+
+## psalm_2.opening_antiphon
+Be merciful to me, God, for man wants to swallow me up.
 
 ## psalm_2.psalm_name
 Psalm 56:2-7b, 9-14
@@ -320,6 +407,12 @@ Your vows are on me, God.
 For you have delivered my soul from death,
   and prevented my feet from falling,
   that I may walk before God in the light of the living.
+
+## psalm_2.closing_antiphon
+Be merciful to me, God, for man wants to swallow me up.
+
+## psalm_3.opening_antiphon
+Be merciful to me, God, be merciful to me.
 
 ## psalm_3.psalm_name
 Psalm 57
@@ -357,11 +450,18 @@ For your great loving kindness reaches to the heavens,
 Be exalted, God, above the heavens.
   Let your glory be over all the earth.
 
+## psalm_3.closing_antiphon
+Be merciful to me, God, be merciful to me.
+
 ## reading_address
 Gal 5:13-14
 
 ## reading
 For you, brothers, were called for freedom. Only don’t use your freedom as an opportunity for the flesh, but through love be servants to one another. For the whole law is fulfilled in one word, in this: “You shall love your neighbor as yourself.”
+
+## verset
+<div>{V.} Search me, God, and know my heart.\</div>
+<div>{R.} Try me, and know my thoughts.\\</div>
 
 # sext
 
@@ -381,6 +481,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+You have treated your servant well.
+
 ## psalm_1.psalm_name
 Psalm 119:65-72 (IX Teth)
 
@@ -400,6 +503,12 @@ Their heart is as callous as the fat,
 It is good for me that I have been afflicted,
   that I may learn your statutes.
 The law of your mouth is better to me than thousands of pieces of gold and silver.
+
+## psalm_1.closing_antiphon
+You have treated your servant well.
+
+## psalm_2.opening_antiphon
+Be merciful to me, God, for man wants to swallow me up.
 
 ## psalm_2.psalm_name
 Psalm 56:2-7b, 9-14
@@ -434,6 +543,12 @@ Your vows are on me, God.
 For you have delivered my soul from death,
   and prevented my feet from falling,
   that I may walk before God in the light of the living.
+
+## psalm_2.closing_antiphon
+Be merciful to me, God, for man wants to swallow me up.
+
+## psalm_3.opening_antiphon
+Be merciful to me, God, be merciful to me.
 
 ## psalm_3.psalm_name
 Psalm 57
@@ -471,11 +586,18 @@ For your great loving kindness reaches to the heavens,
 Be exalted, God, above the heavens.
   Let your glory be over all the earth.
 
+## psalm_3.closing_antiphon
+Be merciful to me, God, be merciful to me.
+
 ## reading_address
 Gal 5:16-17
 
 ## reading
 But I say, walk by the Spirit, and you won’t fulfill the lust of the flesh. For the flesh lusts against the Spirit, and the Spirit against the flesh; and these are contrary to one another, that you may not do the things that you desire.
+
+## verset
+<div>{V.} My soul rests in God alone.\</div>
+<div>{R.} My salvation is from him.\\</div>
 
 # none
 
@@ -495,6 +617,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+You have treated your servant well.
+
 ## psalm_1.psalm_name
 Psalm 119:65-72 (IX Teth)
 
@@ -514,6 +639,12 @@ Their heart is as callous as the fat,
 It is good for me that I have been afflicted,
   that I may learn your statutes.
 The law of your mouth is better to me than thousands of pieces of gold and silver.
+
+## psalm_1.closing_antiphon
+You have treated your servant well.
+
+## psalm_2.opening_antiphon
+Be merciful to me, God, for man wants to swallow me up.
 
 ## psalm_2.psalm_name
 Psalm 56:2-7b, 9-14
@@ -548,6 +679,12 @@ Your vows are on me, God.
 For you have delivered my soul from death,
   and prevented my feet from falling,
   that I may walk before God in the light of the living.
+
+## psalm_2.closing_antiphon
+Be merciful to me, God, for man wants to swallow me up.
+
+## psalm_3.opening_antiphon
+Be merciful to me, God, be merciful to me.
 
 ## psalm_3.psalm_name
 Psalm 57
@@ -585,11 +722,18 @@ For your great loving kindness reaches to the heavens,
 Be exalted, God, above the heavens.
   Let your glory be over all the earth.
 
+## psalm_3.closing_antiphon
+Be merciful to me, God, be merciful to me.
+
 ## reading_address
 Gal 5:22, 23a, 25
 
 ## reading
 But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. If we live by the Spirit, let’s also walk by the Spirit.
+
+## verset
+<div>{V.} I delight to do your will, my God.\</div>
+<div>{R.} Yes, your law is within my heart.\\</div>
 
 # evening-prayer
 
@@ -619,6 +763,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+He will judge your people with righteousness.
+
 ## psalm_1.psalm_name
 Psalm 72:2-11
 
@@ -644,6 +791,12 @@ The kings of Tarshish and of the islands will bring tribute.
   The kings of Sheba and Seba shall offer gifts.
 Yes, all kings shall fall down before him.
   All nations shall serve him.
+
+## psalm_1.closing_antiphon
+He will judge your people with righteousness.
+
+## psalm_2.opening_antiphon
+For he will deliver the needy when he cries.
 
 ## psalm_2.psalm_name
 Psalm 72:12-19
@@ -672,6 +825,12 @@ Blessed be his glorious name forever!
   Let the whole earth be filled with his glory!
 Amen and amen.
 
+## psalm_2.closing_antiphon
+For he will deliver the needy when he cries.
+
+## psalm_3.opening_antiphon
+We give you thanks, Lord God, the Almighty, the one who is and who was.
+
 ## psalm_3.psalm_name
 Canticle (Rev 11:17-18; 12:10b-12a)
 
@@ -683,11 +842,47 @@ Now the salvation, the power, and the Kingdom of our God, and the authority of h
 They overcame him because of the Lamb’s blood, and because of the word of their testimony. They didn’t love their life, even to death.
 Therefore rejoice, heavens, and you who dwell in them.
 
+## psalm_3.closing_antiphon
+We give you thanks, Lord God, the Almighty, the one who is and who was.
+
 ## reading_address
 1 Pet 1:22-23
 
 ## reading
 Seeing you have purified your souls in your obedience to the truth through the Spirit in sincere brotherly affection, love one another from the heart fervently, having been born again, not of corruptible seed, but of incorruptible, through the word of God, which lives and remains forever.
+
+## responsory
+{V.} The LORD is my shepherd; {*} I shall lack nothing.\
+{R.} The LORD is my shepherd; {/} I shall lack nothing.\
+{V.} He makes me lie down in green pastures.\
+{R.} I shall lack nothing.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} The LORD is my shepherd; {/} I shall lack nothing.
+
+## opening_canticle_antiphon
+He has filled the hungry with good things. He has sent the rich away empty.
+
+## closing_canticle_antiphon
+He has filled the hungry with good things. He has sent the rich away empty.
+
+## intercessions
+On the evening when the Lord gave us the Eucharist let us pray to him with gratitude\
+//Lord, remember us in your kingdom.//\\
+
+Lord Jesus, you loved your own to the end,\
+{**-**} let us remain in your love.\\
+
+You prayed in the garden in anguish,\
+{**-**} stay with those who are afraid and alone.\\
+
+You gave the Church the gift of the priesthood,\
+{**-**} make our priests holy and faithful.\\
+
+You promised to be with us always,\
+{**-**} let the sick and the dying know that you are near.\\
+
+You are the bread of eternal life,\
+{**-**} give those who have died a place at your table.\\
 
 # night-prayer
 
@@ -706,6 +901,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+Preserve me, God, for I take refuge in you.
 
 ## psalm_1.psalm_name
 Psalm 16
@@ -737,8 +935,14 @@ You will show me the path of life.
   In your presence is fullness of joy.
 In your right hand there are pleasures forever more.
 
+## psalm_1.closing_antiphon
+Preserve me, God, for I take refuge in you.
+
 ## reading_address
 1 Thess 5:23
 
 ## reading
 May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

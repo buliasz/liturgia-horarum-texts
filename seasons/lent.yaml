@@ -1,0 +1,312 @@
+# Lent, Holy Week and the Paschal Triduum (to the morning of Holy Saturday): what tools/seasons.py writes
+# in seasons/<key>/… . Facts only, the texts come from the sources named (see seasons/advent-christmas.yaml):
+#
+# - first: the biblical reading of the Office of Readings (the index of catholic-resources.org), quoted
+#   from the World English Bible (Catholic);
+# - second: the second reading from the Fathers. Where the index names a reading that has no free English
+#   translation (a modern author, a council, or a Father not translated in the public domain editions),
+#   another passage of the Fathers on the same theme is read: most often a sermon of Saint Leo the Great on
+#   Lent or on the Passion, Saint Cyprian, Saint Ambrose on repentance or Saint Cyril of Jerusalem;
+# - short readings: the index of short readings of catholic-resources.org;
+# - antiphons of the gospel canticles, of the invitatory, responsories: verses of the Gospels, the
+#   Prophets and the Psalms chosen for this repository;
+# - prayers: seasons/collects.yaml (the prayer of the day of the Roman Missal before 1962, translated);
+#   intercessions: seasons/intercessions.yaml; hymns: seasons/hymns.yaml.
+#
+# The Triduum has no psalter week in the app: its files take what the season does not give from the
+# psalter day `psalter` names ("<week>-<day>") and Night Prayer from the psalter day `night-prayer` names.
+
+works:
+  leo-sermon-10:
+    {file: npnf212, at: ["Sermon X."], until: "Sermon XII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the collections by Saint Leo the Great, pope"}
+  leo-sermon-39:
+    {file: npnf212, at: ["Sermon XXXIX."], until: "Sermon XL.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on Lent by Saint Leo the Great, pope"}
+  leo-sermon-40:
+    {file: npnf212, at: ["Sermon XL."], until: "Sermon XLII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on Lent by Saint Leo the Great, pope"}
+  leo-sermon-42:
+    {file: npnf212, at: ["Sermon XLII."], until: "Sermon XLVI.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on Lent by Saint Leo the Great, pope"}
+  leo-sermon-46:
+    {file: npnf212, at: ["Sermon XLVI."], until: "Sermon XLIX.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on Lent by Saint Leo the Great, pope"}
+  leo-sermon-49:
+    {file: npnf212, at: ["Sermon XLIX."], until: "Sermon LI.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on Lent by Saint Leo the Great, pope"}
+  leo-sermon-51:
+    {file: npnf212, at: ["Sermon LI."], until: "Sermon LIV.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Transfiguration by Saint Leo the Great, pope"}
+  leo-sermon-54:
+    {file: npnf212, at: ["Sermon LIV."], until: "Sermon LV.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Passion of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-55:
+    {file: npnf212, at: ["Sermon LV."], until: "Sermon LVIII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Passion of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-58:
+    {file: npnf212, at: ["Sermon LVIII."], until: "Sermon LIX.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Passion of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-59:
+    {file: npnf212, at: ["Sermon LIX."], until: "Sermon LXII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Passion of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-62:
+    {file: npnf212, at: ["Sermon LXII."], until: "Sermon LXIII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Passion of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-63:
+    {file: npnf212, at: ["Sermon LXIII."], until: "Sermon LXVII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Passion of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-67:
+    {file: npnf212, at: ["Sermon LXVII."], until: "Sermon LXVIII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Passion of the Lord by Saint Leo the Great, pope"}
+  augustine-psalm-51:
+    {file: npnf108, at: ["Psalm LI."], until: "Psalm LII.", source: nicene-post-nicene-fathers,
+     title: "the Expositions on the Psalms by Saint Augustine, bishop"}
+  augustine-psalm-61:
+    {file: npnf108, at: ["Psalm LXI."], until: "Psalm LXII.", source: nicene-post-nicene-fathers,
+     title: "the Expositions on the Psalms by Saint Augustine, bishop"}
+  augustine-psalm-86:
+    {file: npnf108, at: ["Psalm LXXXVI."], until: "Psalm LXXXVII.", source: nicene-post-nicene-fathers,
+     title: "the Expositions on the Psalms by Saint Augustine, bishop"}
+  augustine-psalm-141:
+    {file: npnf108, at: ["Psalm CXLI."], until: "Psalm CXLII.", source: nicene-post-nicene-fathers,
+     title: "the Expositions on the Psalms by Saint Augustine, bishop"}
+  augustine-john-15:
+    {file: npnf107, at: ["Tractate XV."], until: "Tractate XVI.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-34:
+    {file: npnf107, at: ["Tractate XXXIV."], until: "Tractate XXXV.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-84:
+    {file: npnf107, at: ["Tractate LXXXIV."], until: "Tractate LXXXV.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  irenaeus-4-13:
+    {file: anf01, at: ["Against Heresies: Book IV", "Chapter XIII.--Christ did not abrogate..."],
+     until: "Chapter XIV.--If God demands...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-4-14:
+    {file: anf01, at: ["Against Heresies: Book IV", "Chapter XIV.--If God demands..."],
+     until: "Chapter XV.--At first God...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-4-15:
+    {file: anf01, at: ["Against Heresies: Book IV", "Chapter XV.--At first God..."],
+     until: "Chapter XVI.--Perfect righteousness...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-4-16:
+    {file: anf01, at: ["Against Heresies: Book IV", "Chapter XVI.--Perfect righteousness..."],
+     until: "Chapter XVII.--Proof that God...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  cyprian-alms:
+    {file: anf05, at: ["Treatise VIII."], until: "Treatise IX.", source: ante-nicene-fathers,
+     title: "the treatise On Works and Alms by Saint Cyprian, bishop and martyr"}
+  ambrose-repentance-2:
+    {file: npnf210, at: ["Two Books Concerning Repentance.", "Book II."], until: "Book I.", source: nicene-post-nicene-fathers,
+     title: "the treatise Concerning Repentance by Saint Ambrose, bishop"}
+  athanasius-letter-5:
+    {file: npnf204, at: ["Letter V.--For 333..."], until: "Letter VI.--For 334...", first: 1, source: nicene-post-nicene-fathers,
+     title: "the Easter letters of Saint Athanasius, bishop"}
+  athanasius-letter-14:
+    {file: npnf204, at: ["Letter XIV.--(For 342.)..."], until: "Letter XVII.--(For 345.)...", first: 1,
+     source: nicene-post-nicene-fathers, title: "the Easter letters of Saint Athanasius, bishop"}
+  cyril-lecture-22:
+    {file: npnf207, at: ["Lecture XXII."], until: "Lecture XXIII.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+
+seasons:
+  lent:
+    hymns: {office-of-readings: ex-more-docti-mystico, morning-prayer: o-sol-salutis, evening-prayer: audi-benigne-conditor}
+    invitatory: {ref: Ps 95:7, lines: [4]}
+    responsories:
+      morning-prayer: {ref: Ps 51:12-13, lines: [1, 2, 3]}
+      evening-prayer: {ref: Ps 6:2-3, lines: [3, 4, 1]}
+    intercessions:
+      morning-prayer: [lent-morning-1, lent-morning-2]
+      evening-prayer: [lent-evening-1, lent-evening-2]
+    oor-responsories:
+      # by weekday (Sunday first), after the first and after the second reading
+      1: [{ref: Joel 2:12-13, lines: [3, 4, 1]}, {ref: Isa 1:18}, {ref: Lam 3:40-41}, {ref: Isa 55:6-7, lines: [1, 2, 5]},
+          {ref: Hos 6:1, lines: [1, 3, 5]}, {ref: Isa 53:4-5, lines: [1, 2, 8]}, {ref: Isa 55:6-7, lines: [3, 4, 6]}]
+      2: [{ref: Ps 25:6-7, lines: [1, 2, 4]}, {ref: Ps 51:3-4, lines: [1, 2, 3]}, {ref: Ps 130:3-4, lines: [1, 2, 3]},
+          {ref: Ps 32:5, lines: [3, 4, 1]}, {ref: Ps 103:8-10, lines: [1, 2, 5]}, {ref: Ps 51:12-13, lines: [3, 4, 1]},
+          {ref: Ps 103:8-10, lines: [5, 6, 3]}]
+    short-readings:
+      0: {morning-prayer: "Neh 8:9, 10", terce: "1 Thess 4:1, 7", sext: "Isa 30:15, 18", none: Deut 4:29-31,
+          evening-prayer: 1 Cor 9:24-25, evening-prayer-1: 2 Cor 6:1-4a}
+      1: {morning-prayer: Exod 19:4-6a, terce: Wis 11:23-24a, sext: Ezek 18:23, none: Isa 58:7, evening-prayer: Rom 12:1-2}
+      2: {morning-prayer: Joel 2:12-13, terce: Joel 2:17a, sext: Jer 3:25b, none: Isa 58:1-2, evening-prayer: "Jas 2:14, 17, 18b"}
+      3: {morning-prayer: "Deut 7:6, 8-9", terce: Ezek 18:30b-32, sext: Zech 1:3b-4b, none: Dan 4:24b, evening-prayer: Phil 2:12b-15a}
+      4: {morning-prayer: 1 Kgs 8:51-53a, terce: Isa 55:6-7, sext: Deut 30:2-3a, none: Heb 10:35-36, evening-prayer: "Jas 4:7-8, 10"}
+      5: {morning-prayer: Isa 53:11b-12, terce: Isa 55:3, sext: "Jer 3:12b, 14a", none: Jas 1:27, evening-prayer: "Jas 5:16, 19-20"}
+      6: {morning-prayer: Isa 1:16-18, terce: Rev 3:19-20, sext: Isa 44:21-22, none: Gal 6:7b-8}
+  passion:
+    # From the fifth Sunday of Lent to the Triduum.
+    like: lent
+    hymns: {office-of-readings: pange-lingua-gloriosi-proelium, morning-prayer: lustra-sex, evening-prayer: vexilla-regis}
+    invitatory: {ref: Phil 2:8}
+    responsories:
+      morning-prayer: {ref: Isa 53:4-5, lines: [5, 6, 8]}
+      evening-prayer: {ref: Ps 22:17-18, lines: [3, 4, 1]}
+    intercessions:
+      morning-prayer: [passion-morning]
+      evening-prayer: [passion-evening]
+    oor-responsories:
+      1: [{ref: Isa 50:6-7, lines: [1, 3, 4]}, {ref: Isa 53:7, lines: [3, 4, 2]}, {ref: Lam 1:12, lines: [1, 2, 4]},
+          {ref: Isa 53:4-5, lines: [1, 2, 8]}, {ref: Isa 50:6-7, lines: [6, 7, 4]}, {ref: Isa 53:4-5, lines: [5, 6, 7]},
+          {ref: Isa 53:7, lines: [1, 2, 5]}]
+      2: [{ref: Ps 22:2-3, lines: [1, 2, 3]}, {ref: Ps 69:21-22, lines: [4, 5, 1]}, {ref: Ps 27:12, lines: [1, 2, 3]},
+          {ref: Ps 22:8-9, lines: [1, 2, 3]}, {ref: Ps 88:5-6, lines: [1, 2, 3]}, {ref: Ps 22:17-18, lines: [1, 2, 3]},
+          {ref: Ps 88:5-6, lines: [4, 5, 6]}]
+    short-readings:
+      0: {morning-prayer: Lev 23:4-7, terce: 2 Cor 4:10-11, sext: 1 Pet 4:13-14, none: 1 Pet 5:10-11,
+          evening-prayer: Acts 13:26-30, evening-prayer-1: 1 Pet 1:18-21}
+      1: {morning-prayer: Jer 11:19-20, terce: "Ezek 33:10b, 11a", sext: Jer 18:20b, none: "Jer 31:2, 3b, 4a", evening-prayer: Rom 5:8-9}
+      2: {morning-prayer: Zech 12:10-11a, terce: 1 Cor 1:18-19, sext: 1 Cor 1:22-24, none: "1 Cor 1:25, 27a", evening-prayer: 1 Cor 1:27b-30}
+      3: {morning-prayer: Isa 50:4b-7, terce: 1 Tim 2:4-6, sext: Rom 15:3, none: Heb 9:28, evening-prayer: Eph 4:32-5:2}
+      4: {morning-prayer: Heb 2:9-10, terce: Heb 4:14-15, sext: Heb 7:26-27, none: Heb 9:11-12, evening-prayer: Heb 13:12-15}
+      5: {morning-prayer: Isa 52:13-15, terce: Isa 53:2-3, sext: Isa 53:4-5, none: Isa 53:6-7, evening-prayer: 1 Pet 2:21-24}
+      6: {morning-prayer: Isa 65:1b-3a, terce: 1 John 1:8-9, sext: 1 John 2:1b-2, none: 1 John 2:8b-10}
+
+keys:
+  ash-wednesday:
+    season: lent
+    collect: ash-wednesday
+    days:
+      3: {first: Isa 58:1-12, second: {work: 1 Clem, ref: "7:4-8:3; 8:5-9:1; 13:1-4; 19:2"}}
+  ash-thursday:
+    season: lent
+    collect: ash-thursday
+    days:
+      4: {first: Exod 1:1-22, second: {work: leo-sermon-39, sections: "1-2", address: "39, 1-2"}}
+  ash-friday:
+    season: lent
+    collect: ash-friday
+    days:
+      5: {first: "Exod 2:1-22; 18:4", second: {work: cyprian-alms, sections: "1-2", address: "1-2"}}
+  ash-saturday:
+    season: lent
+    collect: ash-saturday
+    days:
+      6: {first: Exod 3:1-20, second: {parts: [{work: irenaeus-4-13, sections: "4"}, {work: irenaeus-4-14, sections: "1"}],
+          address: "4, 13, 4-14, 1"}}
+  lent-sunday-1:
+    season: lent
+    collect: lent-1
+    days:
+      0: {first: Exod 5:1-6:1, second: {work: augustine-psalm-61, sections: "2-3", address: "Ps 60 (61), 2-3"},
+          morning-prayer: {ref: Matt 4:4}, evening-prayer: {ref: Matt 4:10}}
+      6: {evening-prayer: {ref: Matt 4:1}}
+  lent-week-1:
+    season: lent
+    collect: lent-1
+    days:
+      1: {first: Exod 6:2-13, second: {work: leo-sermon-42, sections: "2", address: "42, 2"}, collect: lent-1-monday}
+      2: {first: Exod 6:29-7:25, second: {work: cyprian-lords-prayer, sections: "1-3", address: "1-3"}, collect: lent-1-tuesday}
+      3: {first: Exod 10:21-11:10, second: {work: leo-sermon-42, sections: "3-4", address: "42, 3-4"}, collect: lent-1-wednesday}
+      4: {first: Exod 12:1-20, second: {work: cyprian-lords-prayer, sections: "31-32", address: "31-32"}, collect: lent-1-thursday}
+      5: {first: Exod 12:21-36, second: {work: cyprian-alms, sections: "5-6", address: "5-6"}, collect: lent-1-friday}
+      6: {first: "Exod 12:37-49; 13:11-16", second: {work: leo-sermon-40, sections: "1-2", address: "40, 1-2"}, collect: lent-1-saturday}
+  lent-sunday-2:
+    season: lent
+    collect: lent-2
+    days:
+      0: {first: Exod 13:17-14:9, second: {work: leo-sermon-51, sections: "3-4; 8", address: "51, 3-4. 8"},
+          morning-prayer: {ref: Mark 9:7}, evening-prayer: {ref: Matt 17:7}}
+      6: {evening-prayer: {ref: Matt 17:2}}
+  lent-week-2:
+    season: lent
+    collect: lent-2
+    days:
+      1: {first: Exod 14:10-31, second: {work: leo-sermon-49, sections: "3-4", address: "49, 3-4"}, collect: lent-2-monday}
+      2: {first: "Exod 16:1-18, 35", second: {work: augustine-psalm-141, sections: "4-6", address: "Ps 140 (141), 4-6"},
+          collect: lent-2-tuesday}
+      3: {first: Exod 17:1-16, second: {parts: [{work: irenaeus-4-14, sections: "2-3"}, {work: irenaeus-4-15, sections: "1"}],
+          address: "4, 14, 2-3; 15, 1"}, collect: lent-2-wednesday}
+      4: {first: Exod 18:13-27, second: {work: leo-sermon-49, sections: "5-6", address: "49, 5-6"}, collect: lent-2-thursday}
+      5: {first: "Exod 19:1-19; 20:18-21", second: {work: irenaeus-4-16, sections: "2-5", address: "4, 16, 2-5"},
+          collect: lent-2-friday}
+      6: {first: Exod 20:1-17, second: {work: ambrose-repentance-2, sections: "14-19", address: "2, 14-19"},
+          collect: lent-2-saturday}
+  lent-sunday-3:
+    season: lent
+    collect: lent-3
+    days:
+      0: {first: Exod 22:20-23:9, second: {work: augustine-john-15, sections: "10-12; 16-17", address: "15, 10-12. 16-17"},
+          morning-prayer: {ref: John 4:14}, evening-prayer: {ref: John 4:23}}
+      6: {evening-prayer: {ref: John 4:7}}
+  lent-week-3:
+    season: lent
+    collect: lent-3
+    days:
+      1: {first: Exod 24:1-18, second: {work: leo-sermon-46, sections: "2", address: "46, 2"}, collect: lent-3-monday}
+      2: {first: Exod 32:1-20, second: {work: leo-sermon-40, sections: "4-5", address: "40, 4-5"}, collect: lent-3-tuesday}
+      3: {first: "Exod 33:7-11, 18-23; 34:5-9, 29-35", second: {work: leo-sermon-46, sections: "3-4", address: "46, 3-4"},
+          collect: lent-3-wednesday}
+      4: {first: Exod 34:10-28, second: {work: cyprian-lords-prayer, sections: "33-34", address: "33-34"}}
+      5: {first: "Exod 35:30-36:1; 37:1-9", second: {work: augustine-psalm-51, sections: "14-15", address: "Ps 50 (51), 14-15"},
+          collect: lent-3-friday}
+      6: {first: Exod 40:16-38, second: {work: leo-sermon-39, sections: "3-4", address: "39, 3-4"}, collect: lent-2-monday}
+  lent-sunday-4:
+    season: lent
+    collect: lent-4
+    days:
+      0: {first: "Lev 8:1-17; 9:22-24", second: {work: augustine-john-34, sections: "8-9", address: "34, 8-9"},
+          morning-prayer: {ref: John 9:25}, evening-prayer: {ref: John 9:38}}
+      6: {evening-prayer: {ref: John 9:5}}
+  lent-week-4:
+    season: lent
+    collect: lent-4
+    days:
+      1: {first: Lev 16:2-28, second: {work: leo-sermon-42, sections: "5-6", address: "42, 5-6"}, collect: lent-4-monday}
+      2: {first: "Lev 19:1-18, 31-37", second: {work: leo-sermon-10, sections: "3-4", address: "10, 3-4"}, collect: lent-4-tuesday}
+      3: {first: "Num 11:4-6, 10-30", second: {work: augustine-psalm-51, sections: "6-8", address: "Ps 50 (51), 6-8"},
+          collect: lent-4-wednesday}
+      4: {first: "Num 12:16-13:3, 17-33", second: {work: leo-sermon-63, sections: "1-3", address: "63, 1-3"},
+          collect: lent-4-thursday}
+      5: {first: Num 14:1-25, second: {work: athanasius-letter-5, sections: "2-3", address: "5, 2-3"}, collect: lent-4-friday}
+      6: {first: "Num 20:1-13; 21:4-9", second: {work: leo-sermon-46, sections: "1", address: "46, 1"}, collect: lent-4-saturday}
+  lent-sunday-5:
+    season: passion
+    collect: lent-5
+    days:
+      0: {first: Heb 1:1-2:4, second: {work: athanasius-letter-14, sections: "2-3", address: "14, 2-3"},
+          morning-prayer: {ref: John 11:25}, evening-prayer: {ref: John 11:43}}
+      6: {evening-prayer: {ref: John 11:4}}
+  lent-week-5:
+    season: passion
+    collect: lent-5
+    days:
+      1: {first: Heb 2:5-18, second: {work: ambrose-repentance-2, sections: "53-56", address: "2, 53-56"}, collect: lent-5-monday}
+      2: {first: Heb 3:1-19, second: {work: leo-sermon-59, sections: "6-8", address: "59, 6-8"}, collect: lent-5-tuesday}
+      3: {first: Heb 6:9-20, second: {work: augustine-psalm-86, sections: "1", address: "Ps 85 (86), 1"}, collect: lent-5-wednesday}
+      4: {first: Heb 7:1-10, second: {work: leo-sermon-62, sections: "2-3", address: "62, 2-3"}, collect: lent-5-thursday}
+      5: {first: Heb 7:11-28, second: {work: leo-sermon-55, sections: "1-2", address: "55, 1-2"}}
+      6: {first: Heb 8:1-13, second: {work: gregory-nazianzen-45, sections: "23-24", address: "45, 23-24"}, collect: lent-5-saturday}
+  holy-week:
+    # Palm Sunday (with Evening Prayer I on Saturday) and the weekdays to the morning of Holy Thursday.
+    season: passion
+    collect: palm-sunday
+    days:
+      0: {first: Heb 10:1-18, second: {work: leo-sermon-54, sections: "1-2", address: "54, 1-2"},
+          short-readings: {morning-prayer: Zech 9:9, terce: 2 Cor 4:10-11, sext: 1 Pet 4:13-14, none: 1 Pet 5:10-11,
+                           evening-prayer: Acts 13:26-30},
+          morning-prayer: {ref: Matt 21:9}, evening-prayer: {ref: Matt 21:5}}
+      1: {first: Heb 10:19-39, second: {work: leo-sermon-58, sections: "1-2", address: "58, 1-2"}, collect: holy-monday}
+      2: {first: Heb 12:1-13, second: {work: leo-sermon-67, sections: "1-2", address: "67, 1-2"}, collect: holy-tuesday}
+      3: {first: Heb 12:14-29, second: {work: augustine-john-84, sections: "1", address: "84, 1"}, collect: holy-wednesday}
+      4: {first: Heb 4:14-5:10, second: {work: leo-sermon-58, sections: "4", address: "58, 4"}, collect: holy-thursday}
+      6: {evening-prayer: {ref: John 12:13}, evening-short-reading: 1 Pet 1:18-21}
+  paschal-triduum:
+    # Evening Prayer of Holy Thursday, Good Friday, Holy Saturday to None (its evening is the key easter-day).
+    season: passion
+    collect: paschal-triduum
+    psalter: {4: 2-4, 5: 2-5, 6: 2-6}
+    night-prayer: {4: 0, 5: 0}
+    days:
+      4: {evening-prayer: {ref: Luke 22:15}, evening-collect: holy-thursday}
+      5: {first: Heb 9:11-28, second: {work: cyril-lecture-13, sections: "1-3", address: "13, 1-3"},
+          morning-prayer: {ref: John 19:30}, evening-prayer: {ref: Luke 23:42}}
+      6: {first: Heb 4:1-13, second: {work: cyril-lecture-13, sections: "33-36", address: "13, 33-36"},
+          short-readings: {morning-prayer: Hos 5:15b-6:2, terce: 1 John 1:8-9, sext: 1 John 2:1b-2, none: 1 John 2:8b-10},
+          morning-prayer: {ref: John 2:19}}
+
+celebrations: []

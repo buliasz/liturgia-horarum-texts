@@ -3,9 +3,11 @@ season-week: ordinary-week-4
 psalter-week: 4
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +41,39 @@ If the lamb under Moses drove the destroyer far away, did not much rather the La
 He gave not up His life by compulsion, nor was He put to death by murderous violence, but of His own accord. Hear what He says: I have power to lay down My life, and I have power to take it again: I yield it of My own choice to My enemies; for unless I chose, this could not be. He came therefore of His own set purpose to His passion, rejoicing in His noble deed, smiling at the crown, cheered by the salvation of mankind; not ashamed of the Cross, for it was to save the world. For it was no common man who suffered, but God in man’s nature, striving for the prize of His patience.
 
 Rejoice not in the Cross in time of peace only, but hold fast the same faith in time of persecution also; be not in time of peace a friend of Jesus, and His foe in time of wars. Thou receivest now remission of thy sins, and the gifts of the King’s spiritual bounty; when war shall come, strive thou nobly for thy King. Jesus, the Sinless, was crucified for thee; and wilt not thou be crucified for Him who was crucified for thee? Thou art not bestowing a favour, for thou hast first received; but thou art returning a favour, repaying thy debt to Him who was crucified for thee in Golgotha.
+
+## big_reading_1.responsory
+{R.} One thing I have asked of the LORD, that I will seek after: {*} that I may dwell in the LORD’s house all the days of my life.\
+{V.} To see the LORD’s beauty {*} that I may dwell in the LORD’s house all the days of my life.
+
+## big_reading_2.responsory
+{R.} God is our refuge and strength, {*} a very present help in trouble.\
+{V.} Therefore we won’t be afraid, though the earth changes {*} a very present help in trouble.
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -3,8 +3,11 @@ season-week: ordinary-week-24
 psalter-week: 4
 weekday: 2
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - imitation-of-christ-benham
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -45,3 +48,54 @@ While they were killing, and I was left, I fell on my face, and cried, and said,
 Then he said to me, “The iniquity of the house of Israel and Judah is exceedingly great, and the land is full of blood, and the city full of perversion; for they say, ‘The LORD has forsaken the land, and the LORD doesn’t see.’ As for me also, my eye won’t spare, neither will I have pity, but I will bring their way on their head.”
 
 Behold, the man clothed in linen, who had the inkhorn by his side, reported the matter, saying, “I have done as you have commanded me.”
+
+## big_reading_2.title
+From the Imitation of Christ
+
+## big_reading_2.address
+3, 32
+
+## big_reading_2.text
+“My Son, thou canst not possess perfect liberty unless thou altogether deny thyself. All they are enslaved who are possessors of riches, they who love themselves, the selfish, the curious, the restless; those who ever seek after soft things, and not after the things of Jesus Christ; those who continually plan and devise that which will not stand. For whatsoever cometh not of God shall perish. Hold fast the short and complete saying, ‘Renounce all things, and thou shalt find all things; give up thy lust, and thou shalt find rest.’ Dwell upon this in thy mind, and when thou art full of it, thou shalt understand all things.”
+
+O Lord, this is not the work of a day, nor children’s play; verily in this short saying is enclosed all the perfection of the religious.
+
+“My son, thou oughtest not to be turned aside, nor immediately cast down, because thou hast heard the way of the perfect. Rather oughtest thou to be provoked to higher aims, and at the least to long after the desire thereof. Oh that it were so with thee, and that thou hadst come to this, that thou wert not a lover of thine own self, but wert ready always to My nod, and to his whom I have placed over thee as thy father. Then shouldest thou please Me exceedingly, and all thy life should go on in joy and peace. Thou hast still many things to renounce, which if thou resign not utterly to Me, thou shalt not gain what thou seekest. I counsel thee to buy of Me gold tried in the fire, that thou mayest be rich, that is heavenly wisdom, which despiseth all base things. Put away from thee earthly wisdom, and all pleasure, whether common to men, or thine own.
+
+“I tell thee that thou must buy vile things with those which are costly and great in the esteem of men. For wonderfully vile and small, and almost given up to forgetfulness, doth true heavenly wisdom appear, which thinketh not high things of itself, nor seeketh to be magnified upon the earth; many honour it with their lips, but in heart are far from it; it is indeed the precious pearl, which is hidden from many.”
+
+## big_reading_1.responsory
+{R.} Teach me your way, LORD. {*} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name {*} I will walk in your truth.
+
+## big_reading_2.responsory
+{R.} My help comes from the LORD, {*} who made heaven and earth.\
+{V.} I will lift up my eyes to the hills {*} who made heaven and earth.
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

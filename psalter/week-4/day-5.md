@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Know that the LORD, he is God. It is he who has made us, and we are his.
 
 # office-of-readings
 
@@ -44,6 +49,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Listen to my prayer, God. Don’t hide yourself from my supplication.
+
 ## psalm_1.psalm_name
 Psalm 55:2-10a
 
@@ -68,6 +76,12 @@ Behold, then I would wander far off.
 “I would hurry to a shelter from the stormy wind and storm.”
 Confuse them, Lord, and confound their language,
 
+## psalm_1.closing_antiphon
+Listen to my prayer, God. Don’t hide yourself from my supplication.
+
+## psalm_2.opening_antiphon
+For I have seen violence and strife in the city.
+
 ## psalm_2.psalm_name
 Psalm 55:10b-15
 
@@ -85,6 +99,12 @@ But it was you, a man like me,
   my companion, and my familiar friend.
 We took sweet fellowship together.
   We walked in God’s house with company.
+
+## psalm_2.closing_antiphon
+For I have seen violence and strife in the city.
+
+## psalm_3.opening_antiphon
+As for me, I will call on God.
 
 ## psalm_3.psalm_name
 Psalm 55:17-24
@@ -113,6 +133,13 @@ Cast your burden on the LORD and he will sustain you.
 But you, God, will bring them down into the pit of destruction.
   Bloodthirsty and deceitful men shall not live out half their days,
   but I will trust in you.
+
+## psalm_3.closing_antiphon
+As for me, I will call on God.
+
+## verset
+<div>{V.} Teach me, LORD, the way of your statutes.\</div>
+<div>{R.} I will keep them to the end.\\</div>
 
 # morning-prayer
 
@@ -146,6 +173,9 @@ To God the Father glory be,
 And to his only Son;
 The same, O Holy Ghost! to Thee,
 While ceaseless ages run.
+
+## psalm_1.opening_antiphon
+Have mercy on me, God, according to your loving kindness.
 
 ## psalm_1.psalm_name
 Psalm 51
@@ -194,6 +224,12 @@ Then you will delight in the sacrifices of righteousness,
   in burnt offerings and in whole burnt offerings.
 Then they will offer bulls on your altar.
 
+## psalm_1.closing_antiphon
+Have mercy on me, God, according to your loving kindness.
+
+## psalm_2.opening_antiphon
+Let all men speak, and let them give him thanks in Jerusalem.
+
 ## psalm_2.psalm_name
 Canticle (Tob 13:8-11, 13-15)
 
@@ -221,6 +257,12 @@ Blessed are all those who mourned for all your scourges;
 They will be made glad forever.
   Let my soul bless God the great King.
 
+## psalm_2.closing_antiphon
+Let all men speak, and let them give him thanks in Jerusalem.
+
+## psalm_3.opening_antiphon
+Praise the LORD, Jerusalem! Praise your God, Zion!
+
 ## psalm_3.psalm_name
 Psalm 147:12-20
 
@@ -245,11 +287,47 @@ He has not done this for just any nation.
   They don’t know his ordinances.
 Praise the LORD!
 
+## psalm_3.closing_antiphon
+Praise the LORD, Jerusalem! Praise your God, Zion!
+
 ## reading_address
 Gal 2:19b-20
 
 ## reading
 I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me and gave himself up for me.
+
+## responsory
+{V.} Create in me a clean heart, O God. {*} Renew a right spirit within me.\
+{R.} Create in me a clean heart, O God. {/} Renew a right spirit within me.\
+{V.} Don’t throw me from your presence.\
+{R.} Renew a right spirit within me.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Create in me a clean heart, O God. {/} Renew a right spirit within me.
+
+## opening_canticle_antiphon
+To shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.
+
+## closing_canticle_antiphon
+To shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.
+
+## intercessions
+On this day of the passion of the Lord let us look upon Christ crucified and pray\
+//By your cross, save us, O Lord.//\\
+
+Lord Jesus, you were obedient to the Father unto death,\
+{**-**} make us obedient to his will today.\\
+
+You stretched out your arms on the cross,\
+{**-**} draw all people to yourself.\\
+
+You forgave those who crucified you,\
+{**-**} teach us to forgive those who have hurt us.\\
+
+You gave your mother to the beloved disciple,\
+{**-**} let us welcome her into our homes.\\
+
+You were pierced for our sins,\
+{**-**} give comfort to all who suffer in body or in mind.\\
 
 # terce
 
@@ -269,6 +347,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Princes have persecuted me without a cause.
+
 ## psalm_1.psalm_name
 Psalm 119:161-168 (XXI Shin)
 
@@ -290,6 +371,12 @@ My soul has observed your testimonies.
 I have obeyed your precepts and your testimonies,
   for all my ways are before you.
 
+## psalm_1.closing_antiphon
+Princes have persecuted me without a cause.
+
+## psalm_2.opening_antiphon
+See how good and how pleasant it is.
+
 ## psalm_2.psalm_name
 Psalm 133
 
@@ -304,6 +391,12 @@ like the dew of Hermon,
   that comes down on the hills of Zion;
   for there the LORD gives the blessing,
   even life forever more.
+
+## psalm_2.closing_antiphon
+See how good and how pleasant it is.
+
+## psalm_3.opening_antiphon
+Deliver me, LORD, from evil men.
 
 ## psalm_3.psalm_name
 Psalm 140:2-9, 13-14
@@ -331,11 +424,18 @@ I know that the LORD will maintain the cause of the afflicted,
 Surely the righteous will give thanks to your name.
   The upright will dwell in your presence.
 
+## psalm_3.closing_antiphon
+Deliver me, LORD, from evil men.
+
 ## reading_address
 Rom 12:17a, 19b, 20a, 21
 
 ## reading
 Repay no one evil for evil. For it is written, “Vengeance belongs to me; I will repay, says the Lord.” “If your enemy is hungry, feed him. If he is thirsty, give him a drink.” Don’t be overcome by evil, but overcome evil with good.
+
+## verset
+<div>{V.} Create in me a clean heart, O God.\</div>
+<div>{R.} Renew a right spirit within me.\\</div>
 
 # sext
 
@@ -355,6 +455,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Princes have persecuted me without a cause.
+
 ## psalm_1.psalm_name
 Psalm 119:161-168 (XXI Shin)
 
@@ -376,6 +479,12 @@ My soul has observed your testimonies.
 I have obeyed your precepts and your testimonies,
   for all my ways are before you.
 
+## psalm_1.closing_antiphon
+Princes have persecuted me without a cause.
+
+## psalm_2.opening_antiphon
+See how good and how pleasant it is.
+
 ## psalm_2.psalm_name
 Psalm 133
 
@@ -390,6 +499,12 @@ like the dew of Hermon,
   that comes down on the hills of Zion;
   for there the LORD gives the blessing,
   even life forever more.
+
+## psalm_2.closing_antiphon
+See how good and how pleasant it is.
+
+## psalm_3.opening_antiphon
+Deliver me, LORD, from evil men.
 
 ## psalm_3.psalm_name
 Psalm 140:2-9, 13-14
@@ -417,11 +532,18 @@ I know that the LORD will maintain the cause of the afflicted,
 Surely the righteous will give thanks to your name.
   The upright will dwell in your presence.
 
+## psalm_3.closing_antiphon
+Deliver me, LORD, from evil men.
+
 ## reading_address
 1 John 3:16
 
 ## reading
 By this we know love, because he laid down his life for us. And we ought to lay down our lives for the brothers.
+
+## verset
+<div>{V.} Oh taste and see that the LORD is good.\</div>
+<div>{R.} Blessed is the man who takes refuge in him.\\</div>
 
 # none
 
@@ -441,6 +563,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Princes have persecuted me without a cause.
+
 ## psalm_1.psalm_name
 Psalm 119:161-168 (XXI Shin)
 
@@ -462,6 +587,12 @@ My soul has observed your testimonies.
 I have obeyed your precepts and your testimonies,
   for all my ways are before you.
 
+## psalm_1.closing_antiphon
+Princes have persecuted me without a cause.
+
+## psalm_2.opening_antiphon
+See how good and how pleasant it is.
+
 ## psalm_2.psalm_name
 Psalm 133
 
@@ -476,6 +607,12 @@ like the dew of Hermon,
   that comes down on the hills of Zion;
   for there the LORD gives the blessing,
   even life forever more.
+
+## psalm_2.closing_antiphon
+See how good and how pleasant it is.
+
+## psalm_3.opening_antiphon
+Deliver me, LORD, from evil men.
 
 ## psalm_3.psalm_name
 Psalm 140:2-9, 13-14
@@ -503,11 +640,18 @@ I know that the LORD will maintain the cause of the afflicted,
 Surely the righteous will give thanks to your name.
   The upright will dwell in your presence.
 
+## psalm_3.closing_antiphon
+Deliver me, LORD, from evil men.
+
 ## reading_address
 1 John 4:9-11
 
 ## reading
 By this God’s love was revealed in us, that God has sent his only born Son into the world that we might live through him. In this is love, not that we loved God, but that he loved us, and sent his Son as the atoning sacrifice for our sins. Beloved, if God loved us in this way, we also ought to love one another.
+
+## verset
+<div>{V.} Into your hand I commend my spirit.\</div>
+<div>{R.} You redeem me, LORD, God of truth.\\</div>
 
 # evening-prayer
 
@@ -536,6 +680,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+I will exalt you, my God, the King.
 
 ## psalm_1.psalm_name
 Psalm 145:1-13a
@@ -568,6 +715,12 @@ to make known to the sons of men his mighty acts,
 Your kingdom is an everlasting kingdom.
   Your dominion endures throughout all generations.
 
+## psalm_1.closing_antiphon
+I will exalt you, my God, the King.
+
+## psalm_2.opening_antiphon
+The LORD is faithful in all his words.
+
 ## psalm_2.psalm_name
 Psalm 145:13b-21
 
@@ -591,6 +744,12 @@ The LORD preserves all those who love him,
 My mouth will speak the praise of the LORD.
   Let all flesh bless his holy name forever and ever.
 
+## psalm_2.closing_antiphon
+The LORD is faithful in all his words.
+
+## psalm_3.opening_antiphon
+Great and marvelous are your works, Lord God, the Almighty!
+
 ## psalm_3.psalm_name
 Canticle (Rev 15:3-4)
 
@@ -604,11 +763,47 @@ For you only are holy.
   For all the nations will come and worship before you.
   For your righteous acts have been revealed.”
 
+## psalm_3.closing_antiphon
+Great and marvelous are your works, Lord God, the Almighty!
+
 ## reading_address
 Rom 8:1-2
 
 ## reading
 There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit. For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death.
+
+## responsory
+{V.} Out of the depths I have cried to you, LORD. {*} Lord, hear my voice.\
+{R.} Out of the depths I have cried to you, LORD. {/} Lord, hear my voice.\
+{V.} Let your ears be attentive to the voice of my petitions.\
+{R.} Lord, hear my voice.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Out of the depths I have cried to you, LORD. {/} Lord, hear my voice.
+
+## opening_canticle_antiphon
+He has given help to Israel, his servant, that he might remember mercy.
+
+## closing_canticle_antiphon
+He has given help to Israel, his servant, that he might remember mercy.
+
+## intercessions
+Let us pray to Christ, who died for us and rose again\
+//Lord, by your cross and resurrection, save us.//\\
+
+Lord Jesus, you bore our sins in your body on the cross,\
+{**-**} free us from the burden of our faults.\\
+
+You were laid in the tomb in the evening,\
+{**-**} give rest to those who are weary.\\
+
+You suffered with the persecuted of every age,\
+{**-**} strengthen Christians who suffer for your name.\\
+
+You made peace by the blood of your cross,\
+{**-**} end the wars and the hatreds of our time.\\
+
+You went down to the dead to bring them life,\
+{**-**} lead our departed into the glory of the Father.\\
 
 # night-prayer
 
@@ -627,6 +822,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+LORD, the God of my salvation.
 
 ## psalm_1.psalm_name
 Psalm 88
@@ -673,8 +871,14 @@ They came around me like water all day long.
 You have put lover and friend far from me,
   and my friends into darkness.
 
+## psalm_1.closing_antiphon
+LORD, the God of my salvation.
+
 ## reading_address
 Jer 14:9a
 
 ## reading
 “Yet you, LORD, are in the middle of us, and we are called by your name. Don’t leave us.”
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

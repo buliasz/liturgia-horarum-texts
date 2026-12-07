@@ -3,9 +3,11 @@ season-week: ordinary-week-26
 psalter-week: 2
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -37,3 +39,39 @@ For I am persuaded that ye are well trained in the sacred writings, and nothing 
 Ye wrote to me, both ye yourselves and Ignatius, asking that if any one should go to Syria he might carry thither the letters from you. And this I will do, if I get a fit opportunity, either I myself, or he whom I shall send to be ambassador on your behalf also. The letters of Ignatius which were sent to us by him, and others as many as we had by us, we send unto you, according as ye gave charge; the which are subjoined to this letter; from which ye will be able to gain great advantage. For they comprise faith and endurance and every kind of edification, which pertaineth unto our Lord. Moreover concerning Ignatius himself and those that were with him, if ye have any sure tidings, certify us.
 
 I write these things to you by Crescens, whom I commended to you recently and now commend unto you: for he hath walked blamelessly with us; and I believe also with you in like manner. But ye shall have his sister commended, when she shall come to you. Fare ye well in the Lord Jesus Christ in grace, ye and all yours. Amen.
+
+## big_reading_1.responsory
+{R.} One thing I have asked of the LORD, that I will seek after: {*} that I may dwell in the LORD’s house all the days of my life.\
+{V.} To see the LORD’s beauty {*} that I may dwell in the LORD’s house all the days of my life.
+
+## big_reading_2.responsory
+{R.} God is our refuge and strength, {*} a very present help in trouble.\
+{V.} Therefore we won’t be afraid, though the earth changes {*} a very present help in trouble.
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

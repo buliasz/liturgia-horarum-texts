@@ -56,8 +56,10 @@
   license: Public domain (published 1849; the translator died in 1878)
   url: https://archive.org/details/LyraCatholica
   notes: >-
-    First edition, London: James Burns, 1849; "Hymns for the week" (pp. 3–37), the hymns of the
-    Roman Breviary as revised under Urban VIII. Transcribed from the scan of the archive.org copy
+    First edition, London: James Burns, 1849: the hymns of the Roman Breviary as revised under Urban VIII,
+    "Hymns for the week" (pp. 3–37) for the psalter, the Proper of the Seasons and of the Saints and the
+    Common of Saints (pp. 197–228) for the seasons and the saints (seasons/hymns.yaml), and the sequence
+    Dies irae of the Missal (pp. 241–244). Transcribed from the scan of the archive.org copy
     (digitized by Google); spelling and punctuation as printed. Later editions (1873, 1884) revise
     the wording; they are not used.
 - id: english-hymnal-1906
@@ -96,9 +98,9 @@
   license: Public domain (published 1885–1896)
   url: https://ccel.org/fathers
   notes: >-
-    Volumes 1 (Irenaeus, Against Heresies), 5 (Cyprian, On the Lord's Prayer, On Mortality) and 9
-    (Origen, Commentary on John): the second readings of the Office of Readings in seasons/fathers.yaml
-    (works). The text is the plain-text edition of the Christian Classics Ethereal Library (anf01.txt,
+    Volumes 1 (Irenaeus, Against Heresies), 5 (Cyprian, On the Lord's Prayer, On Mortality, On the Dress
+    of Virgins) and 9 (Origen, Commentary on John): the second readings of the Office of Readings in
+    seasons/fathers.yaml and the plans of the seasons and the saints (works). The text is the plain-text edition of the Christian Classics Ethereal Library (anf01.txt,
     anf05.txt, anf09.txt; volume 9 is the additional volume, the tenth of the original edition; the volume pages are
     https://ccel.org/ccel/schaff/anf01 and so on). The generator takes the
     sections the Liturgy of the Hours reads and leaves out the footnotes and the headings; where the
@@ -111,9 +113,9 @@
   url: https://ccel.org/fathers
   notes: >-
     First series, volumes 1, 2, 5, 7, 8 (Augustine), 9, 10, 12 (John Chrysostom); second series, volumes
-    4 (Athanasius), 7 (Cyril of Jerusalem, Gregory Nazianzen), 10 (Ambrose), 11 (Vincent of Lérins) and
-    12 (Leo the Great, Gregory the Great): the second readings of the Office of Readings in
-    seasons/fathers.yaml (works). The text is the plain-text edition of the Christian Classics Ethereal
+    4 (Athanasius, with the Life of Antony), 7 (Cyril of Jerusalem, Gregory Nazianzen), 10 (Ambrose),
+    11 (Sulpicius Severus, Vincent of Lérins) and 12 (Leo the Great, Gregory the Great): the second readings
+    of the Office of Readings in seasons/fathers.yaml and the plans of the seasons and the saints (works). The text is the plain-text edition of the Christian Classics Ethereal
     Library (npnf101.txt, …, npnf212.txt; https://ccel.org/ccel/schaff/npnf101 and so on), treated as the Ante-Nicene Fathers above. Where the
     transcription lost the opening single quotation marks (Athanasius, Against the Arians; Chrysostom on
     2 Corinthians), the closing ones are left out too (unquote); where it numbers a section twice, the
@@ -236,3 +238,35 @@
     Holy Queen and We fly to thy patronage. Translated from the Latin for this repository: the
     antiphon of the Canticle of Simeon (Salva nos, Domine), the blessing of Night Prayer (Noctem
     quietam) and the prayer of Night Prayer on solemnities (Visita, quaesumus).
+- id: written-for-this-repository
+  title: Texts written for this repository
+  author: The contributors of this repository
+  license: CC BY-SA 4.0
+  notes: >-
+    Texts with no free counterpart, written for this repository and not translated or adapted from any
+    official text: the intercessions (psalter/intercessions.yaml and the intercessions of the seasons and
+    the Commons, seasons/intercessions.yaml), the choice of the biblical verses for the antiphons,
+    responsories and verses (psalter/propers.yaml and the plans of the seasons and the saints) and the
+    choice of the second readings of the Commons (seasons/saints.yaml, readings). The biblical words themselves are quoted from the World English Bible
+    (Catholic): a cut part of a verse gets a capital and a full stop, and a quotation mark that the cut
+    leaves without its pair is left out. The antiphon of a psalm is its first line, as in the ferial
+    antiphons of the older Roman breviary.
+- id: translations-from-the-latin
+  title: Prayers and antiphons translated from the Latin for this repository
+  author: The contributors of this repository (translations); Latin texts of the Roman Missal and the Roman Breviary before 1962
+  license: CC BY-SA 4.0 (the translations); public domain (the Latin texts)
+  notes: >-
+    The collects of the seasons, of the saints and of the Commons, and the "O" antiphons
+    (seasons/collects.yaml), translated directly from the
+    Latin of the Roman Missal and the Roman Breviary before 1962, as transcribed by the Divinum Officium
+    project (its files are named in seasons/collects.yaml); not a copy or an adaptation of any official
+    translation. As in the older breviary, the collect of the Sunday is said on the weekdays of its week.
+- id: romcal-general-roman-calendar
+  title: romcal, the General Roman Calendar
+  author: Julian Pereira and the contributors of romcal
+  license: MIT (Copyright (c) 2018 Julian Pereira); only facts and the names of the celebrations are taken
+  notes: >-
+    The celebrations of the General Roman Calendar in seasons/saints.yaml (calendar): their dates, ranks
+    and English names, as the romcal project lists them (general-roman-index.ts and locales/en.ts). A
+    celebration of the calendar is not a text of the Liturgy of the Hours; the files of the saints name the
+    sources of their texts.

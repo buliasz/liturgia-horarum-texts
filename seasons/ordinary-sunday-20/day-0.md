@@ -3,9 +3,11 @@ season-week: ordinary-sunday-20
 psalter-week: 4
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -84,3 +86,39 @@ After this He leads on to another, a higher image.
 “A city that is set on a hill cannot be hid, neither do men light a candle, and put it under the bushel.”
 
 Again, by these words He trains them to strictness of life, teaching them to be earnest in their endeavors, as set before the eyes of all men, and contending in the midst of the amphitheatre of the world.
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+Almighty, everlasting God, who in the abundance of your kindness go beyond the merits and the desires of those who pray to you, pour out your mercy upon us, that you may forgive what our conscience fears and add what our prayer does not dare to ask. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty, everlasting God, who in the abundance of your kindness go beyond the merits and the desires of those who pray to you, pour out your mercy upon us, that you may forgive what our conscience fears and add what our prayer does not dare to ask. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty, everlasting God, who in the abundance of your kindness go beyond the merits and the desires of those who pray to you, pour out your mercy upon us, that you may forgive what our conscience fears and add what our prayer does not dare to ask. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty, everlasting God, who in the abundance of your kindness go beyond the merits and the desires of those who pray to you, pour out your mercy upon us, that you may forgive what our conscience fears and add what our prayer does not dare to ask. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty, everlasting God, who in the abundance of your kindness go beyond the merits and the desires of those who pray to you, pour out your mercy upon us, that you may forgive what our conscience fears and add what our prayer does not dare to ask. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty, everlasting God, who in the abundance of your kindness go beyond the merits and the desires of those who pray to you, pour out your mercy upon us, that you may forgive what our conscience fears and add what our prayer does not dare to ask. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

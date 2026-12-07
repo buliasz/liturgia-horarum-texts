@@ -3,9 +3,11 @@ season-week: ordinary-week-4
 psalter-week: 4
 weekday: 2
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -35,3 +37,39 @@ For it was for this end that the Word of God was made man, and He who was the So
 He therefore, the Son of God, our Lord, being the Word of the Father, and the Son of man, since He had a generation as to His human nature from Mary—who was descended from mankind, and who was herself a human being—was made the Son of man. Wherefore also the Lord Himself gave us a sign, in the depth below, and in the height above, which man did not ask for, because he never expected that a virgin could conceive, or that it was possible that one remaining a virgin could bring forth a son, and that what was thus born should be “God with us,” and descend to those things which are of the earth beneath, seeking the sheep which had perished, which was indeed His own peculiar handiwork, and ascend to the height above, offering and commending to His Father that human nature (hominem) which had been found, making in His own person the first-fruits of the resurrection of man; that, as the Head rose from the dead, so also the remaining part of the body—namely, the body of everyman who is found in life—when the time is fulfilled of that condemnation which existed by reason of disobedience, may arise, blended together and strengthened through means of joints and bands by the increase of God, each of the members having its own proper and fit position in the body. For there are many mansions in the Father’s house, inasmuch as there are also many members in the body.
 
 Long-suffering therefore was God, when man became a defaulter, as foreseeing that victory which should be granted to him through the Word. For, when strength was made perfect in weakness, it showed the kindness and transcendent power of God.
+
+## big_reading_1.responsory
+{R.} Teach me your way, LORD. {*} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name {*} I will walk in your truth.
+
+## big_reading_2.responsory
+{R.} My help comes from the LORD, {*} who made heaven and earth.\
+{V.} I will lift up my eyes to the hills {*} who made heaven and earth.
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

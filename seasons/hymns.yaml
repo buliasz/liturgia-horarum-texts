@@ -1,0 +1,2014 @@
+# Hymns of the seasons and of the celebrations, in public-domain English translations, in the format of
+# psalter/hymns.yaml: `latin` (the first line of the Latin hymn), `source` and `page` (where the
+# translation is printed), `text` (one line per line, a blank line between stanzas).
+#
+# Edward Caswall (lyra-catholica-1849), "Hymns belonging to the Proper of the Season" and "to the Common
+# of Saints", transcribed from the scan of the first edition: spelling and punctuation as printed, the
+# small capitals of the first word written as ordinary letters. Where a hymn has a doxology for a
+# particular time ("Within the Octave of …"), the ordinary doxology is used.
+
+creator-alme-siderum:
+  latin: Creator alme siderum
+  source: lyra-catholica-1849
+  page: 43
+  text: |
+    Creator of the starry frame!
+    Eternal Light of all who live!
+    Jesu, Redeemer of mankind!
+    An ear to thy poor suppliants give.
+
+    When man was sunk in sin and death,
+    Lost in the depth of Satan’s snare,
+    Love brought Thee down to cure our ills,
+    By taking of those ills a share.
+
+    Thou, for the sake of guilty men,
+    Causing thine own pure blood to flow,
+    Didst issue from thy Virgin shrine,
+    And to the Cross a Victim go.
+
+    So great the glory of thy might,
+    If we but chance thy name to sound,
+    At once all Heaven and Hell unite
+    In bending low with awe profound.
+
+    Great Judge of all! in that last day,
+    When friends shall fail, and foes combine,
+    Be present then with us, we pray,
+    To guard us with thy arm divine.
+
+    To God the Father, and the Son,
+    All praise and power and glory be;
+    With Thee, O holy Comforter!
+    Henceforth through all eternity.
+
+verbum-supernum-prodiens-advent:
+  latin: Verbum supernum prodiens (Advent)
+  source: lyra-catholica-1849
+  page: 45
+  text: |
+    O Thou, who thine own Father’s breast
+    Forsaking, Word sublime!
+    Didst come to aid a world distress’d
+    In thy appointed time:
+
+    Our hearts enlighten with thy ray,
+    And kindle with thy love;
+    That, dead to earthly things, we may
+    Live but to things above.
+
+    So when before the Judgment-seat
+    The sinner hears his doom,
+    And when a voice divinely sweet
+    Shall call the righteous home;
+
+    Safe from the black and fiery flood
+    That sweeps the dread abyss,
+    May we behold the face of God
+    In everlasting bliss.
+
+    Now to the Father, with the Son,
+    And Spirit evermore,
+    Be glory while the ages run,
+    As in all time before.
+
+en-clara-vox:
+  latin: En clara vox redarguit
+  source: lyra-catholica-1849
+  page: 46
+  text: |
+    Hark! an awful voice is sounding;
+    “Christ is nigh!” it seems to say;
+    “Cast away the dreams of darkness,
+    O ye children of the day!”
+
+    Startled at the solemn warning,
+    Let the earth-bound soul arise;
+    Christ her Sun, all sloth dispelling,
+    Shines upon the morning skies.
+
+    Lo! the Lamb so long expected,
+    Comes with pardon down from Heav’n;
+    Let us haste, with tears of sorrow,
+    One and all to be forgiven.
+
+    So, when next He comes with glory,
+    Wrapping all the earth in fear,
+    May He then as our Defender
+    On the clouds of Heav’n appear.
+
+    Honour, glory, virtue, merit,
+    To the Father and the Son,
+    With the everlasting Spirit,
+    While eternal ages run.
+
+jesu-redemptor-omnium:
+  latin: Jesu Redemptor omnium (Christe Redemptor omnium)
+  source: lyra-catholica-1849
+  page: 48
+  text: |
+    Jesu, Redeemer of the world!
+    Who, ere the earliest dawn of light,
+    Wast from eternal ages born,
+    Immense in glory as in might;
+
+    Immortal Hope of all mankind!
+    In whom the Father’s face we see;
+    Hear Thou the prayers thy people pour
+    This day throughout the world to Thee.
+
+    Remember, O Creator Lord!
+    That in the Virgin’s sacred womb
+    Thou wast conceiv’d, and of her flesh
+    Didst our mortality assume.
+
+    This ever-blest recurring day
+    Its witness bears, that all alone,
+    From thy own Father’s bosom forth,
+    To save the world Thou camest down.
+
+    O Day! to which the seas and sky,
+    And earth and Heav’n, glad welcome sing;
+    O Day! which heal’d our misery,
+    And brought on earth salvation’s King.
+
+    We too, O Lord, who have been cleans’d
+    In thy own fount of blood divine,
+    Offer the tribute of sweet song,
+    On this blest natal day of thine.
+
+    O Jesu! born of Virgin bright,
+    Immortal glory be to Thee;
+    Praise to the Father infinite,
+    And Holy Ghost eternally.
+
+a-solis-ortus:
+  latin: A solis ortus cardine
+  source: lyra-catholica-1849
+  page: 49
+  text: |
+    From the far-blazing gate of morn
+    To earth’s remotest shore,
+    Let every tongue confess to Him
+    Whom holy Mary bore.
+
+    Lo! the great Maker of the world,
+    Lord of eternal years,
+    To save his creatures, veil’d beneath
+    A creature’s form appears.
+
+    A spotless maiden’s virgin breast
+    With heav’nly grace He fills;
+    In her pure womb He is conceiv’d,
+    And there in secret dwells.
+
+    That bosom, Chastity’s sweet home,
+    Becomes, oh, blest reward!
+    The shrine of Heav’n’s immortal King,
+    The temple of the Lord.
+
+    And Mary bears the babe, foretold
+    By an Archangel’s voice;
+    Whose presence made the Baptist leap,
+    And in the womb rejoice.
+
+    A manger scantly strewn with hay
+    Becomes th’ Eternal’s bed;
+    And He, who feeds each smallest bird,
+    Himself with milk is fed.
+
+    Straightway with joy the Heav’ns are fill’d,
+    The hosts angelic sing;
+    And shepherds hasten to adore
+    Their Shepherd and their King.
+
+    Praise to the Father! praise to Thee,
+    Thou Virgin’s holy Son!
+    Praise to the Spirit Paraclete,
+    While endless ages run.
+
+audit-tyrannus:
+  latin: Audit tyrannus anxius
+  source: lyra-catholica-1849
+  page: 51
+  text: |
+    When it reach’d the tyrant’s ear,
+    Brooding anxious all alone,
+    That the King of kings was near,
+    Who should sit on David’s throne;
+
+    Stung with madness, straight he cries,
+    “Treason threatens—draw the sword!
+    Rebels all around us rise!
+    Drown the cradles deep in blood!”
+
+    What is guilty Herod’s gain,
+    Though a thousand babes he slay?—
+    Christ, amid a thousand slain,
+    Is in safety borne away.
+
+    Honour, glory, virtue, merit,
+    Be to Thee, O Virgin’s Son!
+    With the Father, and the Spirit,
+    While eternal ages run.
+
+salvete-flores-martyrum:
+  latin: Salvete flores martyrum
+  source: lyra-catholica-1849
+  page: 52
+  text: |
+    Lovely flowers of martyrs, hail!
+    Smitten by the tyrant foe
+    On life’s threshold,—as the gale
+    Strews the roses ere they blow.
+
+    First to die for Christ, sweet lambs!
+    At the very altar ye,
+    With your fatal crowns and palms,
+    Sport in your simplicity.
+
+    Honour, glory, virtue, merit,
+    Be to Thee, O Virgin’s Son!
+    With the Father, and the Spirit,
+    While eternal ages run.
+
+crudelis-herodes:
+  latin: Crudelis Herodes Deum (Hostis Herodes impie)
+  source: lyra-catholica-1849
+  page: 53
+  text: |
+    O cruel Herod! why thus fear
+    Thy King and God, who comes below?
+    No earthly crown comes He to take,
+    Who heavenly kingdoms doth bestow.
+
+    The wiser Magi see the star,
+    And follow as it leads before;
+    By its pure ray they seek the Light,
+    And with their gifts that Light adore.
+
+    Behold at length the heavenly Lamb
+    Baptiz’d in Jordan’s sacred flood;
+    There consecrating by his touch
+    Water to cleanse us in his blood.
+
+    But Cana saw her glorious Lord
+    Begin his miracles divine;
+    When water, reddening at his word,
+    Flow’d forth obedient in wine.
+
+    To Thee, O Jesu, who Thyself
+    Hast to the Gentile world display’d,
+    Praise, with the Father evermore,
+    And with the Holy Ghost, be paid.
+
+o-sola-magnarum-urbium:
+  latin: O sola magnarum urbium
+  source: lyra-catholica-1849
+  page: 54
+  text: |
+    Bethlehem! of noblest cities
+    None can once with thee compare;
+    Thou alone the Lord from Heaven
+    Didst for us Incarnate bear.
+
+    Fairer than the sun at morning
+    Was the star that told his birth;
+    To the lands their God announcing,
+    Hid beneath a form of earth.
+
+    By its lambent beauty guided,
+    See, the Eastern kings appear;
+    See them bend, their gifts to offer,—
+    Gifts of incense, gold, and myrrh.
+
+    Offerings of mystic meaning!—
+    Incense doth the God disclose;
+    Gold a royal child proclaimeth;
+    Myrrh a future tomb foreshews.
+
+    Holy Jesu! in thy brightness
+    To the Gentile world display’d!
+    With the Father, and the Spirit,
+    Endless praise to Thee be paid.
+
+jesu-dulcis-memoria:
+  latin: Jesu dulcis memoria
+  source: lyra-catholica-1849
+  page: 56
+  text: |
+    Jesu! the very thought of Thee
+    With sweetness fills my breast;
+    But sweeter far thy face to see,
+    And in thy presence rest.
+
+    Nor voice can sing, nor heart can frame,
+    Nor can the memory find,
+    A sweeter sound than thy blest name,
+    O Saviour of mankind!
+
+    O hope of every contrite heart,
+    O joy of all the meek,
+    To those who fall, how kind Thou art!
+    How good to those who seek!
+
+    But what to those who find? ah! this
+    Nor tongue nor pen can shew:
+    The love of Jesus, what it is,
+    None but his lov’d ones know.
+
+    Jesu! our only joy be Thou,
+    As Thou our prize wilt be;
+    Jesu! be Thou our glory now,
+    And through eternity.
+
+audi-benigne-conditor:
+  latin: Audi benigne Conditor
+  source: lyra-catholica-1849
+  page: 70
+  text: |
+    Thou loving Maker of mankind,
+    Before thy throne we pray and weep;
+    Oh, strengthen us with grace divine,
+    Duly this sacred Lent to keep.
+
+    Searcher of hearts! Thou dost our ills
+    Discern, and all our weakness know:
+    Again to Thee with tears we turn;
+    Again to us thy mercy shew.
+
+    Much have we sinn’d; but we confess
+    Our guilt, and all our faults deplore:
+    Oh, for the praise of thy great Name,
+    Our fainting souls to health restore!
+
+    And grant us, while by fasts we strive
+    This mortal body to control,
+    To fast from all the food of sin,
+    And so to purify the soul.
+
+    Hear us, O Trinity thrice blest!
+    Sole Unity! to Thee we cry:
+    Vouchsafe us from these fasts below
+    To reap immortal fruit on high.
+
+ex-more-docti-mystico:
+  latin: Ex more docti mystico
+  source: lyra-catholica-1849
+  page: 72
+  text: |
+    Now with the slow-revolving year,
+    Again the Fast we greet;
+    Which in its mystic circle moves
+    Of forty days complete.
+
+    That Fast, by Law and Prophets taught,
+    By Jesus Christ restor’d;
+    Jesus, of seasons and of times
+    The Maker and the Lord.
+
+    Henceforth more sparing let us be
+    Of food, of words, of sleep;
+    Henceforth beneath a stricter guard
+    The roving senses keep.
+
+    And let us shun whatever things
+    Distract the careless heart;
+    And let us shut the soul against
+    The tyrant Tempter’s art;
+
+    And weep before the Judge, and strive
+    His vengeance to appease;
+    Saying to Him with contrite voice,
+    Upon our bended knees:
+
+    “Much have we sinn’d, O Lord! and still
+    We sin each day we live;
+    Yet pour thy pity from on high,
+    And of thy grace forgive.
+
+    Remember that we still are thine,
+    Though of a fallen frame;
+    And take not from us in thy wrath
+    The glory of thy name.
+
+    Undo past evil; grant us, Lord,
+    More grace to do aright;
+    So may we now and ever find
+    Acceptance in thy sight.”
+
+    Blest Trinity in Unity!
+    Vouchsafe us, in thy love,
+    To gather from these fasts below
+    Immortal fruit above.
+
+o-sol-salutis:
+  latin: O Sol salutis intimis (Jam Christe sol justitiae)
+  source: lyra-catholica-1849
+  page: 74
+  text: |
+    The darkness fleets, and joyful earth
+    Welcomes the newborn day;
+    Jesu, true Sun of human souls!
+    Shed in our souls thy ray.
+
+    Thou, who dost give the accepted time,
+    Give tears to purify,
+    Give flames of love to burn our hearts,
+    As victims unto Thee.
+
+    That fountain, whence our sins have flow’d,
+    Shall soon in tears distil,
+    If but thy penitential grace
+    Subdue the stubborn will.
+
+    Lo! day returns, thy own blest day,
+    All things to joy awake;
+    Oh, may we, to thy paths restor’d,
+    In nature’s joy partake!
+
+    Eternal Trinity! to Thee
+    Let Earth’s vast fabric bend;
+    While evermore from souls renew’d,
+    New hymns of praise ascend.
+
+vexilla-regis:
+  latin: Vexilla Regis prodeunt
+  source: lyra-catholica-1849
+  page: 89
+  text: |
+    Forth comes the Standard of the King:
+    All hail, thou Mystery ador’d!
+    Hail, Cross! on which the Life Himself
+    Died, and by death our life restor’d.
+
+    On which our Saviour’s holy side,
+    Rent open with a cruel spear,
+    Of blood and water pour’d a stream,
+    To wash us from defilement clear.
+
+    O sacred Wood! in thee fulfill’d
+    Was holy David’s truthful lay;
+    Which told the world, that from a Tree
+    The Lord should all the nations sway.
+
+    Most royally empurpled o’er,
+    How beauteously thy stem doth shine!
+    How glorious was its lot to touch
+    Those limbs so holy and divine!
+
+    Thrice blest, upon whose arms outstretch’d
+    The Saviour of the world reclin’d;
+    Balance sublime! upon whose beam
+    Was weigh’d the ransom of mankind.
+
+    Hail, Cross! thou only hope of man,
+    Hail on this holy Passion-day!
+    To saints increase the grace they have;
+    From sinners purge their guilt away.
+
+    Salvation’s spring, blest Trinity,
+    Be praise to Thee through earth and skies:
+    Thou through the Cross the victory
+    Dost give; oh, also give the prize!
+
+pange-lingua-gloriosi-proelium:
+  latin: Pange lingua gloriosi (lauream certaminis)
+  source: lyra-catholica-1849
+  page: 91
+  text: |
+    Sing, my tongue, the Saviour’s glory;
+    Tell his triumph far and wide;
+    Tell aloud the famous story
+    Of his Body crucified;
+    How upon the Cross a Victim,
+    Vanquishing in death, He died.
+
+    Eating of the Tree forbidden,
+    Man had sunk in Satan’s snare,
+    When our pitying Creator
+    Did this second Tree prepare;
+    Destin’d, many ages later,
+    That first evil to repair.
+
+    Such the order God appointed
+    When for sin He would atone;
+    To the Serpent thus opposing
+    Schemes yet deeper than his own;
+    Thence the remedy procuring,
+    Whence the fatal wound had come.
+
+    So when now at length the fulness
+    Of the sacred time drew nigh,
+    Then the Son, the world’s Creator,
+    Left his Father’s throne on high;
+    From a Virgin’s womb appearing,
+    Cloth’d in our mortality.
+
+    All within a lowly manger,
+    Lo, a tender babe He lies!
+    See his gentle Virgin mother
+    Lull to sleep his infant cries!
+    While the limbs of God Incarnate
+    Round with swathing bands she ties.
+
+    Blessing, honour everlasting,
+    To the immortal Deity;
+    To the Father, Son, and Spirit,
+    Equal praises ever be;
+    Glory through the earth and Heaven
+    To Trinity in Unity.
+
+lustra-sex:
+  latin: Lustra sex qui jam peregit
+  source: lyra-catholica-1849
+  page: 93
+  text: |
+    Thus did Christ to perfect manhood
+    In our mortal flesh attain:
+    Then of his free choice He goeth
+    To a death of bitter pain;
+    And as a lamb, upon the altar
+    Of the Cross, for us is slain.
+
+    Lo, with gall his thirst He quenches!
+    See the thorns upon his brow!
+    Nails his tender flesh are rending!
+    See, his side is open’d now!
+    Whence, to cleanse the whole creation,
+    Streams of blood and water flow.
+
+    Lofty Tree, bend down thy branches,
+    To embrace thy sacred load;
+    Oh, relax the native tension
+    Of that all too rigid wood;
+    Gently, gently bear the members
+    Of thy dying King and God.
+
+    Tree, which solely wast found worthy
+    The world’s great Victim to sustain;
+    Harbour from the raging tempest!
+    Ark, that sav’d the world again!
+    Tree, with sacred Blood anointed
+    Of the Lamb for sinners slain.
+
+    Blessing, honour everlasting,
+    To the immortal Deity;
+    To the Father, Son, and Spirit,
+    Equal praises ever be:
+    Glory through the earth and Heaven
+    To Trinity in Unity.
+
+ad-regias-agni-dapes:
+  latin: Ad regias agni dapes (Ad cenam Agni providi)
+  source: lyra-catholica-1849
+  page: 94
+  text: |
+    Now at the Lamb’s high royal feast
+    In robes of saintly white we sing,
+    Through the Red Sea in safety brought
+    By Jesus our immortal King.
+
+    O depth of love! for us He drinks
+    The chalice of his agony;
+    For us a Victim on the Cross
+    He meekly lays Him down to die.
+
+    And as the avenging Angel pass’d
+    Of old the blood-besprinkled door;
+    As the cleft sea a passage gave,
+    Then clos’d to whelm th’ Egyptians o’er:
+
+    So Christ, our Paschal Sacrifice,
+    Has brought us safe all perils through;
+    While for unleaven’d bread we need
+    But heart sincere and purpose true.
+
+    Hail, purest Victim Heav’n could find,
+    The powers of Hell to overthrow!
+    Who didst the chains of Death destroy;
+    Who dost the prize of Life bestow.
+
+    Hail, victor Christ! hail, risen King!
+    To Thee alone belongs the crown;
+    Who hast the heavenly gates unbarr’d,
+    And dragg’d the Prince of darkness down.
+
+    O Jesu! from the death of sin
+    Keep us, we pray; so shalt Thou be
+    The everlasting paschal joy
+    Of all the souls new-born in Thee.
+
+    Now to the Father, and the Son,
+    Who rose from death, be glory given;
+    With Thee, O holy Comforter,
+    Henceforth by all in earth and Heaven.
+
+rex-sempiterne-caelitum:
+  latin: Rex sempiterne caelitum
+  source: lyra-catholica-1849
+  page: 96
+  text: |
+    O Thou, the Heaven’s eternal King!
+    Lord of the starry spheres!
+    Who with the Father equal art
+    From everlasting years:
+
+    All praise to thy most holy Name,
+    Who, when the world began,
+    Yoking the soul with clay, didst form
+    In thine own image, Man.
+
+    And praise to Thee, who, when the Foe
+    Had marr’d thy work sublime,
+    Clothing Thyself in flesh, didst mould
+    Our race a second time.
+
+    When from the tomb new born, as from
+    A Virgin born before,
+    Thou didst reverse our fallen state,
+    And life to man restore.
+
+    Eternal Shepherd! who thy flock
+    In thy pure Font dost lave,
+    Where souls are cleans’d, and all their guilt
+    Buried as in a grave;
+
+    Jesu! who to the Cross wast nail’d,
+    Our countless debt to pay;
+    Jesu! who lavishly didst pour
+    Thy blood for us away:
+
+    Oh, from the wretched death of sin
+    Keep us; so shalt Thou be
+    The everlasting Paschal joy
+    Of all new born in Thee.
+
+    To God the Father, and the Son
+    Who rose, be glory given;
+    With Thee, Almighty Paraclete!
+    By all in earth and Heaven.
+
+aurora-caelum-purpurat:
+  latin: Aurora caelum purpurat (Aurora lucis rutilat)
+  source: lyra-catholica-1849
+  page: 98
+  text: |
+    The dawn was purpling o’er the sky;
+    With alleluias rang the air;
+    Earth held a glorious jubilee;
+    Hell gnash’d its teeth in fierce despair:
+
+    When our most valiant mighty King
+    From death’s abyss, in dread array,
+    Led the long-prison’d Fathers forth,
+    Into the beam of life and day:
+
+    When He, whom stone, and seal, and guard,
+    Had safely to the tomb consign’d,
+    Triumphant rose, and buried Death
+    Deep in the grave He left behind.
+
+    “Calm all your grief, and still your tears;”
+    Hark! the descending angel cries;
+    “For Christ is risen from the dead,
+    And Death is slain, no more to rise.”
+
+    O Jesu! from the death of sin
+    Keep us, we pray; so shalt Thou be
+    The everlasting Paschal joy
+    Of all the souls new born in Thee.
+
+    Now to the Father, and the Son
+    Who rose from death, be glory given;
+    With Thee, O holy Comforter!
+    Henceforth by all in earth and Heaven.
+
+salutis-humanae-sator:
+  latin: Salutis humanae Sator
+  source: lyra-catholica-1849
+  page: 100
+  text: |
+    O Thou pure light of souls that love,
+    True joy of every human breast,
+    Sower of life’s immortal seed,
+    Our Maker, and Redeemer blest!
+
+    What wondrous pity Thee o’ercame,
+    To make our guilty load thine own,
+    And sinless, suffer death and shame,
+    For our transgressions to atone!
+
+    Thou, bursting Hades open wide,
+    Didst all the captive souls unchain;
+    And thence to thy dread Father’s side
+    With glorious pomp ascend again.
+
+    Jesu! may pity Thee compel
+    To heal the wounds of which we die;
+    And take us in thy Light to dwell,
+    Who for thy blissful Presence sigh.
+
+    Be Thou our guide, be Thou our goal;
+    Be Thou our pathway to the skies;
+    Our joy, when sorrow fills the soul;
+    In death our everlasting prize.
+
+aeterne-rex-altissime:
+  latin: Aeterne Rex altissime
+  source: lyra-catholica-1849
+  page: 101
+  text: |
+    O Thou eternal King most high!
+    Who didst the world redeem;
+    And conquering Death and Hell, receive
+    A dignity supreme.
+
+    Thou, through the starry orbs, this day,
+    Didst to thy throne ascend;
+    Thenceforth to reign in sovereign power,
+    And glory without end.
+
+    There, seated in thy majesty,
+    To Thee submissive bow
+    The Heav’n of Heav’ns, the spacious earth,
+    The depths of Hell below.
+
+    With trembling there the angels see
+    The chang’d estate of men;
+    The flesh which sinn’d by Flesh redeem’d;
+    Man in the Godhead reign.
+
+    There, waiting for thy faithful souls,
+    Be Thou to us, O Lord!
+    Our peerless joy while here we stay,
+    In Heav’n our great reward.
+
+    Renew our strength; our sins forgive;
+    Our miseries efface;
+    And lift our souls aloft to Thee,
+    By thy celestial grace.
+
+    So, when Thou shinest on the clouds,
+    With thy angelic train,
+    May we be sav’d from vengeance due,
+    And our lost crowns regain.
+
+    Glory to Jesus, who returns
+    Triumphantly to Heaven;
+    Praise to the Father evermore,
+    And Holy Ghost be given.
+
+veni-creator:
+  latin: Veni Creator Spiritus
+  source: lyra-catholica-1849
+  page: 103
+  text: |
+    Come, O Creator Spirit blest!
+    And in our souls take up thy rest;
+    Come, with thy grace and heavenly aid,
+    To fill the hearts which Thou hast made.
+
+    Great Paraclete! to Thee we cry:
+    O highest gift of God most high!
+    O fount of life! O fire of love!
+    And sweet Anointing from above!
+
+    Thou in thy sevenfold gifts art known;
+    Thee Finger of God’s hand we own;
+    The promise of the Father Thou!
+    Who dost the tongue with pow’r endow.
+
+    Kindle our senses from above,
+    And make our hearts o’erflow with love;
+    With patience firm, and virtue high,
+    The weakness of our flesh supply.
+
+    Far from us drive the foe we dread,
+    And grant us thy true peace instead;
+    So shall we not, with Thee for guide,
+    Turn from the path of life aside.
+
+    Oh, may thy grace on us bestow,
+    The Father and the Son to know,
+    And Thee through endless times confess’d
+    Of Both th’ eternal Spirit blest.
+
+    All glory while the ages run
+    Be to the Father, and the Son
+    Who rose from death; the same to Thee,
+    O Holy Ghost, eternally.
+
+jam-christus-astra:
+  latin: Jam Christus astra ascenderat
+  source: lyra-catholica-1849
+  page: 104
+  text: |
+    Above the starry spheres,
+    To where He was before,
+    Christ had gone up, soon from on high
+    The Father’s gift to pour:
+
+    And now had fully come,
+    On mystic cycle borne
+    Of sev’n times sev’n revolving days,
+    The Pentecostal morn:
+
+    When, as the Apostles knelt
+    At the third hour in prayer,
+    A sudden rushing sound proclaim’d
+    The God of glory near.
+
+    Forthwith a tongue of fire
+    Alights on every brow;—
+    Each breast receives the Father’s light,
+    The Word’s enkindling glow.
+
+    The Holy Ghost on all
+    Is mightily outpour’d;
+    Who straight in divers tongues declare
+    The wonders of the Lord.
+
+    While strangers of all climes
+    Flock round from far and near,
+    And with amazement, each at once
+    Their native accents hear.
+
+    But Judah, faithless still,
+    Denies the hand divine;
+    And madly jeers the Saints of Christ,
+    As drunk with new-made wine.
+
+    Till Peter in the midst
+    Stood up, and spake aloud;
+    And their perfidious falsity
+    By Joel’s witness shew’d.
+
+    Praise to the Father be!
+    Praise to the Son who rose!
+    Praise, Holy Paraclete, to Thee,
+    While age on ages flows!
+
+beata-nobis-gaudia:
+  latin: Beata nobis gaudia
+  source: lyra-catholica-1849
+  page: 106
+  text: |
+    Again the slowly circling year
+    Brings round the blessed hour,
+    When on the Saints the Comforter
+    Came down in grace and power.
+
+    In fashion of a fiery tongue
+    The mighty Godhead came;
+    Their lips with eloquence He strung,
+    And fill’d their hearts with flame.
+
+    Straightway with divers tongues they speak,
+    Instinct with grace divine;
+    While wond’ring crowds the cause mistake,
+    And deem them drunk with wine.
+
+    These things were mystically wrought,—
+    The Paschal time complete,
+    When Israel’s Law remission brought
+    Of every legal debt.
+
+    God of all grace! to Thee we pray,
+    To Thee adoring bend;
+    Into our hearts this sacred day
+    Thy Spirit’s fulness send.
+
+    Thou, who in ages past didst pour
+    Thy graces from above,—
+    Thy grace in us where lost restore,
+    And stablish peace and love.
+
+    All glory to the Father be;
+    And to the Son who rose;
+    Glory, O Holy Ghost! to Thee,
+    While age on ages flows.
+
+pange-lingua:
+  latin: Pange lingua gloriosi Corporis mysterium
+  source: lyra-catholica-1849
+  page: 111
+  text: |
+    Sing, my tongue, the Saviour’s glory,
+    Of his Flesh the mystery sing;
+    Of the Blood, all price exceeding,
+    Shed by our immortal King,
+    Destin’d, for the world’s redemption,
+    From a noble womb to spring.
+
+    Of a pure and spotless Virgin
+    Born for us on earth below,
+    He, as Man with man conversing,
+    Stay’d, the seeds of truth to sow;
+    Then He clos’d in solemn order
+    Wondrously his life of woe.
+
+    On the night of that Last Supper,
+    Seated with his chosen band,
+    He the paschal victim eating,
+    First fulfils the Law’s command;
+    Then, as Food to all his brethren
+    Gives Himself with his own hand.
+
+    Word made Flesh, the bread of nature
+    By his word to Flesh He turns;
+    Wine into his Blood He changes:—
+    What though sense no change discerns?
+    Only be the heart in earnest,
+    Faith her lesson quickly learns.
+
+    Down in adoration falling,
+    Lo! the sacred Host we hail;
+    Lo! o’er ancient forms departing,
+    Newer rites of grace prevail;
+    Faith, for all defects supplying,
+    Where the feeble senses fail.
+
+    To the Everlasting Father,
+    And the Son who reigns on high,
+    With the Holy Ghost proceeding
+    Forth from Each eternally,
+    Be salvation, honour, blessing,
+    Might, and endless majesty.
+
+sacris-solemniis:
+  latin: Sacris solemniis juncta sint gaudia
+  source: lyra-catholica-1849
+  page: 113
+  text: |
+    Let us with hearts renew’d,
+    Our grateful homage pay;
+    And welcome with triumphant songs
+    This ever-blessed day.
+
+    Upon this hallow’d night
+    Christ with his brethren ate,
+    Obedient to the olden law,
+    The Pasch before Him set.
+
+    Which done,— Himself entire,
+    The true Incarnate God,
+    Alike on each, alike on all,
+    His sacred hands bestow’d.
+
+    He gave his Flesh; He gave
+    His precious Blood; and said,
+    “Receive, and drink ye all of this,
+    For your salvation shed.”
+
+    Thus did the Lord appoint
+    This Sacrifice sublime,
+    And made his Priests its ministers
+    Through all the bounds of time.
+
+    Farewell to types! Henceforth
+    We feed on Angels’ food:
+    The guilty slave— oh, wonder!— eats
+    The Body of his God!
+
+    O Blessed Three in One!
+    Visit our hearts, we pray;
+    And lead us on through thine own paths
+    To thy eternal Day.
+
+verbum-supernum-prodiens-corpus-christi:
+  latin: Verbum supernum prodiens, nec Patris linquens dexteram
+  source: lyra-catholica-1849
+  page: 114
+  text: |
+    The Word, descending from above,
+    Though with the Father still on high,
+    Went forth upon his work of love,
+    And soon to life’s last eve drew nigh.
+
+    He shortly to a death accurs’d
+    By a disciple shall be given;
+    But, to his twelve disciples, first
+    He gives Himself, the Bread from Heaven.
+
+    Himself in either kind He gave;
+    He gave his Flesh, He gave his Blood;
+    Of flesh and blood all men are made;
+    And He of man would be the Food.
+
+    At birth, our brother He became;
+    At board, Himself as food He gives;
+    To ransom us He died in shame;
+    As our reward, in bliss He lives.
+
+    O saving Victim! opening wide
+    The gate of Heav’n to man below!
+    Our foes press on from every side;—
+    Thine aid supply, thy strength bestow.
+
+    To thy great Name be endless praise,
+    Immortal Godhead, One in Three!
+    Oh, grant us endless length of days,
+    In our true native land, with Thee!
+
+auctor-beate-saeculi:
+  latin: Auctor beate saeculi
+  source: lyra-catholica-1849
+  page: 116
+  text: |
+    Jesu, Creator of the world!
+    Of all mankind Redeemer blest!
+    True God of God! in whom we see
+    The Father’s Image clear express’d!
+
+    Thee, Saviour, love alone constrain’d
+    To make our mortal flesh thine own;
+    And as a second Adam come,
+    For the first Adam to atone.
+
+    That self-same love, which made the sky,
+    Which made the sea, and stars, and earth,
+    Took pity on our misery,
+    And broke the bondage of our birth.
+
+    O Jesu! in thy heart divine
+    May that same love for ever glow;
+    For ever mercy to mankind
+    From that exhaustless fountain flow.
+
+    For this, thy sacred heart was pierc’d,
+    And both with blood and water ran;
+    To cleanse us from the stains of guilt,
+    And be the hope and strength of man.
+
+    To God the Father, and the Son,
+    All praise, and power, and glory be;
+    With Thee, O holy Comforter,
+    Henceforth through all eternity.
+
+# The Common of Saints (Part IV of lyra-catholica-1849, pages 197–228).
+
+ave-maris-stella:
+  latin: Ave maris stella
+  source: lyra-catholica-1849
+  page: 197
+  text: |
+    Gentle Star of ocean!
+    Portal of the sky!
+    Ever Virgin Mother
+    Of the Lord most High!
+
+    Oh! by Gabriel’s Ave,
+    Utter’d long ago,
+    Eva’s name reversing,
+    Stablish peace below.
+
+    Break the captive’s fetters;
+    Light on blindness pour;
+    All our ills expelling,
+    Every bliss implore.
+
+    Shew thyself a Mother;
+    Offer Him our sighs,
+    Who for us Incarnate
+    Did not thee despise.
+
+    Virgin of all Virgins!
+    To thy shelter take us;
+    Gentlest of the gentle!
+    Chaste and gentle make us.
+
+    Still as on we journey,
+    Help our weak endeavour;
+    Till with thee and Jesus
+    We rejoice for ever.
+
+    Through the highest Heaven,
+    To the Almighty Three,
+    Father, Son, and Spirit,
+    One same glory be.
+
+quem-terra-pontus-sidera:
+  latin: Quem terra, pontus, sidera
+  source: lyra-catholica-1849
+  page: 199
+  text: |
+    The Lord, whom earth, and sea, and sky,
+    With one adoring voice proclaim;
+    Who rules them all in majesty;
+    Enclos’d Himself in Mary’s frame.
+
+    Lo! in a humble Virgin’s womb,
+    O’ershadowed by Almighty power;
+    He whom the stars, and sun, and moon,
+    Each serve in their appointed hour.
+
+    O Mother blest! to whom was given
+    Within thy body to contain
+    The Architect of earth and Heaven,
+    Whose hands the universe sustain:
+
+    To thee was sent an Angel down;
+    In thee the Spirit was enshrin’d;
+    Of thee was born that Mighty One,
+    The long-desir’d of all mankind.
+
+    O Jesu! born of Virgin bright,
+    Immortal glory be to Thee;
+    Praise to the Father infinite,
+    And Holy Ghost eternally.
+
+o-gloriosa-virginum:
+  latin: O gloriosa Virginum
+  source: lyra-catholica-1849
+  page: 200
+  text: |
+    O Queen of all the Virgin choir!
+    Enthron’d above the starry sky!
+    Who with pure milk from thy own breast
+    Thy own Creator didst supply.
+
+    What man had lost in hapless Eve,
+    Thy sacred womb to man restores;
+    Thou to the wretched here beneath
+    Hast open’d Heaven’s eternal doors.
+
+    Hail, O refulgent Hall of light!
+    Hail, Gate sublime of Heaven’s high King!
+    Through Thee redeem’d to endless life,
+    Thy praise let all the nations sing.
+
+    O Jesu! born of Virgin bright,
+    Immortal glory be to Thee;
+    Praise to the Father infinite,
+    And Holy Ghost eternally.
+
+exsultet-orbis-gaudiis:
+  latin: Exsultet orbis gaudiis
+  source: lyra-catholica-1849
+  page: 202
+  text: |
+    Now let the earth with joy resound,
+    And highest Heav’n re-echo round;
+    Nor Heav’n nor earth too high can raise
+    The great Apostles’ glorious praise.
+
+    O ye who, thron’d in glory dread,
+    Shall judge the living and the dead!
+    Lights of the world for evermore!
+    To you the suppliant prayer we pour.
+
+    Ye close the sacred gates on high;
+    At your command apart they fly:
+    Oh! loose us from the guilty chain
+    We strive to break, and strive in vain.
+
+    Sickness and health your voice obey;
+    At your command they go or stay:
+    Oh, then from sin our souls restore;
+    Increase our virtues more and more.
+
+    So when the world is at its end,
+    And Christ to Judgment shall descend,
+    May we be call’d those joys to see
+    Prepar’d from all eternity.
+
+    Praise to the Father, with the Son,
+    And Holy Spirit, Three in One;
+    As ever was in ages past,
+    And shall be so while ages last.
+
+aeterna-christi-munera-apostles:
+  latin: Aeterna Christi munera (of the Apostles)
+  source: lyra-catholica-1849
+  page: 204
+  text: |
+    The Lord’s eternal gifts,
+    Th’ Apostles’ mighty praise,
+    Their victories, and high reward,
+    Sing we in joyful lays.
+
+    Lords of the Churches they;
+    Triumphant Chiefs of war;
+    Brave Soldiers of the Heavenly Court;
+    True lights for evermore.
+
+    Theirs was the Saints’ high Faith;
+    And quenchless Hope’s pure glow;
+    And perfect Charity, which laid
+    The world’s fell tyrant low.
+
+    In them the Father shone;
+    In them the Son o’ercame;
+    In them the Holy Spirit wrought,
+    And fill’d their hearts with flame.
+
+    To God, the Father, Son,
+    And Spirit, glory be;
+    As was, and is, and shall be so,
+    Through all eternity.
+
+deus-tuorum-militum:
+  latin: Deus tuorum militum
+  source: lyra-catholica-1849
+  page: 208
+  text: |
+    O Thou, of all thy warriors Lord,
+    Thyself the crown, and sure reward;
+    Set us from sinful fetters free,
+    Who sing thy Martyr’s victory.
+
+    In selfish pleasures’ worldly round
+    The taste of bitter gall he found;
+    But sweet to him was thy blest Name,
+    And thus to heavenly joys he came.
+
+    Right manfully his cross he bore,
+    And ran his race of torments sore:
+    For Thee he pour’d his life away;
+    With Thee he lives in endless day.
+
+    We, then, before Thee bending low,
+    Intreat Thee, Lord, thy love to shew
+    On this the day thy Martyr died,
+    Who in thy Saints art glorified!
+
+    Now to the Father, and the Son,
+    Be glory while the ages run;
+    The same, O Holy Ghost, to Thee!
+    Through ages of eternity.
+
+invicte-martyr-unicum:
+  latin: Invicte Martyr unicum
+  source: lyra-catholica-1849
+  page: 209
+  text: |
+    Martyr of unconquer’d might!
+    Follower of th’ eternal Son!
+    Who, triumphant in the fight,
+    Hast celestial glory won;
+
+    By the virtue of thy prayer,
+    Wash our guilty stains away;
+    Sin’s contagion drive afar;
+    Suffer not our feet to stray.
+
+    Loosen’d from the fleshly chain
+    Which detain’d thee here of old,
+    Loose us from the bonds of sin,
+    From the fetters of the world.
+
+    Glory to the Father be;
+    Glory to his only Son;
+    Glory, Holy Ghost, to Thee,
+    While eternal ages run.
+
+sanctorum-meritis:
+  latin: Sanctorum meritis inclyta gaudia
+  source: lyra-catholica-1849
+  page: 211
+  text: |
+    Sing we the peerless deeds of martyr’d Saints,
+    Their glorious merits, and their portion blest;
+    Of all the conquerors the world has seen,
+    The greatest and the best.
+
+    Them in their day th’ insensate world abhorr’d,
+    Because they did forsake it, Lord, for Thee;
+    Finding it all a barren waste, devoid
+    Of fruit, or flower, or tree.
+
+    They trod beneath them every threat of man,
+    And came victorious all torments through;
+    The iron hooks, which piecemeal tore their flesh,
+    Could not their souls subdue.
+
+    Scourg’d, crucified, like sheep to slaughter led,
+    Unmurmuring they met their cruel fate;
+    For conscious innocence their souls upheld,
+    In patient virtue great.
+
+    What tongue those joys, O Jesu, can disclose,
+    Which for thy martyr’d Saints Thou dost prepare!
+    Happy who in thy pains, thrice happy those
+    Who in thy glory share!
+
+    Our faults, our sins, our miseries remove,
+    Great Deity supreme, immortal King!
+    Grant us thy peace, grant us thine endless love
+    Through endless years to sing.
+
+christo-profusum-sanguinem:
+  latin: Christo profusum sanguinem
+  source: lyra-catholica-1849
+  page: 213
+  text: |
+    Sing we the Martyrs blest,
+    Their blood for Jesus pour’d;
+    Sing we their glorious victories,
+    And infinite reward.
+
+    Treading the world beneath,
+    Spurning the body’s pain,
+    ’Twas theirs, in Martyrdom’s brief space,
+    Eternal joys to gain.
+
+    To raging flames consign’d;
+    And ruthless beasts a prey;
+    Their sacred flesh by savage hooks
+    Torn piece by piece away;
+
+    Their vitals hanging forth;—
+    Unmov’d they still endure;
+    Unmov’d continue, in the grace
+    Of endless life secure.
+
+    Saviour, to us vouchsafe,
+    Of thy dear clemency,
+    A portion with thy Martyr Saints,
+    Through all eternity.
+
+rex-gloriose-martyrum:
+  latin: Rex gloriose martyrum
+  source: lyra-catholica-1849
+  page: 214
+  text: |
+    O Thou, the Martyrs’ glorious King!
+    Of Confessors the crown and prize!
+    Who dost to joys celestial bring
+    Those who the joys of earth despise;
+
+    By all the praise thy Saints have won;
+    By all their pains in days gone by;
+    By all the deeds which they have done;
+    Hear Thou thy suppliant people’s cry.
+
+    Thou dost amid thy Martyrs fight;
+    Thy Confessors Thou dost forgive;
+    May we find mercy in thy sight,
+    And in thy sacred presence live.
+
+    To God the Father glory be,
+    And to his sole-begotten Son;
+    The same, O Holy Ghost, to Thee!
+    While everlasting ages run.
+
+iste-confessor:
+  latin: Iste Confessor Domini colentes
+  source: lyra-catholica-1849
+  page: 216
+  text: |
+    The Confessor of Christ, from shore to shore
+    Worshipp’d with solemn rite;
+    This day went up with joy, his labours o’er,
+    To his blest seat in light.
+
+    Holy and innocent were all his ways;
+    Sweet, temperate, unstain’d;
+    His life was prayer,—his every breath was praise,
+    While breath to him remain’d.
+
+    Ofttimes his merits high in every land,
+    In cures have been displayed;
+    And still does health return at his command
+    To many a frame decay’d.
+
+    Therefore to him triumphant praise we pay,
+    And yearly songs renew;
+    Praying our glorious Saint for us to pray,
+    All the long ages through.
+
+    To God, of all the centre and the source,
+    Be power and glory given;
+    Who sways the mighty world through all its course,
+    From the bright throne of Heaven.
+
+jesu-redemptor-omnium-praesulum:
+  latin: Jesu Redemptor omnium (of a Confessor and Bishop)
+  source: lyra-catholica-1849
+  page: 217
+  text: |
+    Redeemer blest of all who live!
+    Thy Pontiffs’ endless prize!
+    Upon this day thine ear incline,
+    And hear us from the skies.
+
+    This day the holy Confessor
+    Of thy most sacred Name,
+    Honour’d with yearly festive rites,
+    To heavenly glory came.
+
+    This day amid the blissful choirs
+    Of Angels, he sate down;
+    Receiving, for the joys he spurn’d,
+    An everlasting crown.
+
+    Oh! grant us in his steps to walk;
+    His holy life to live;
+    And by the virtue of his prayers,
+    Thy people’s sins forgive.
+
+    Glory to Thee, all gracious Lord;
+    Praise to the Father be;
+    Praise to the Spirit Paraclete;
+    Through all eternity.
+
+jesu-corona-celsior:
+  latin: Jesu corona celsior
+  source: lyra-catholica-1849
+  page: 219
+  text: |
+    Jesu! eternal Truth sublime!
+    Through endless years the same!
+    Thou crown of those, who through all time
+    Confess thy holy Name:
+
+    Thy suppliant people, through the prayer
+    Of thy blest Saint, forgive;
+    For his dear sake thy wrath forbear,
+    And bid our spirits live.
+
+    Again returns the sacred day,
+    With heavenly glory bright,
+    Which saw him go upon his way
+    Into the realms of light.
+
+    All objects of our vain desire,
+    All earthly joys and gains,
+    To him were but as filthy mire;
+    And now with Thee he reigns.
+
+    Thee, Jesu, his all-gracious Lord,
+    Confessing to the last,
+    He trod beneath him Satan’s fraud,
+    And stood for ever fast.
+
+    In holy deeds of faith and love,
+    In fastings and in prayers,
+    His days were spent; and now above
+    Thy heavenly Feast he shares.
+
+    Then, for his sake thy wrath lay by,
+    And hear us while we pray;
+    And pardon us, O Thou most high,
+    On this his festal Day.
+
+    All glory to the Father be;
+    Praise to his only Son;
+    Praise, holy Paraclete, to Thee;
+    While endless ages run.
+
+jesu-corona-virginum:
+  latin: Jesu corona Virginum
+  source: lyra-catholica-1849
+  page: 221
+  text: |
+    Thou Crown of all the Virgin choir!
+    That holy Mother’s Virgin Son!
+    Who is, alone of womankind,
+    Mother and Virgin both in one!
+
+    Encircled by thy Virgin band,
+    Amid the lilies Thou art found;
+    For thy pure brides with lavish hand
+    Scattering immortal graces round.
+
+    And still, wherever thou dost bend
+    Thy lovely steps, O glorious King,
+    Virgins upon thy steps attend,
+    And hymns to thy high glory sing.
+
+    Keep us, O Purity divine,
+    From every least corruption free;
+    Our every sense from sin refine,
+    And purify our souls for Thee.
+
+    To God the Father, and the Son,
+    All honour, glory, praise, be given;
+    With Thee, O holy Paraclete!
+    Henceforth by all in earth and Heaven.
+
+virginis-proles:
+  latin: Virginis Proles Opifexque matris (of a Virgin Martyr)
+  source: lyra-catholica-1849
+  page: 222
+  text: |
+    O Thou thy Mother’s Maker, hail!
+    Hail, Virgin-born! to Thee;
+    To-day a Virgin’s death we sing,
+    A Virgin’s victory.
+
+    O doubly blest! to whom was given
+    Martyr and Virgin too,—
+    At once to triumph over death,
+    And her frail sex subdue.
+
+    O’er fear, o’er thousand forms of pain,
+    Victorious she stood;
+    And won the everlasting heights
+    In streams of her own blood.
+
+    Oh, through her prayers our sins forgive,
+    All good and gracious King!
+    So purified in heart may we
+    Thy praise eternal sing.
+
+    All glory to the Father be;
+    Praise to his only Son;
+    With Thee, who dost from both proceed,
+    While endless ages run.
+
+virginis-proles-virgin:
+  latin: Virginis Proles Opifexque matris (of a Virgin not a Martyr)
+  source: lyra-catholica-1849
+  page: 222
+  text: |
+    O Thou thy Mother’s Maker, hail!
+    Hail, Virgin-born! to Thee;
+    Hear us, who on this day record
+    Thy Virgin’s memory.
+
+    Oh, through her prayers our sins forgive,
+    All good and gracious King!
+    So purified in heart may we
+    Thy praise eternal sing.
+
+    All glory to the Father be;
+    Praise to his only Son;
+    With Thee, who dost from both proceed,
+    While endless ages run.
+
+fortem-virili-pectore:
+  latin: Fortem virili pectore
+  source: lyra-catholica-1849
+  page: 223
+  text: |
+    High let us all our voices raise,
+    In that heroic woman’s praise;
+    Whose name, with saintly glory bright,
+    Shines in the starry realms of light.
+
+    Fill’d with a pure celestial glow,
+    She spurn’d all love of things below;
+    And heedless here on earth to stay,
+    Climb’d to the skies her toilsome way.
+
+    With fasts her body she subdued;
+    But fill’d her soul with prayers’ sweet food;
+    In other worlds she tastes the bliss,
+    For which she left the joys of this.
+
+    O Christ, the strength of all the strong!
+    To whom all our best deeds belong!
+    Through her prevailing prayers on high,
+    In mercy hear thy people’s cry.
+
+    To God the Father, with the Son,
+    And Holy Spirit, Three in One,
+    Be glory while the ages flow,
+    From all above, and all below.
+
+caelestis-urbs-jerusalem:
+  latin: Caelestis urbs Jerusalem
+  source: lyra-catholica-1849
+  page: 225
+  text: |
+    Jerusalem, thou City blest!
+    Dear vision of celestial rest!
+    Which far above the starry sky,
+    Pil’d up with living stones on high,
+    Art, as a Bride, encircled bright,
+    With million angel forms of light:
+
+    Oh, wedded in a prosperous hour!
+    The Father’s glory was thy dower;
+    The Spirit all His graces shed,
+    Thou peerless Queen, upon thy head;
+    When Christ espous’d thee for his Bride,
+    O City bright and glorified!
+
+    Thy gates a pearly lustre pour;
+    Thy gates are open evermore;
+    And thither evermore draw nigh
+    All who for Christ have dar’d to die;
+    Or smit with love of their dear Lord,
+    Have pains endur’d, and joys abhorr’d.
+
+    Thou too, O Church, which here we see!
+    No easy task hath builded thee.
+    Long did the chisels ring around!
+    Long did the mallets’ blows rebound!
+    Long work’d the head, and toil’d the hand!
+    Ere stood thy stones as now they stand!
+
+    To God the Father, glory due
+    Be paid by all the heavenly Host;
+    And to his only Son most true;
+    With Thee, O mighty Holy Ghost!
+    To whom praise, pow’r, and blessing be,
+    Through ages of eternity.
+
+alto-ex-olympi-vertice:
+  latin: Alto ex Olympi vertice
+  source: lyra-catholica-1849
+  page: 227
+  text: |
+    From highest Heav’n, the Father’s Son,
+    Descending like that mystic stone
+    Cut from a mountain without hands,
+    Came down below, and fill’d all lands;
+    Uniting, midway in the sky,
+    His House on earth, and House on high.
+
+    That House on high,—it ever rings
+    With praises of the King of kings;
+    For ever there, on harps divine,
+    They hymn th’ eternal One and Trine;
+    We, here below, the strain prolong,
+    And faintly echo Sion’s song.
+
+    O Lord of lords invisible!
+    With thy pure light this temple fill:
+    Hither, oft as invok’d, descend;
+    Here to thy people’s prayer attend;
+    Here, through all hearts, for evermore,
+    Thy Spirit’s quick’ning graces pour.
+
+    Here may the Faithful, day by day,
+    In kneeling adoration pray;
+    And here receive from thy dear love
+    The blessings of that home above;
+    Till, loosen’d from this mortal chain,
+    Its everlasting joys they gain.
+
+    To God the Father, glory due
+    Be paid by all the heavenly Host;
+    And to his only Son most true;
+    With Thee, O mighty Holy Ghost!
+    To whom praise, pow’r, and blessing be,
+    Through ages of eternity.
+
+# Proper of Saints (Part III of lyra-catholica-1849).
+
+te-joseph-celebrent:
+  latin: Te Joseph celebrent agmina caelitum
+  source: lyra-catholica-1849
+  page: 134
+  text: |
+    Joseph, pure Spouse of that immortal Bride,
+    Who shines in ever-virgin glory bright,
+    Thy praise let all the earth re-echoing send
+    Back to the realms of light.
+
+    Thee, when sore doubts of thine affianc’d wife
+    Had fill’d thy righteous spirit with dismay,
+    An Angel visited, and, with blest words,
+    Scatter’d thy fears away.
+
+    Thine arms embrac’d thy Maker newly born;
+    With Him to Egypt’s desert didst thou flee;
+    Him in Jerusalem didst seek and find;
+    Oh, day of joy to thee!
+
+    Not until after death their blissful crown
+    Others obtain; but unto thee was given,
+    In thine own lifetime to enjoy thy God,
+    As do the blest in Heaven.
+
+    Grant us, great Trinity, for Joseph’s sake,
+    The heights of immortality to gain;
+    There, with glad tongues, thy praise to celebrate
+    In one eternal strain.
+
+christe-sanctorum-decus-angelorum:
+  latin: Christe, sanctorum decus angelorum
+  source: lyra-catholica-1849
+  page: 133
+  text: |
+    O Christ! the beauty of the angel worlds!
+    Of man the Maker and Redeemer blest!
+    Grant us one day to mount the path of light,
+    And in thy glory rest.
+
+    Angel of Peace! thou, Michael, from above,
+    Come down, amid the homes of man to dwell;
+    And banish wars, with all their tears and blood,
+    Back to their native Hell.
+
+    Angel of Strength! thou, Gabriel, cast out
+    Thine ancient foes, usurpers of thy reign;
+    The temples of thy triumph round the globe
+    Revisit once again.
+
+    And Raphael, Physician of the soul,—
+    Let him descend from his pure halls of light,
+    To heal the sick, and guide each doubtful course
+    Through all our life aright.
+
+    Thou too, O Virgin, with the angel choirs,
+    Mother of Light, and Queen of Peace! descend;
+    And bring with thee the radiant Court of Heav’n,
+    Thy children to befriend.
+
+    This grace on us bestow, O Father blest;
+    And thou, O Son by an eternal birth:
+    With Thee, from both proceeding, Holy Ghost,
+    Whose glory fills the earth.
+
+te-splendor-et-virtus-patris:
+  latin: Te splendor et virtus Patris
+  source: lyra-catholica-1849
+  page: 145
+  text: |
+    O Jesu! life-spring of the soul!
+    The Father’s Pow’r, and Glory bright!
+    Thee with the Angels we extol;
+    From Thee they draw their life and light.
+
+    Thy thousand thousand hosts are spread,
+    Embattled o’er the azure sky;
+    But Michael bears thy standard dread,
+    And lifts the mighty Cross on high.
+
+    He in that Sign the rebel powers
+    Did with their Dragon Prince expel;
+    And hurl’d them from the Heaven’s high towers,
+    Down like a thunderbolt to hell.
+
+    Grant us with Michael still, O Lord,
+    Against the Prince of Pride to fight;
+    So may a crown be our reward,
+    Before the Lamb’s pure throne of light.
+
+quicumque-christum-quaeritis:
+  latin: Quicumque Christum quaeritis
+  source: lyra-catholica-1849
+  page: 167
+  text: |
+    All ye who seek, in hope and love,
+    For your dear Lord, look up above!
+    Where, trac’d upon the azure sky,
+    Faith may a glorious form descry.
+
+    Lo! on the trembling verge of light
+    A something all divinely bright!
+    Immortal, infinite, sublime!
+    Older than chaos, space, or time!
+
+    Hail, Thou, the Gentiles’ mighty Lord!
+    All hail, O Israel’s King ador’d!
+    To Abraham sworn in ages past,
+    And to his seed while earth shall last.
+
+    To Thee the prophets witness bear;
+    Of Thee the Father doth declare,
+    That all who would his glory see,
+    Must hear and must believe in Thee.
+
+    To Jesus, from the proud conceal’d,
+    But evermore to babes reveal’d,
+    All glory with the Father be,
+    And Holy Ghost, eternally.
+
+lux-alma-jesu-mentium:
+  latin: Lux alma Jesu mentium
+  source: lyra-catholica-1849
+  page: 168
+  text: |
+    Light of the soul, O Saviour blest!
+    Soon as thy presence fills the breast,
+    Darkness and guilt are put to flight,
+    And all is sweetness and delight.
+
+    Son of the Father! Lord most high!
+    How glad is he who feels Thee nigh!
+    How sweet in Heav’n thy beam doth glow,
+    Denied to eye of flesh below!
+
+    O Light of Light celestial!
+    O Charity ineffable!
+    Come in thy hidden majesty;
+    Fill us with love, fill us with Thee.
+
+    To Jesus, from the proud conceal’d,
+    But evermore to babes reveal’d,
+    All glory with the Father be,
+    And Holy Ghost eternally.
+
+custodes-hominum:
+  latin: Custodes hominum psallimus angelos
+  source: lyra-catholica-1849
+  page: 174
+  text: |
+    Praise we those ministers celestial
+    Whom the dread Father chose
+    To be the Guardians of our nature frail,
+    Against our scheming foes.
+
+    For, since that from his glory in the skies
+    Th’ Apostate Angel fell,
+    Burning with envy, evermore he tries
+    To drown our souls in hell.
+
+    Then hither, watchful Spirit, bend thy wing,
+    Our country’s Guardian blest!
+    Avert her threat’ning ills; expel each thing
+    That hindereth her rest.
+
+    Praise to the glorious Trinity, whose strength
+    This mighty fabric sways;
+    Whose glory spreads beyond the utmost length
+    Of everlasting days.
+
+aeterne-rector-siderum:
+  latin: Aeterne Rector siderum
+  source: lyra-catholica-1849
+  page: 175
+  text: |
+    Ruler of the dread immense!
+    Maker of this mighty frame!
+    Whose eternal Providence
+    Governs and upholds the same!
+
+    Low before thy face we bend;
+    Hear our supplicating cries;
+    And thy light eternal send,
+    With the freshly dawning skies.
+
+    King of kings! and Lord most high!
+    This of thy dear love we pray,—
+    May thy Guardian Angel nigh
+    Keep us from all sin this day.
+
+    May he crush the deadly wiles
+    Of the envious Serpent’s art,
+    Ever spreading cunning toils
+    Round about the thoughtless heart.
+
+    May he scatter ruthless war,
+    Ere to this our shore it come;
+    Plague and famine drive afar;
+    Fix securely peace at home.
+
+    Father, Son, and Holy Ghost,
+    Everlasting Trinity!
+    Guard, by thy Angelic host,
+    Us, who put our trust in Thee.
+
+placare-christe-servulis:
+  latin: Placare, Christe, servulis
+  source: lyra-catholica-1849
+  page: 191
+  text: |
+    O Christ, thy guilty people spare!
+    Lo, kneeling at thy gracious throne,
+    Thy Virgin Mother pours her prayer,
+    Imploring pardon for her own.
+
+    Ye Angels, happy evermore!
+    Who in your circles nine ascend,
+    As ye have guarded us before,
+    So still from harm our steps defend.
+
+    Ye Prophets, and Apostles high!
+    Behold our penitential tears;
+    And plead for us when death is nigh,
+    And our all-searching Judge appears.
+
+    Ye Martyrs all! a purple band,
+    And Confessors, a white-robed train;
+    Oh, call us to our native land,
+    From this our exile, back again.
+
+    And ye, O choirs of Virgins chaste!
+    Receive us to your seats on high;
+    With Hermits whom the desert waste
+    Sent up of old into the sky.
+
+    Drive from the flock, O Spirits blest!
+    The false and faithless race away;
+    That all within one fold may rest,
+    Secure beneath one Shepherd’s sway.
+
+    To God the Father glory be,
+    And to his sole-begotten Son;
+    The same, O Holy Ghost, to Thee,
+    While everlasting ages run.
+
+salutis-aeternae-dator:
+  latin: Salutis aeternae dator
+  source: lyra-catholica-1849
+  page: 193
+  text: |
+    Giver of life, eternal Lord!
+    Thy own redeem’d defend;
+    Mother of Grace! thy children save,
+    And help them to the end.
+
+    Ye thousand thousand Angel Hosts!
+    Assist us in our need;
+    Ye Patriarchs! with the Prophet Choir!
+    For our forgiveness plead.
+
+    Herald of Christ! and Thou who still
+    Dost Heaven’s dread keys retain!
+    Ye glorious Apostles all!
+    Unloose our guilty chain.
+
+    Army of Martyrs! holy Priests
+    In beauteous array!
+    Ye happy troops of Virgins chaste!
+    Wash all our sins away.
+
+    All ye who high above the stars
+    In heavenly glory reign!
+    May we through your blest prayers, the gifts
+    Of endless life obtain.
+
+    Praise, honour, to the Father be,
+    Praise to his only Son;
+    Praise to the Spirit Paraclete,
+    While ceaseless ages run.
+
+# Hymns from the Missal (lyra-catholica-1849).
+
+dies-irae:
+  latin: Dies irae, dies illa
+  source: lyra-catholica-1849
+  page: 241
+  text: |
+    Nigher still, and still more nigh
+    Draws the Day of Prophecy,
+    Doom’d to melt the earth and sky.
+
+    Oh, what trembling there shall be,
+    When the world its Judge shall see,
+    Coming in dread majesty!
+
+    Hark! the trump, with thrilling tone,
+    From sepulchral regions lone,
+    Summons all before the throne:
+
+    Time and Death it doth appal,
+    To see the buried ages all
+    Rise to answer at the call.
+
+    Now the books are open spread;
+    Now the writing must be read,
+    Which condemns the quick and dead:
+
+    Now, before the Judge severe
+    Hidden things must all appear;
+    Nought can pass unpunish’d here.
+
+    What shall guilty I then plead?
+    Who for me will intercede,
+    When the Saints shall comfort need?
+
+    King of dreadful Majesty!
+    Who dost freely justify!
+    Fount of Pity, save Thou me!
+
+    Recollect, O Love divine!
+    ’Twas for this lost sheep of thine
+    Thou thy glory didst resign:
+
+    Satest wearied seeking me;
+    Sufferedst upon the Tree:
+    Let not vain thy labour be.
+
+    Judge of Justice, hear my prayer!
+    Spare me, Lord, in mercy spare!
+    Ere the Reckoning-day appear.
+
+    Lo! thy gracious face I seek;
+    Shame and grief are on my cheek;
+    Sighs and tears my sorrow speak.
+
+    Thou didst Mary’s guilt forgive;
+    Didst the dying thief receive;
+    Hence doth hope within me live.
+
+    Worthless are my prayers, I know;
+    Yet, oh, cause me not to go
+    Into everlasting woe.
+
+    Sever’d from the guilty band,
+    Make me with thy sheep to stand,
+    Placing me on thy right hand.
+
+    When the curs’d in anguish flee
+    Into flames of misery;
+    With the Blest then call Thou me.
+
+    Suppliant in the dust I lie;
+    My heart a cinder, crush’d and dry;
+    Help me, Lord, when death is nigh!
+
+    Full of tears, and full of dread,
+    Is the day that wakes the dead,
+    Calling all, with solemn blast,
+    From the ashes of the past.
+
+    Lord of mercy! Jesu blest!
+    Grant the Faithful light and rest.

@@ -3,9 +3,11 @@ season-week: ordinary-week-1
 psalter-week: 1
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -72,3 +74,39 @@ And we will ask, with instancy of prayer and supplication, that the Creator of t
 Thou through Thine operations didst make manifest the everlasting fabric of the world. Thou, Lord, didst create the earth. Thou that art faithful throughout all generations, righteous in Thy judgments, marvelous in strength and excellence, Thou that art wise in creating and prudent in establishing that which Thou hast made, that art good in the things which are seen and faithful with them that trust on Thee, pitiful and compassionate, forgive us our iniquities and our unrighteousnesses and our transgressions and shortcomings. Lay not to our account every sin of Thy servants and Thine handmaids, but cleanse us with the cleansing of Thy truth, and guide our steps to walk in holiness and righteousness and singleness of heart and to do such things as are good and well pleasing in Thy sight and in the sight of our rulers. Yea, Lord, make Thy face to shine upon us in peace for our good, that we may be sheltered by Thy mighty hand and delivered from every sin by Thine uplifted arm. And deliver us from them that hate us wrongfully. Give concord and peace to us and to all that dwell on the earth, as Thou gavest to our fathers, when they called on Thee in faith and truth with holiness, that we may be saved, while we render obedience to Thine almighty and most excellent Name, and to our rulers and governors upon the earth.
 
 O Thou, who alone art able to do these things and things far more exceeding good than these for us, we praise Thee through the High priest and Guardian of our souls, Jesus Christ, through whom be the glory and the majesty unto Thee both now and for all generations and for ever and ever. Amen.
+
+## big_reading_1.responsory
+{R.} The LORD’s law is perfect, restoring the soul. {*} The LORD’s covenant is sure, making wise the simple.\
+{V.} The LORD’s precepts are right, rejoicing the heart {*} The LORD’s covenant is sure, making wise the simple.
+
+## big_reading_2.responsory
+{R.} God, you are my God. {*} My soul thirsts for you.\
+{V.} I will earnestly seek you {*} My soul thirsts for you.
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

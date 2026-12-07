@@ -3,9 +3,11 @@ season-week: ordinary-week-22
 psalter-week: 2
 weekday: 3
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -35,3 +37,39 @@ From the Commentary on the Gospel of John by Origen, priest
 “The Jews then answered and said unto Him, What sign showest Thou unto us, seeing that Thou doest these things? Jesus answered and said unto them, Destroy this temple, and in three days I will raise it up.” Those of the body, and those who incline to material things, seem to me to be meant by the Jews, who, after Jesus has driven out those who make God’s house a house of merchandise, are angry at Him for treating these matters in such a way, and demand a sign, a sign which will show that the Word, whom they do not receive, has a right to do such things. The Saviour joins on to His statement about the temple a statement which is really one with the former, about His own body, and to the question, What sign doest Thou, seeing that Thou doest such things? answers, “Destroy this temple, and in three days I will raise it up.”
 
 Now, both of these two things, the temple and the body of Jesus, appear to me, in one interpretation at least, to be types of the Church, and to signify that it is built of living stones, a spiritual house for a holy priesthood, built on the foundation of the Apostles and prophets, Christ Jesus being the head corner-stone; and it is, therefore, called a temple. Now, from the text, “Ye are the body of Christ, and members each in his part,” we see that even though the harmonious fitting of the stones of the temple appear to be dissolved and scattered, as it is written in the twenty-second Psalm that all the bones of Christ are, by the plots made against it in persecutions and afflictions, on the part of those who war against the unity of the temple in persecutions, yet the temple will be raised again, and the body will rise again on the third day after the day of evil which threatens it, and the day of consummation which follows. For the third day will rise on the new heaven and the new earth, when these bones, the whole house of Israel, will rise in the great Lord’s day, death having been overcome. And thus the resurrection of the Saviour from the passion of the cross contains the mystery of the resurrection of the whole body of Christ. But as that material body of Jesus was sacrificed for Christ, and was buried, and was afterwards raised, so the whole body of Christ’s saints is crucified along with Him, and now lives no longer; for each of them, like Paul, glories in nothing but the cross of our Lord Jesus Christ, through which He is crucified to the world, and the world to Him. Not only, therefore, is it crucified with Christ, and crucified to the world; it is also buried with Christ, for we were buried with Christ, Paul says. And then he says, as if enjoying some earnest of the resurrection, “We rose with Him.”
+
+## big_reading_1.responsory
+{R.} See if there is any wicked way in me, {*} and lead me in the everlasting way.\
+{V.} Search me, God, and know my heart {*} and lead me in the everlasting way.
+
+## big_reading_2.responsory
+{R.} The LORD is gracious, merciful, {*} slow to anger, and of great loving kindness.\
+{V.} The LORD is good to all {*} slow to anger, and of great loving kindness.
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

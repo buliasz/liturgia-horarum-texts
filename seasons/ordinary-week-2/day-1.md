@@ -3,9 +3,11 @@ season-week: ordinary-week-2
 psalter-week: 2
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +41,39 @@ Be not deceived, my brethren. Corrupters of houses shall not inherit the kingdom
 For this cause the Lord received ointment on His head, that He might breathe incorruption upon the Church. Be not anointed with the ill odor of the teaching of the prince of this world, lest he lead you captive and rob you of the life which is set before you. And wherefore do we not all walk prudently, receiving the knowledge of God, which is Jesus Christ? Why perish we in our folly, not knowing the gift of grace which the Lord hath truly sent?
 
 My spirit is made an offscouring for the Cross, which is a stumbling-block to them that are unbelievers, but to us salvation and life eternal.
+
+## big_reading_1.responsory
+{R.} I delight to do your will, my God. {*} Yes, your law is within my heart.\
+{V.} I have proclaimed glad news of righteousness in the great assembly {*} Yes, your law is within my heart.
+
+## big_reading_2.responsory
+{R.} Sing to the LORD a new song! {*} Sing to the LORD, all the earth.\
+{V.} Proclaim his salvation from day to day! {*} Sing to the LORD, all the earth.
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

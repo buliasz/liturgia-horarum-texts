@@ -12,7 +12,8 @@ and the text is divided into its numbered sections:
   number   the sections start with "12." or "[12.]" (at the start of a paragraph or of a sentence); text
            before the first number is section 1 when `first: 1`, otherwise it is left out;
   §, roman the sections are headed by a paragraph "§12. …" or "XII. …" (the heading is left out;
-           numbers of subsections in the text are left out).
+           numbers of subsections in the text are left out);
+  roman-text the first paragraph of a section starts with its number "XII. " (the number is left out).
 With `gutenberg: true` (a text of Project Gutenberg) the numbers of the notes "(1)", the list of the notes
 and the underscores marking italics are left out. With `unquote: true` the single quotes that are not apostrophes are left out (in a transcription that
 lost the opening ones).
@@ -101,6 +102,14 @@ def sections_by_number(paras, first):
 def sections_by_heading(paras, kind):
     out, current = {}, None
     for p in paras:
+        if kind == "roman-text":
+            m = re.match(r"([IVXLC]+)\.\s+", p)
+            if m and roman(m.group(1)) == len(out) + 1:
+                current = out.setdefault(len(out) + 1, [])
+                p = p[m.end():]
+            if current is not None:
+                current.append(p)
+            continue
         m = re.match(r"§\s*(\d+)\." if kind == "§" else r"()([IVXLC]+)\.\s", p)
         if m and (kind == "§" or len(p) < 400):  # a § heading sums up its section, however long
             current = out.setdefault(int(m.group(1)) if m.group(1) else roman(m.group(2)), [])
@@ -131,9 +140,10 @@ def load_work(text, work):
     paras = paragraphs(lines[start:end], work.get("summaries", False))
     if work.get("gutenberg"):  # a text of Project Gutenberg: notes "(1)" and their list, _italics_
         paras = [re.sub(r"\(\d+\)|_", "", p) for p in paras if not re.match(r"\(\d+\)", p)]
+    paras = paras[work.get("skip", 0):]  # leading paragraphs that are no reading, as a chapter title
     if work.get("unquote"):  # the opening quotes are lost in the transcription: the closing ones go too
         paras = [re.sub(r"(?<![A-Za-z])'|'(?![A-Za-z])", "", p) for p in paras]
-    if work.get("sections", "number") in ("§", "roman"):
+    if work.get("sections", "number") in ("§", "roman", "roman-text"):
         return sections_by_heading(paras, work["sections"])
     return sections_by_number(paras, work.get("first"))
 

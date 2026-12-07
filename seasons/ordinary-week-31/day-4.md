@@ -3,9 +3,11 @@ season-week: ordinary-week-31
 psalter-week: 3
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -35,3 +37,39 @@ From the catechetical instructions of Saint Cyril of Jerusalem, bishop
 But in learning the Faith and in professing it, acquire and keep that only, which is now delivered to thee by the Church, and which has been built up strongly out of all the Scriptures. For since all cannot read the Scriptures, some being hindered as to the knowledge of them by want of learning, and others by a want of leisure, in order that the soul may not perish from ignorance, we comprise the whole doctrine of the Faith in a few lines. This summary I wish you both to commit to memory when I recite it, and to rehearse it with all diligence among yourselves, not writing it out on paper, but engraving it by the memory upon your heart, taking care while you rehearse it that no Catechumen chance to overhear the things which have been delivered to you. I wish you also to keep this as a provision through the whole course of your life, and beside this to receive no other, neither if we ourselves should change and contradict our present teaching, nor if an adverse angel, transformed into an angel of light should wish to lead you astray. For though we or an angel from heaven preach to you any other gospel than that ye have received, let him be to you anathema. So for the present listen while I simply say the Creed, and commit it to memory; but at the proper season expect the confirmation out of Holy Scripture of each part of the contents. For the articles of the Faith were not composed as seemed good to men; but the most important points collected out of all the Scripture make up one complete teaching of the Faith. And just as the mustard seed in one small grain contains many branches, so also this Faith has embraced in few words all the knowledge of godliness in the Old and New Testaments. Take heed then, brethren, and hold fast the traditions which ye now receive, and write them an the table of your heart.
 
 Guard them with reverence, lest per chance the enemy despoil any who have grown slack; or lest some heretic pervert any of the truths delivered to you. For faith is like putting money into the bank, even as we have now done; but from you God requires the accounts of the deposit. I charge you, as the Apostle saith, before God, who quickeneth all things, and Christ Jesus, who before Pontius Pilate witnessed the good confession, that ye keep this faith which is committed to you, without spot, until the appearing of our Lord Jesus Christ. A treasure of life has now been committed to thee, and the Master demandeth the deposit at His appearing, which in His own times He shall shew, Who is the blessed and only Potentate, the King of kings, and Lord of lords; Who only hath immortality, dwelling in light which no man can approach unto; Whom no man hath seen nor can see. To Whom be glory, honour, and power for ever and ever. Amen.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Oh come, let’s worship and bow down. Let’s kneel before the LORD, our Maker, for he is our God.
 
 # office-of-readings
 
@@ -39,6 +44,9 @@ Hear us, coequal Son!
 Who reignest with the Holy Ghost
 While ceaseless ages run.
 
+## psalm_1.opening_antiphon
+I will watch my ways, so that I don’t sin with my tongue.
+
 ## psalm_1.psalm_name
 Psalm 39:2-7
 
@@ -60,6 +68,12 @@ Surely every man stands as a breath.”
 “Surely every man walks like a shadow.
   Surely they busy themselves in vain.
   He heaps up, and doesn’t know who shall gather.
+
+## psalm_1.closing_antiphon
+I will watch my ways, so that I don’t sin with my tongue.
+
+## psalm_2.opening_antiphon
+Now, Lord, what do I wait for?
 
 ## psalm_2.psalm_name
 Psalm 39:8-14
@@ -83,6 +97,12 @@ For I am a stranger with you,
   a foreigner, as all my fathers were.
 Oh spare me, that I may recover strength,
   before I go away and exist no more.”
+
+## psalm_2.closing_antiphon
+Now, Lord, what do I wait for?
+
+## psalm_3.opening_antiphon
+Why do you boast of mischief, mighty man?
 
 ## psalm_3.psalm_name
 Psalm 52
@@ -109,6 +129,13 @@ But as for me, I am like a green olive tree in God’s house.
 I will give you thanks forever, because you have done it.
   I will hope in your name, for it is good,
   in the presence of your saints.
+
+## psalm_3.closing_antiphon
+Why do you boast of mischief, mighty man?
+
+## verset
+<div>{V.} The LORD’s law is perfect, restoring the soul.\</div>
+<div>{R.} The LORD’s covenant is sure, making wise the simple.\\</div>
 
 # morning-prayer
 
@@ -137,6 +164,9 @@ To God the Father glory be,
 And to his sole-begotten Son;
 The same, O Holy Ghost! to Thee,
 While everlasting ages run.
+
+## psalm_1.opening_antiphon
+My cry goes to God! Indeed, I cry to God for help.
 
 ## psalm_1.psalm_name
 Psalm 77
@@ -191,6 +221,12 @@ Your way was through the sea,
 You led your people like a flock,
   by the hand of Moses and Aaron.
 
+## psalm_1.closing_antiphon
+My cry goes to God! Indeed, I cry to God for help.
+
+## psalm_2.opening_antiphon
+My heart exults in the LORD! My horn is exalted in the LORD.
+
 ## psalm_2.psalm_name
 Canticle (1 Sam 2:1-10)
 
@@ -236,6 +272,12 @@ Those who strive with the LORD shall be broken to pieces.
   He will give strength to his king,
   and exalt the horn of his anointed.”
 
+## psalm_2.closing_antiphon
+My heart exults in the LORD! My horn is exalted in the LORD.
+
+## psalm_3.opening_antiphon
+The LORD reigns! Let the earth rejoice!
+
 ## psalm_3.psalm_name
 Psalm 97
 
@@ -269,11 +311,47 @@ Light is sown for the righteous,
 Be glad in the LORD, you righteous people!
   Give thanks to his holy Name.
 
+## psalm_3.closing_antiphon
+The LORD reigns! Let the earth rejoice!
+
 ## reading_address
 Rom 8:35, 37
 
 ## reading
 Who shall separate us from the love of Christ? Could oppression, or anguish, or persecution, or famine, or nakedness, or peril, or sword? No, in all these things we are more than conquerors through him who loved us.
+
+## responsory
+{V.} Show me your ways, LORD. {*} Teach me your paths.\
+{R.} Show me your ways, LORD. {/} Teach me your paths.\
+{V.} Guide me in your truth, and teach me.\
+{R.} Teach me your paths.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Show me your ways, LORD. {/} Teach me your paths.
+
+## opening_canticle_antiphon
+In holiness and righteousness before him all the days of our life.
+
+## closing_canticle_antiphon
+In holiness and righteousness before him all the days of our life.
+
+## intercessions
+God our Father hears those who call upon him. With trust let us say\
+//Father, hear your children.//\\
+
+You have brought us safely to the middle of this week,\
+{**-**} keep us from every evil in body and soul.\\
+
+You give wisdom to those who ask,\
+{**-**} grant us understanding in our decisions today.\\
+
+You care for the birds of the air and the lilies of the field,\
+{**-**} free us from anxious care.\\
+
+You gave your Son for the life of the world,\
+{**-**} let our lives be given for others.\\
+
+You gather your scattered children,\
+{**-**} bring all Christians to unity.\\
 
 # terce
 
@@ -293,6 +371,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD is my portion. I promised to obey your words.
+
 ## psalm_1.psalm_name
 Psalm 119:57-64 (VIII Heth)
 
@@ -313,6 +394,12 @@ I am a friend of all those who fear you,
   of those who observe your precepts.
 The earth is full of your loving kindness, LORD.
   Teach me your statutes.
+
+## psalm_1.closing_antiphon
+The LORD is my portion. I promised to obey your words.
+
+## psalm_2.opening_antiphon
+Listen to my prayer, God. Don’t hide yourself from my supplication.
 
 ## psalm_2.psalm_name
 Psalm 55:2-12
@@ -342,6 +429,12 @@ Day and night they prowl around on its walls.
   Malice and abuse are also within her.
 Destructive forces are within her.
   Threats and lies don’t depart from her streets.
+
+## psalm_2.closing_antiphon
+Listen to my prayer, God. Don’t hide yourself from my supplication.
+
+## psalm_3.opening_antiphon
+For it was not an enemy who insulted me.
 
 ## psalm_3.psalm_name
 Psalm 55:13-15, 17-24
@@ -379,11 +472,18 @@ But you, God, will bring them down into the pit of destruction.
   Bloodthirsty and deceitful men shall not live out half their days,
   but I will trust in you.
 
+## psalm_3.closing_antiphon
+For it was not an enemy who insulted me.
+
 ## reading_address
 Deut 1:16-17a
 
 ## reading
 I commanded your judges at that time, saying, “Hear cases between your brothers and judge righteously between a man and his brother, and the foreigner who is living with him. You shall not show partiality in judgment; you shall hear the small and the great alike. You shall not be afraid of the face of man, for the judgment is God’s.”
+
+## verset
+<div>{V.} Create in me a clean heart, O God.\</div>
+<div>{R.} Renew a right spirit within me.\\</div>
 
 # sext
 
@@ -403,6 +503,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD is my portion. I promised to obey your words.
+
 ## psalm_1.psalm_name
 Psalm 119:57-64 (VIII Heth)
 
@@ -423,6 +526,12 @@ I am a friend of all those who fear you,
   of those who observe your precepts.
 The earth is full of your loving kindness, LORD.
   Teach me your statutes.
+
+## psalm_1.closing_antiphon
+The LORD is my portion. I promised to obey your words.
+
+## psalm_2.opening_antiphon
+Listen to my prayer, God. Don’t hide yourself from my supplication.
 
 ## psalm_2.psalm_name
 Psalm 55:2-12
@@ -452,6 +561,12 @@ Day and night they prowl around on its walls.
   Malice and abuse are also within her.
 Destructive forces are within her.
   Threats and lies don’t depart from her streets.
+
+## psalm_2.closing_antiphon
+Listen to my prayer, God. Don’t hide yourself from my supplication.
+
+## psalm_3.opening_antiphon
+For it was not an enemy who insulted me.
 
 ## psalm_3.psalm_name
 Psalm 55:13-15, 17-24
@@ -489,11 +604,18 @@ But you, God, will bring them down into the pit of destruction.
   Bloodthirsty and deceitful men shall not live out half their days,
   but I will trust in you.
 
+## psalm_3.closing_antiphon
+For it was not an enemy who insulted me.
+
 ## reading_address
 Isa 55:8-9
 
 ## reading
 “For my thoughts are not your thoughts, and your ways are not my ways,” says the LORD. “For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.”
+
+## verset
+<div>{V.} Oh taste and see that the LORD is good.\</div>
+<div>{R.} Blessed is the man who takes refuge in him.\\</div>
 
 # none
 
@@ -513,6 +635,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD is my portion. I promised to obey your words.
+
 ## psalm_1.psalm_name
 Psalm 119:57-64 (VIII Heth)
 
@@ -533,6 +658,12 @@ I am a friend of all those who fear you,
   of those who observe your precepts.
 The earth is full of your loving kindness, LORD.
   Teach me your statutes.
+
+## psalm_1.closing_antiphon
+The LORD is my portion. I promised to obey your words.
+
+## psalm_2.opening_antiphon
+Listen to my prayer, God. Don’t hide yourself from my supplication.
 
 ## psalm_2.psalm_name
 Psalm 55:2-12
@@ -562,6 +693,12 @@ Day and night they prowl around on its walls.
   Malice and abuse are also within her.
 Destructive forces are within her.
   Threats and lies don’t depart from her streets.
+
+## psalm_2.closing_antiphon
+Listen to my prayer, God. Don’t hide yourself from my supplication.
+
+## psalm_3.opening_antiphon
+For it was not an enemy who insulted me.
 
 ## psalm_3.psalm_name
 Psalm 55:13-15, 17-24
@@ -599,11 +736,18 @@ But you, God, will bring them down into the pit of destruction.
   Bloodthirsty and deceitful men shall not live out half their days,
   but I will trust in you.
 
+## psalm_3.closing_antiphon
+For it was not an enemy who insulted me.
+
 ## reading_address
 1 Sam 16:7b
 
 ## reading
 “I don’t see as man sees. For man looks at the outward appearance, but the LORD looks at the heart.”
+
+## verset
+<div>{V.} Into your hand I commend my spirit.\</div>
+<div>{R.} You redeem me, LORD, God of truth.\\</div>
 
 # evening-prayer
 
@@ -632,6 +776,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+My soul rests in God alone. My salvation is from him.
 
 ## psalm_1.psalm_name
 Psalm 62
@@ -670,6 +817,12 @@ God has spoken once;
 Also to you, Lord, belongs loving kindness,
   for you reward every man according to his work.
 
+## psalm_1.closing_antiphon
+My soul rests in God alone. My salvation is from him.
+
+## psalm_2.opening_antiphon
+May God be merciful to us, bless us.
+
 ## psalm_2.psalm_name
 Psalm 67
 
@@ -690,6 +843,12 @@ The earth has yielded its increase.
 God will bless us.
   All the ends of the earth shall fear him.
 
+## psalm_2.closing_antiphon
+May God be merciful to us, bless us.
+
+## psalm_3.opening_antiphon
+Giving thanks to the Father, who made us fit to be partakers of the inheritance of the saints in light.
+
 ## psalm_3.psalm_name
 Canticle (Col 1:12-20)
 
@@ -705,11 +864,47 @@ He is the head of the body, the assembly, who is the beginning, the firstborn fr
 For all the fullness was pleased to dwell in him,
 and through him to reconcile all things to himself by him, whether things on the earth or things in the heavens, having made peace through the blood of his cross.
 
+## psalm_3.closing_antiphon
+Giving thanks to the Father, who made us fit to be partakers of the inheritance of the saints in light.
+
 ## reading_address
 1 Pet 5:5b-7
 
 ## reading
 All of you clothe yourselves with humility and subject yourselves to one another; for “God resists the proud, but gives grace to the humble.” Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time, casting all your worries on him, because he cares for you.
+
+## responsory
+{V.} I will lift up my eyes to the hills. {*} Where does my help come from?\
+{R.} I will lift up my eyes to the hills. {/} Where does my help come from?\
+{V.} My help comes from the LORD.\
+{R.} Where does my help come from?\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} I will lift up my eyes to the hills. {/} Where does my help come from?
+
+## opening_canticle_antiphon
+He has put down princes from their thrones, and has exalted the lowly.
+
+## closing_canticle_antiphon
+He has put down princes from their thrones, and has exalted the lowly.
+
+## intercessions
+Let us pray to God our Father, who cares for all his children\
+//Father, keep us in your love.//\\
+
+You gave us your word today,\
+{**-**} let it bear fruit in our lives.\\
+
+You see the work that remains undone,\
+{**-**} let us leave it in your hands and rest in peace.\\
+
+You are the father of the poor,\
+{**-**} provide for those who have no home tonight.\\
+
+You call young people to serve you,\
+{**-**} let them hear your voice and answer gladly.\\
+
+You raised your Son from the dead,\
+{**-**} raise up our departed brothers and sisters to everlasting life.\\
 
 # night-prayer
 
@@ -729,6 +924,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+In you, LORD, I take refuge. Let me never be disappointed.
+
 ## psalm_1.psalm_name
 Psalm 31:2-6
 
@@ -746,6 +944,12 @@ Pluck me out of the net that they have laid secretly for me,
   for you are my stronghold.
 Into your hand I commend my spirit.
   You redeem me, LORD, God of truth.
+
+## psalm_1.closing_antiphon
+In you, LORD, I take refuge. Let me never be disappointed.
+
+## psalm_2.opening_antiphon
+Out of the depths I have cried to you, LORD.
 
 ## psalm_2.psalm_name
 Psalm 130
@@ -768,8 +972,14 @@ Israel, hope in the LORD,
   Abundant redemption is with him.
 He will redeem Israel from all their sins.
 
+## psalm_2.closing_antiphon
+Out of the depths I have cried to you, LORD.
+
 ## reading_address
 Eph 4:26-27
 
 ## reading
 “Be angry, and don’t sin.” Don’t let the sun go down on your wrath, and don’t give place to the devil.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

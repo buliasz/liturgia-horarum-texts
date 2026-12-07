@@ -3,9 +3,11 @@ season-week: ordinary-week-2
 psalter-week: 2
 weekday: 2
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -33,3 +35,39 @@ From the letter to the Corinthians by Saint Clement, pope
 Let him that hath love in Christ fulfill the commandments of Christ. Who can declare the bond of the love of God? Who is sufficient to tell the majesty of its beauty? The height, where unto love exalteth, is unspeakable. Love joineth us unto God; love covereth a multitude of sins; love endureth all things, is long-suffering in all things. There is nothing coarse, nothing arrogant in love. Love hath no divisions, love maketh no seditions, love doeth all things in concord. In love were all the elect of God made perfect; without love nothing is well pleasing to God: in love the Master took us unto Himself; for the love which He had toward us, Jesus Christ our Lord hath given His blood for us by the will of God, and His flesh for our flesh and His life for our lives.
 
 Ye see, dearly beloved, how great and marvelous a thing is love, and there is no declaring its perfection. Who is sufficient to be found therein, save those to whom God shall vouchsafe it? Let us therefore entreat and ask of His mercy, that we may be found blameless in love, standing apart from the factiousness of men. All the generations from Adam unto this day have passed away: but they that by God’s grace were perfected in love dwell in the abode of the pious; and they shall be made manifest in the visitation of the Kingdom of God. For it is written; Enter into the closet for a very little while until Mine anger and My wrath shall pass away, and I will remember a good day and will raise you from your tombs. Blessed were we, dearly beloved, if we should be doing the commandments of God in concord of love, to the end that our sins may through love be forgiven us. For it is written; Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord shall impute no sin, neither is guile in his mouth. This declaration of blessedness was pronounced upon them that have been elected by God through Jesus Christ our Lord, to whom be the glory for ever and ever. Amen.
+
+## big_reading_1.responsory
+{R.} Teach me your way, LORD. {*} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name {*} I will walk in your truth.
+
+## big_reading_2.responsory
+{R.} My help comes from the LORD, {*} who made heaven and earth.\
+{V.} I will lift up my eyes to the hills {*} who made heaven and earth.
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

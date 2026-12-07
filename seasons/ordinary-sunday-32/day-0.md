@@ -3,9 +3,11 @@ season-week: ordinary-sunday-32
 psalter-week: 4
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -45,3 +47,39 @@ From a homily by an author of the second century
 Brethren, we ought so to think of Jesus Christ, as of God, as of the Judge of quick and dead. And we ought not to think mean things of our Salvation: for when we think mean things of Him, we expect also to receive mean things. And they that listen as concerning mean things do wrong; and we ourselves do wrong, not knowing whence and by whom and unto what place we were called, and how many things Jesus Christ endured to suffer for our sakes. What recompense then shall we give unto Him? Or what fruit worthy of His own gift to us? And how many mercies do we owe to Him! For He bestowed the light upon us; He spake to us, as a father to his sons; He saved us, when we were perishing. What praise then shall we give to Him? Or what payment of recompense for those things which we received? We who were blinded in our understanding, and worshipped stocks and stones and gold and silver and bronze, the works of men; and our whole life was nothing else but death. While then we were thus wrapped in darkness and oppressed with this thick mist in our vision, we recovered our sight, putting off by His will the cloud wherein we were wrapped. For He had mercy on us, and in His compassion saved us, having beheld in us much error and perdition, even when we had no hope of salvation, save that which came from Him. For He called us, when we were not, and from not being He willed us to be.
 
 Rejoice, thou barren that barest not. Break out and cry, thou that travailest not; for more are the children of the desolate than of her that hath the husband. In that He said Rejoice, thou barren that barest not, He spake of us: for our Church was barren, before that children were given unto her. And in that He said, Cry aloud, thou that travailest not, He meaneth this; Let us not, like women in travail, grow weary of offering up our prayers with simplicity to God. Again, in that He said, For the children of the desolate are more than of her that hath the husband, He so spake, because our people seemed desolate and forsaken of God, whereas now, having believed, we have become more than those who seemed to have God. Again another scripture saith, I came not to call the righteous, but sinners. He meaneth this; that it is right to save them that are perishing. For this indeed is a great and marvelous work, to establish, not those things which stand, but those which are falling. So also Christ willed to save the things which were perishing. And He saved many, coming and calling us when we were even now perishing.
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

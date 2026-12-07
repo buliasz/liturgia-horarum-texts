@@ -3,9 +3,11 @@ season-week: ordinary-week-32
 psalter-week: 4
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -45,3 +47,39 @@ Seeing then that He bestowed so great mercy on us; first of all, that we, who ar
 Let us therefore not only call Him Lord, for this will not save us: for He saith, Not every one that saith unto Me, Lord, Lord, shall be saved, but he that doeth righteousness. So then, brethren, let us confess Him in our works, by loving one another, by not committing adultery nor speaking evil one against another nor envying, but being temperate, merciful, kindly. And we ought to have fellow-feeling one with another and not to be covetous. By these works let us confess Him, and not by the contrary. And we ought not rather to fear men but God. For this cause, if ye do these things, the Lord said, Though ye be gathered together with Me in My bosom, and do not My commandments, I will cast you away and will say unto you, Depart from Me, I know you not whence ye are, ye workers of iniquity.
 
 So then, my brethren, let us contend, knowing that the contest is nigh at hand, and that, while many resort to the corruptible contests, yet not all are crowned, but only they that have toiled hard and contended bravely. Let us then contend that we all may be crowned. Wherefore let us run in the straight course, the incorruptible contest. And let us resort to it in throngs and contend, that we may also be crowned. And if we cannot all be crowned, let us at least come near to the crown. We ought to know that he which contendeth in the corruptible contest, if he be found dealing corruptly with it, is first flogged. and then removed and driven out of the race course. What think ye? What shall be done to him that hath dealt corruptly with the contest of incorruption? For as concerning them that have not kept the seal, He saith, Their worm shall not die, and their fire shall not be quenched, and they shall be for a spectacle unto all flesh.
+
+## big_reading_1.responsory
+{R.} I delight to do your will, my God. {*} Yes, your law is within my heart.\
+{V.} I have proclaimed glad news of righteousness in the great assembly {*} Yes, your law is within my heart.
+
+## big_reading_2.responsory
+{R.} Sing to the LORD a new song! {*} Sing to the LORD, all the earth.\
+{V.} Proclaim his salvation from day to day! {*} Sing to the LORD, all the earth.
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

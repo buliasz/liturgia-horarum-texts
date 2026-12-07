@@ -3,8 +3,11 @@ season-week: ordinary-week-24
 psalter-week: 4
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - imitation-of-christ-benham
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -37,3 +40,52 @@ They will also bring up a company against you, and they will stone you with ston
 “‘“Because you have not remembered the days of your youth, but have raged against me in all these things; therefore, behold, I also will bring your way on your head,” says the Lord GOD: “and you shall not commit this lewdness with all your abominations.”’”
 
 “‘For the Lord GOD says: “I will also deal with you as you have done, who have despised the oath in breaking the covenant. Nevertheless I will remember my covenant with you in the days of your youth, and I will establish an everlasting covenant with you. Then you will remember your ways and be ashamed when you receive your sisters, your elder sisters and your younger; and I will give them to you for daughters, but not by your covenant. I will establish my covenant with you. Then you will know that I am the LORD; that you may remember, and be confounded, and never open your mouth any more because of your shame, when I have forgiven you all that you have done,” says the Lord GOD.’”
+
+## big_reading_2.title
+From the Imitation of Christ
+
+## big_reading_2.address
+3, 35
+
+## big_reading_2.text
+“My Son, thou art never secure in this life, but thy spiritual armour will always be needful for thee as long as thou livest. Thou dwellest among foes, and art attacked on the right hand and on the left. If therefore thou use not on all sides the shield of patience, thou wilt not remain long unwounded. Above all, if thou keep not thy heart fixed upon Me with steadfast purpose to bear all things for My sake, thou shalt not be able to bear the fierceness of the attack, nor to attain to the victory of the blessed. Therefore must thou struggle bravely all thy life through, and put forth a strong hand against those things which oppose thee. For to him that overcometh is the hidden manna given, but great misery is reserved for the slothful.
+
+“If thou seek rest in this life, how then wilt thou attain unto the rest which is eternal? Set not thyself to attain much rest, but much patience. Seek the true peace, not in earth but in heaven, not in man nor in any created thing, but in God alone. For the love of God thou must willingly undergo all things, whether labours or sorrows, temptations, vexations, anxieties, necessities, infirmities, injuries, gainsayings, rebukes, humiliations, confusions, corrections, despisings; these things help unto virtue, these things prove the scholar of Christ; these things fashion the heavenly crown. I will give thee an eternal reward for short labour, and infinite glory for transient shame.
+
+“Thinkest thou that thou shalt always have spiritual consolations at thy will? My Saints had never such, but instead thereof manifold griefs, and divers temptations, and heavy desolations. But patiently they bore themselves in all, and trusted in God more than in themselves, knowing that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us. Wouldst thou have that immediately which many have hardly attained unto after many tears and hard labours? Wait for the Lord, quit thyself like a man and be strong; be not faint-hearted, nor go aside from Me, but constantly devote thy body and soul to the glory of God. I will reward thee plenteously, I will be with thee in trouble.”
+
+## big_reading_1.responsory
+{R.} Know that the LORD, he is God. {*} It is he who has made us, and we are his.\
+{V.} We are his people, and the sheep of his pasture {*} It is he who has made us, and we are his.
+
+## big_reading_2.responsory
+{R.} In you, LORD, I take refuge. {*} Let me never be disappointed.\
+{V.} Deliver me in your righteousness {*} Let me never be disappointed.
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

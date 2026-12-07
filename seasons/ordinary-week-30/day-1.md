@@ -3,9 +3,11 @@ season-week: ordinary-week-30
 psalter-week: 2
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -76,3 +78,39 @@ Look ye, brethren, lest His benefits, which are many, turn unto judgment to all 
 Now all these things the faith which is in Christ confirmeth: for He Himself through the Holy Spirit thus inviteth us: Come, my children, hearken unto Me, I will teach you the fear of the Lord. What man is he that desireth life and loveth to see good days? Make thy tongue to cease from evil, and thy lips that they speak no guile. Turn aside from evil and do good. Seek peace and ensue it.
 
 The Father, who is pitiful in all things, and ready to do good, hath compassion on them that fear Him, and kindly and lovingly bestoweth His favors on them that draw nigh unto Him with a single mind. Wherefore let us not be double-minded, neither let our soul indulge in idle humors respecting His exceeding and glorious gifts.
+
+## big_reading_1.responsory
+{R.} I delight to do your will, my God. {*} Yes, your law is within my heart.\
+{V.} I have proclaimed glad news of righteousness in the great assembly {*} Yes, your law is within my heart.
+
+## big_reading_2.responsory
+{R.} Sing to the LORD a new song! {*} Sing to the LORD, all the earth.\
+{V.} Proclaim his salvation from day to day! {*} Sing to the LORD, all the earth.
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

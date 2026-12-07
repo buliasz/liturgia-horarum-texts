@@ -3,8 +3,11 @@ season-week: ordinary-week-28
 psalter-week: 4
 weekday: 6
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -33,3 +36,48 @@ Then those who feared the LORD spoke one with another; and the LORD listened and
 “Remember the law of Moses my servant, which I commanded to him in Horeb for all Israel, even statutes and ordinances.
 
 Behold, I will send you Elijah the prophet before the great and terrible day of the LORD comes. He will turn the hearts of the fathers to the children and the hearts of the children to their fathers, lest I come and strike the earth with a curse.”
+
+## big_reading_2.title
+From the Confessions of Saint Augustine, bishop
+
+## big_reading_2.address
+9, 18
+
+## big_reading_2.text
+And yet—as Thine handmaid related to me, her son—there had stolen upon her a love of wine. For when she, as being a sober maiden, was as usual bidden by her parents to draw wine from the cask, the vessel being held under the opening, before she poured the wine into the bottle, she would wet the tips of her lips with a little, for more than that her inclination refused. For this she did not from any craving for drink, but out of the overflowing buoyancy of her time of life, which bubbles up with sportiveness, and is, in youthful spirits, wont to be repressed by the gravity of elders. And so unto that little, adding daily littles (for “he that contemneth small things shall fall by little and little”), she contracted such a habit as, to drink off eagerly her little cup nearly full of wine. Where, then, was the sagacious old woman with her earnest restraint? Could anything prevail against a secret disease if Thy medicine, O Lord, did not watch over us? Father, mother, and nurturers absent, Thou present, who hast created, who callest, who also by those who are set over us workest some good for the salvation of our souls, what didst Thou at that time, O my God? How didst Thou heal her? How didst Thou make her whole? Didst Thou not out of another woman’s soul evoke a hard and bitter insult, as a surgeon’s knife from Thy secret store, and with one thrust remove all that putrefaction? For the maidservant who used to accompany her to the cellar, falling out, as it happens, with her little mistress, when she was alone with her, cast in her teeth this vice, with very bitter insult, calling her a “wine-bibber.” Stung by this taunt, she perceived her foulness, and immediately condemned and renounced it. Even as friends by their flattery pervert, so do enemies by their taunts often correct us. Yet Thou renderest not unto them what Thou dost by them, but what was proposed by them. For she, being angry, desired to irritate her young mistress, not to cure her; and did it in secret, either because the time and place of the dispute found them thus, or perhaps lest she herself should be exposed to danger for disclosing it so late. But Thou, Lord, Governor of heavenly and earthly things, who convertest to Thy purposes the deepest torrents, and disposest the turbulent current of the ages, healest one soul by the unsoundness of another; lest any man, when he remarks this, should attribute it unto his own power if another, whom he wishes to be reformed, is so through a word of his.
+
+## big_reading_1.responsory
+{R.} Happy is he who has the God of Jacob for his help, {*} whose hope is in the LORD, his God.\
+{V.} Who made heaven and earth {*} whose hope is in the LORD, his God.
+
+## big_reading_2.responsory
+{R.} The LORD is my rock, my fortress, and my deliverer; {*} my God, my rock, in whom I take refuge.\
+{V.} My shield, and the horn of my salvation, my high tower {*} my God, my rock, in whom I take refuge.
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

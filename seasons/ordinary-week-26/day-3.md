@@ -3,9 +3,11 @@ season-week: ordinary-week-26
 psalter-week: 2
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -37,3 +39,39 @@ I exhort you all therefore to be obedient unto the word of righteousness and to 
 Stand fast therefore in these things and follow the example of the Lord, being firm in the faith and immovable, in love of the brotherhood kindly affectioned one to another, partners with the truth, forestalling one another in the gentleness of the Lord, despising no man. When ye are able to do good, defer it not, for Pitifulness delivereth from death. Be ye all subject one to another, having your conversation unblamable among the gentiles, that from your good works both ye may receive praise and the Lord may not be blasphemed in you. But woe to him through whom the name of the Lord is blasphemed. Therefore teach all men soberness, in which ye yourselves also walk.
 
 I was exceedingly grieved for Valens, who aforetime was a presbyter among you, because he is so ignorant of the office which was given unto him. I warn you therefore that ye refrain from covetousness, and that ye be pure and truthful. Refrain from all evil. But he who cannot govern himself in these things, how doth he enjoin this upon another? If a man refrain not from covetousness, he shall be defiled by idolatry, and shall be judged as one of the Gentiles who know not the judgment of the Lord, Nay, know we not, that the saints shall judge the world, as Paul teacheth? But I have not found any such thing in you, neither have heard thereof, among whom the blessed Paul labored, who were his letters in the beginning. For he boasteth of you in all those churches which alone at that time knew God; for we knew Him not as yet. Therefore I am exceedingly grieved for him and for his wife, unto whom may the Lord grant true repentance. Be ye therefore yourselves also sober herein, and hold not such as enemies but restore them as frail and erring members, that ye may save the whole body of you. For so doing, ye do edify one another.
+
+## big_reading_1.responsory
+{R.} See if there is any wicked way in me, {*} and lead me in the everlasting way.\
+{V.} Search me, God, and know my heart {*} and lead me in the everlasting way.
+
+## big_reading_2.responsory
+{R.} The LORD is gracious, merciful, {*} slow to anger, and of great loving kindness.\
+{V.} The LORD is good to all {*} slow to anger, and of great loving kindness.
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

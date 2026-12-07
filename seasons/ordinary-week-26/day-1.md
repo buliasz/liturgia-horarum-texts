@@ -3,9 +3,11 @@ season-week: ordinary-week-26
 psalter-week: 2
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -33,3 +35,39 @@ These things, brethren, I write unto you concerning righteousness, not because I
 But the love of money is the beginning of all troubles. Knowing therefore that we brought nothing into the world neither can we carry anything out, let us arm ourselves with the armor of righteousness, and let us teach ourselves first to walk in the commandment of the Lord; and then our wives also, to walk in the faith that hath been given unto them and in love and purity, cherishing their own husbands in all truth and loving all men equally in all chastity, and to train their children in the training of the fear of God. Our widows must be sober-minded as touching the faith of the Lord, making intercession without ceasing for all men, abstaining from all calumny, evil speaking, false witness, love of money, and every evil thing, knowing that they are God’s altar, and that all sacrifices are carefully inspected, and nothing escapeth Him either of their thoughts or intents or any of the secret things of the heart.
 
 Knowing then that God is not mocked, we ought to walk worthily of His commandment and His glory. In like manner deacons should be blameless in the presence of His righteousness, as deacons of God and Christ and not of men; not calumniators, not double-tongued, not lovers of money, temperate in all things, compassionate, diligent, walking according to the truth of the Lord who became a minister (deacon) of all. For if we be well pleasing unto Him in this present world, we shall receive the future world also, according as He promised us to raise us from the dead, and that if we conduct ourselves worthily of Him we shall also reign with Him, if indeed we have faith.
+
+## big_reading_1.responsory
+{R.} I delight to do your will, my God. {*} Yes, your law is within my heart.\
+{V.} I have proclaimed glad news of righteousness in the great assembly {*} Yes, your law is within my heart.
+
+## big_reading_2.responsory
+{R.} Sing to the LORD a new song! {*} Sing to the LORD, all the earth.\
+{V.} Proclaim his salvation from day to day! {*} Sing to the LORD, all the earth.
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

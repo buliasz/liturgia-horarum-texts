@@ -3,9 +3,11 @@ season-week: ordinary-week-18
 psalter-week: 2
 weekday: 2
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -47,3 +49,39 @@ From the letter attributed to Barnabas
 For to this end the Lord endured to deliver His flesh unto corruption, that by the remission of sins we might be cleansed, which cleansing is through the blood of His sprinkling. For the scripture concerning Him containeth some things relating to Israel, and some things relating to us. And it speaketh thus; He was wounded for our transgressions, and He hath been bruised for our sins; by His stripes we were healed. As a sheep He was led to the slaughter, and as a lamb is dumb before his shearer. We ought therefore to be very thankful unto the Lord, for that He both revealed unto us the past, and made us wise in the present, and as regards the future we are not without understanding. Now the scripture saith; Not unjustly is the net spread for the birds. He meaneth this that a man shall justly perish, who having the knowledge of the way of righteousness forceth himself into the way of darkness. There is yet this also, my brethren; if the Lord endured to suffer for our souls, though He was Lord of the whole world, unto whom God said from the foundation of the world, Let us make man after our image and likeness, how then did He endure to suffer at the hand of men? Understand ye. The prophets, receiving grace from Him, prophesied concerning Him. But He Himself endured that He might destroy death and show forth the resurrection of the dead, for that He must needs be manifested in the flesh; that at the same time He might redeem the promise made to the fathers, and by preparing the new people for Himself might show, while He was on earth, that having brought about the resurrection He will Himself exercise judgment. Yea and further, He preached teaching Israel and performing so many wonders and miracles, and He loved him exceedingly.
 
 Forasmuch then as He renewed us in the remission of sins, He made us to be a new type, so that we should have the soul of children, as if He were recreating us. For the scripture saith concerning us, how He saith to the Son; Let us make man after our image and after our likeness, and let them rule over the beasts of the earth and the fowls of the heaven and the fishes of the sea. And the Lord said when He saw the fair creation of us men; Increase and multiply and fill the earth. These words refer to the Son. Again I will shew thee how the Lord speaketh concerning us. He made a second creation at the last; and the Lord saith; Behold I make the last things as the first. In reference to this then the prophet preached; Enter into a land flowing with milk and honey, and be lords over it. Behold then we have been created anew, as He saith again in another prophet; Behold, saith the Lord, I will take out from these, that is to say, from those whom the Spirit of the Lord foresaw, their stony hearts, and will put into them hearts of flesh; for He Himself was to be manifested in the flesh and to dwell in us. For a holy temple unto the Lord, my brethren, is the abode of our heart. For the Lord saith again; For wherein shall I appear unto the Lord my God and be glorified? I will make confession unto Thee in the assembly of my brethren, and I will sing unto Thee in the midst of the assembly of the saints. We therefore are they whom He brought into the good land.
+
+## big_reading_1.responsory
+{R.} Teach me your way, LORD. {*} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name {*} I will walk in your truth.
+
+## big_reading_2.responsory
+{R.} My help comes from the LORD, {*} who made heaven and earth.\
+{V.} I will lift up my eyes to the hills {*} who made heaven and earth.
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

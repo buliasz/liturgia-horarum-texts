@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Oh come, let’s sing to the LORD. Let’s shout aloud to the rock of our salvation!
 
 # office-of-readings
 
@@ -54,6 +59,9 @@ Hear us, coequal Son;
 Who reignest with the Holy Ghost,
 While ceaseless ages run.
 
+## psalm_1.opening_antiphon
+Bless the LORD, my soul. The LORD, my God, you are very great.
+
 ## psalm_1.psalm_name
 Psalm 104:1-12
 
@@ -86,6 +94,12 @@ They give drink to every animal of the field.
 The birds of the sky nest by them.
   They sing among the branches.
 
+## psalm_1.closing_antiphon
+Bless the LORD, my soul. The LORD, my God, you are very great.
+
+## psalm_2.opening_antiphon
+He waters the mountains from his rooms.
+
 ## psalm_2.psalm_name
 Psalm 104:13-23
 
@@ -114,6 +128,12 @@ The sun rises, and they steal away,
   and lie down in their dens.
 Man goes out to his work,
   to his labor until the evening.
+
+## psalm_2.closing_antiphon
+He waters the mountains from his rooms.
+
+## psalm_3.opening_antiphon
+LORD, how many are your works!
 
 ## psalm_3.psalm_name
 Psalm 104:24-35
@@ -148,6 +168,13 @@ Let sinners be consumed out of the earth.
   Bless the LORD, my soul.
   Praise the LORD!
 
+## psalm_3.closing_antiphon
+LORD, how many are your works!
+
+## verset
+<div>{V.} Your word is a lamp to my feet.\</div>
+<div>{R.} And a light for my path.\\</div>
+
 # morning-prayer
 
 ## hymn
@@ -165,6 +192,9 @@ Father supreme! this grace on us confer;
 And Thou, O Son by an eternal birth!
 With Thee, coequal Spirit Comforter!
 Whose glory fills the earth.
+
+## psalm_1.opening_antiphon
+Give thanks to the LORD, for he is good.
 
 ## psalm_1.psalm_name
 Psalm 118
@@ -231,6 +261,12 @@ You are my God, and I will give thanks to you.
 Oh give thanks to the LORD, for he is good,
   for his loving kindness endures forever.
 
+## psalm_1.closing_antiphon
+Give thanks to the LORD, for he is good.
+
+## psalm_2.opening_antiphon
+Blessed are you, O Lord, you God of our fathers, to be praised and exalted above all forever!
+
 ## psalm_2.psalm_name
 Canticle (Dan 3:52-57)
 
@@ -241,6 +277,12 @@ Blessed are you in the temple of your holy glory, to be praised and glorified ab
 Blessed are you who see the depths and sit upon the cherubim, to be praised and exalted above all forever.
 Blessed are you on the throne of your kingdom, to be praised and extolled above all forever!
 Blessed are you in the firmament of heaven, to be praised and glorified forever!
+
+## psalm_2.closing_antiphon
+Blessed are you, O Lord, you God of our fathers, to be praised and exalted above all forever!
+
+## psalm_3.opening_antiphon
+Praise the LORD! Praise God in his sanctuary!
 
 ## psalm_3.psalm_name
 Psalm 150
@@ -260,11 +302,47 @@ Praise him with loud cymbals!
 Let everything that has breath praise the LORD!
   Praise the LORD!
 
+## psalm_3.closing_antiphon
+Praise the LORD! Praise God in his sanctuary!
+
 ## reading_address
 Ezek 36:25-27
 
 ## reading
 I will sprinkle clean water on you, and you will be clean. I will cleanse you from all your filthiness and from all your idols. I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh. I will put my Spirit within you, and cause you to walk in my statutes. You will keep my ordinances and do them.
+
+## responsory
+{V.} I will exalt you, my God, the King. {*} I will praise your name forever and ever.\
+{R.} I will exalt you, my God, the King. {/} I will praise your name forever and ever.\
+{V.} Every day I will praise you.\
+{R.} I will praise your name forever and ever.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} I will exalt you, my God, the King. {/} I will praise your name forever and ever.
+
+## opening_canticle_antiphon
+Blessed be the Lord, the God of Israel, for he has visited and redeemed his people.
+
+## closing_canticle_antiphon
+Blessed be the Lord, the God of Israel, for he has visited and redeemed his people.
+
+## intercessions
+On this day of the resurrection let us praise Christ, the Lord of life, and pray to him\
+//Risen Lord, give us your life.//\\
+
+Lord Jesus, on the first day of the week you rose from the dead,\
+{**-**} make this day holy for us and for the whole Church.\\
+
+You came to the disciples behind locked doors,\
+{**-**} open our hearts to your peace.\\
+
+You made yourself known in the breaking of the bread,\
+{**-**} let us recognize you in the Eucharist and in one another.\\
+
+You sent your apostles to every nation,\
+{**-**} make us faithful witnesses of your rising.\\
+
+You are the firstborn from the dead,\
+{**-**} give hope to all who are weary and burdened.\\
 
 # terce
 
@@ -284,6 +362,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD is my shepherd; I shall lack nothing.
+
 ## psalm_1.psalm_name
 Psalm 23
 
@@ -305,6 +386,12 @@ You anoint my head with oil.
 Surely goodness and loving kindness shall follow me all the days of my life,
   and I will dwell in the LORD’s house forever.
 
+## psalm_1.closing_antiphon
+The LORD is my shepherd; I shall lack nothing.
+
+## psalm_2.opening_antiphon
+In Judah, God is known. His name is great in Israel.
+
 ## psalm_2.psalm_name
 Psalm 76:2-7
 
@@ -323,6 +410,12 @@ Valiant men lie plundered,
 At your rebuke, God of Jacob,
   both chariot and horse are cast into a dead sleep.
 
+## psalm_2.closing_antiphon
+In Judah, God is known. His name is great in Israel.
+
+## psalm_3.opening_antiphon
+You, even you, are to be feared.
+
 ## psalm_3.psalm_name
 Psalm 76:8-13
 
@@ -340,11 +433,18 @@ Make vows to the LORD your God, and fulfill them!
 He will cut off the spirit of princes.
   He is feared by the kings of the earth.
 
+## psalm_3.closing_antiphon
+You, even you, are to be feared.
+
 ## reading_address
 Rom 5:1-2, 5
 
 ## reading
 Being therefore justified by faith, we have peace with God through our Lord Jesus Christ; through whom we also have our access by faith into this grace in which we stand. We rejoice in hope of the glory of God. and hope doesn’t disappoint us, because God’s love has been poured into our hearts through the Holy Spirit who was given to us.
+
+## verset
+<div>{V.} This is the day that the LORD has made.\</div>
+<div>{R.} We will rejoice and be glad in it!\\</div>
 
 # sext
 
@@ -364,6 +464,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD is my shepherd; I shall lack nothing.
+
 ## psalm_1.psalm_name
 Psalm 23
 
@@ -385,6 +488,12 @@ You anoint my head with oil.
 Surely goodness and loving kindness shall follow me all the days of my life,
   and I will dwell in the LORD’s house forever.
 
+## psalm_1.closing_antiphon
+The LORD is my shepherd; I shall lack nothing.
+
+## psalm_2.opening_antiphon
+In Judah, God is known. His name is great in Israel.
+
 ## psalm_2.psalm_name
 Psalm 76:2-7
 
@@ -403,6 +512,12 @@ Valiant men lie plundered,
 At your rebuke, God of Jacob,
   both chariot and horse are cast into a dead sleep.
 
+## psalm_2.closing_antiphon
+In Judah, God is known. His name is great in Israel.
+
+## psalm_3.opening_antiphon
+You, even you, are to be feared.
+
 ## psalm_3.psalm_name
 Psalm 76:8-13
 
@@ -420,11 +535,18 @@ Make vows to the LORD your God, and fulfill them!
 He will cut off the spirit of princes.
   He is feared by the kings of the earth.
 
+## psalm_3.closing_antiphon
+You, even you, are to be feared.
+
 ## reading_address
 Rom 8:26
 
 ## reading
 In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered.
+
+## verset
+<div>{V.} The heavens declare the glory of God.\</div>
+<div>{R.} The expanse shows his handiwork.\\</div>
 
 # none
 
@@ -444,6 +566,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD is my shepherd; I shall lack nothing.
+
 ## psalm_1.psalm_name
 Psalm 23
 
@@ -465,6 +590,12 @@ You anoint my head with oil.
 Surely goodness and loving kindness shall follow me all the days of my life,
   and I will dwell in the LORD’s house forever.
 
+## psalm_1.closing_antiphon
+The LORD is my shepherd; I shall lack nothing.
+
+## psalm_2.opening_antiphon
+In Judah, God is known. His name is great in Israel.
+
 ## psalm_2.psalm_name
 Psalm 76:2-7
 
@@ -483,6 +614,12 @@ Valiant men lie plundered,
 At your rebuke, God of Jacob,
   both chariot and horse are cast into a dead sleep.
 
+## psalm_2.closing_antiphon
+In Judah, God is known. His name is great in Israel.
+
+## psalm_3.opening_antiphon
+You, even you, are to be feared.
+
 ## psalm_3.psalm_name
 Psalm 76:8-13
 
@@ -500,11 +637,18 @@ Make vows to the LORD your God, and fulfill them!
 He will cut off the spirit of princes.
   He is feared by the kings of the earth.
 
+## psalm_3.closing_antiphon
+You, even you, are to be feared.
+
 ## reading_address
 2 Cor 1:21-22
 
 ## reading
 Now he who establishes us with you in Christ and anointed us is God, who also sealed us and gave us the down payment of the Spirit in our hearts.
+
+## verset
+<div>{V.} Sing aloud to God, our strength!\</div>
+<div>{R.} Make a joyful shout to the God of Jacob!\\</div>
 
 # evening-prayer
 
@@ -524,6 +668,9 @@ And Holy Spirit, Three in One;
 As ever was in ages past,
 And shall be so while ages last.
 
+## psalm_1.opening_antiphon
+The LORD says to my Lord, Sit at my right hand.
+
 ## psalm_1.psalm_name
 Psalm 110:1-5, 7
 
@@ -540,6 +687,12 @@ The Lord is at your right hand.
   He will crush kings in the day of his wrath.
 He will drink of the brook on the way;
   therefore he will lift up his head.
+
+## psalm_1.closing_antiphon
+The LORD says to my Lord, Sit at my right hand.
+
+## psalm_2.opening_antiphon
+Not to us, LORD, not to us, but to your name give glory.
 
 ## psalm_2.psalm_name
 Psalm 115
@@ -586,6 +739,12 @@ but we will bless the LORD,
   from this time forward and forever more.
 Praise the LORD!
 
+## psalm_2.closing_antiphon
+Not to us, LORD, not to us, but to your name give glory.
+
+## psalm_3.opening_antiphon
+Hallelujah! Salvation, power, and glory belong to our God.
+
 ## psalm_3.psalm_name
 Canticle (Rev 19:1-7)
 
@@ -601,11 +760,47 @@ A voice came from the throne, saying, “Give praise to our God, all you his ser
 I heard something like the voice of a great multitude, and like the voice of many waters, and like the voice of mighty thunders, saying, “Hallelujah! For the Lord our God, the Almighty, reigns!
 Let’s rejoice and be exceedingly glad, and let’s give the glory to him. For the wedding of the Lamb has come, and his wife has made herself ready.”
 
+## psalm_3.closing_antiphon
+Hallelujah! Salvation, power, and glory belong to our God.
+
 ## reading_address
 2 Thess 2:13-14
 
 ## reading
 But we are bound to always give thanks to God for you, brothers loved by the Lord, because God chose you from the beginning for salvation through sanctification of the Spirit and belief in the truth, to which he called you through our Good News, for the obtaining of the glory of our Lord Jesus Christ.
+
+## responsory
+{V.} LORD, how many are your works! {*} In wisdom, you have made them all.\
+{R.} LORD, how many are your works! {/} In wisdom, you have made them all.\
+{V.} The earth is full of your riches.\
+{R.} In wisdom, you have made them all.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} LORD, how many are your works! {/} In wisdom, you have made them all.
+
+## opening_canticle_antiphon
+My soul magnifies the Lord. My spirit has rejoiced in God my Savior.
+
+## closing_canticle_antiphon
+My soul magnifies the Lord. My spirit has rejoiced in God my Savior.
+
+## intercessions
+At the end of the Lord's day let us give thanks to Christ, who is risen, and pray\
+//Stay with us, Lord.//\\
+
+Lord Jesus, you walked with two disciples on the road to Emmaus,\
+{**-**} walk with us and explain to us the Scriptures.\\
+
+The evening came and you stayed with them,\
+{**-**} stay with all who are afraid of the night.\\
+
+You breathed the Holy Spirit upon your apostles,\
+{**-**} give the Church the courage to forgive and to reconcile.\\
+
+You have prepared a place for us in your Father's house,\
+{**-**} keep our hearts set on what is above.\\
+
+You are the resurrection and the life,\
+{**-**} bring into your light all who have died in the hope of rising.\\
 
 # night-prayer
 
@@ -624,6 +819,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+He who dwells in the secret place of the Most High.
 
 ## psalm_1.psalm_name
 Psalm 91
@@ -665,8 +863,14 @@ He will call on me, and I will answer him.
 I will satisfy him with long life,
   and show him my salvation.”
 
+## psalm_1.closing_antiphon
+He who dwells in the secret place of the Most High.
+
 ## reading_address
 Rev 22:4-5
 
 ## reading
 They will see his face, and his name will be on their foreheads. There will be no night, and they need no lamp light or sun light; for the Lord God will illuminate them. They will reign forever and ever.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

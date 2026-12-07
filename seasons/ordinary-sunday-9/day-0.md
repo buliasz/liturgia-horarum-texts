@@ -3,9 +3,11 @@ season-week: ordinary-sunday-9
 psalter-week: 1
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -91,3 +93,39 @@ Great art Thou, O Lord, and greatly to be praised; great is Thy power, and of Th
 And how shall I call upon my God—my God and my Lord? For when I call on Him I ask Him to come into me. And what place is there in me into which my God can come—into which God can come, even He who made heaven and earth? Is there anything in me, O Lord my God, that can contain Thee? Do indeed the very heaven and the earth, which Thou hast made, and in which Thou hast made me, contain Thee? Or, as nothing could exist without Thee, doth whatever exists contain Thee? Why, then, do I ask Thee to come into me, since I indeed exist, and could not exist if Thou wert not in me? Because I am not yet in hell, though Thou art even there; for “if I go down into hell Thou art there.” I could not therefore exist, could not exist at all, O my God, unless Thou wert in me. Or should I not rather say, that I could not exist unless I were in Thee from whom are all things, by whom are all things, in whom are all things? Even so, Lord; even so. Where do I call Thee to, since Thou art in me, or whence canst Thou come into me? For where outside heaven and earth can I go that from thence my God may come into me who has said, I fill heaven and earth”?
 
 Oh! how shall I find rest in Thee? Who will send Thee into my heart to inebriate it, so that I may forget my woes, and embrace Thee my only good? What art Thou to me? Have compassion on me, that I may speak. What am I to Thee that Thou demandest my love, and unless I give it Thee art angry, and threatenest me with great sorrows? Is it, then, a light sorrow not to love Thee? Alas! alas! tell me of Thy compassion, O Lord my God, what Thou art to me. “Say unto my soul, I am thy salvation.” So speak that I may hear. Behold, Lord, the ears of my heart are before Thee; open Thou them, and “say unto my soul, I am thy salvation.” When I hear, may I run and lay hold on Thee. Hide not Thy face from me. Let me die, lest I die, if only I may see Thy face.
+
+## big_reading_1.responsory
+{R.} Your word is a lamp to my feet, {*} and a light for my path.\
+{V.} I have sworn, and have confirmed it {*} and a light for my path.
+
+## big_reading_2.responsory
+{R.} The LORD is my light and my salvation. {*} Whom shall I fear?\
+{V.} The LORD is the strength of my life {*} Whom shall I fear?
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

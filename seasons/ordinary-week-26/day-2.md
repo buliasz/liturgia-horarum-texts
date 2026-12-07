@@ -3,9 +3,11 @@ season-week: ordinary-week-26
 psalter-week: 2
 weekday: 2
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -35,3 +37,39 @@ And the presbyters also must be compassionate, merciful towards all men, turning
 For every one who shall not confess that Jesus Christ is come in the flesh, is antichrist: and whosoever shall not confess the testimony of the Cross, is of the devil; and whosoever shall pervert the oracles of the Lord to his own lusts and say that there is neither resurrection nor judgment, that man is the firstborn of Satan. Wherefore let us forsake the vain doing of the many and their false teachings, and turn unto the word which was delivered unto us from the beginning, being sober unto prayer and constant in fastings, entreating the all-seeing God with supplications that He bring us not into temptation, according as the Lord said, The Spirit is indeed willing, but the flesh is weak.
 
 Let us therefore without ceasing hold fast by our hope and by the earnest of our righteousness, which is Jesus Christ who took up our sins in His own body upon the tree, who did no sin, neither was guile found in His mouth, but for our sakes He endured all things, that we might live in Him. Let us therefore become imitators of His endurance; and if we should suffer for His name’s sake, let us glorify Him. For He gave this example to us in His own person, and we believed this.
+
+## big_reading_1.responsory
+{R.} Teach me your way, LORD. {*} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name {*} I will walk in your truth.
+
+## big_reading_2.responsory
+{R.} My help comes from the LORD, {*} who made heaven and earth.\
+{V.} I will lift up my eyes to the hills {*} who made heaven and earth.
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

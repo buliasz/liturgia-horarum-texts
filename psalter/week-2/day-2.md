@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Sing to the LORD a new song! Sing to the LORD, all the earth.
 
 # office-of-readings
 
@@ -28,6 +33,9 @@ Father supreme! this grace on us confer,
 And Thou, O Son by an eternal birth!
 With Thee, coequal Spirit Comforter!
 Whose glory fills the earth.
+
+## psalm_1.opening_antiphon
+Don’t fret because of evildoers.
 
 ## psalm_1.psalm_name
 Psalm 37:1-11
@@ -56,6 +64,12 @@ For yet a little while, and the wicked will be no more.
   Yes, though you look for his place, he isn’t there.
 But the humble shall inherit the land,
   and shall delight themselves in the abundance of peace.
+
+## psalm_1.closing_antiphon
+Don’t fret because of evildoers.
+
+## psalm_2.opening_antiphon
+The wicked plots against the just.
 
 ## psalm_2.psalm_name
 Psalm 37:12-29
@@ -105,6 +119,12 @@ For the LORD loves justice,
 The righteous shall inherit the land,
   and live in it forever.
 
+## psalm_2.closing_antiphon
+The wicked plots against the just.
+
+## psalm_3.opening_antiphon
+The mouth of the righteous talks of wisdom.
+
 ## psalm_3.psalm_name
 Psalm 37:30-40
 
@@ -135,6 +155,13 @@ The LORD helps them and rescues them.
   He rescues them from the wicked and saves them,
   because they have taken refuge in him.
 
+## psalm_3.closing_antiphon
+The mouth of the righteous talks of wisdom.
+
+## verset
+<div>{V.} The entrance of your words gives light.\</div>
+<div>{R.} It gives understanding to the simple.\\</div>
+
 # morning-prayer
 
 ## hymn
@@ -163,6 +190,9 @@ And to his only Son;
 The same, O Holy Ghost! to Thee,
 While ceaseless ages run.
 
+## psalm_1.opening_antiphon
+Vindicate me, God, and plead my cause against an ungodly nation.
+
 ## psalm_1.psalm_name
 Psalm 43
 
@@ -183,6 +213,12 @@ Why are you in despair, my soul?
 Hope in God!
   For I shall still praise him:
   my Savior, my helper, and my God.
+
+## psalm_1.closing_antiphon
+Vindicate me, God, and plead my cause against an ungodly nation.
+
+## psalm_2.opening_antiphon
+In the middle of my life I go into the gates of Sheol.
 
 ## psalm_2.psalm_name
 Canticle (Isa 38:10-14, 17-20)
@@ -216,6 +252,12 @@ The living, the living, he shall praise you, as I do today.
   The father shall make known your truth to the children.
 The LORD will save me.
   Therefore we will sing my songs with stringed instruments all the days of our life in the LORD’s house.
+
+## psalm_2.closing_antiphon
+In the middle of my life I go into the gates of Sheol.
+
+## psalm_3.opening_antiphon
+Praise waits for you, God, in Zion.
 
 ## psalm_3.psalm_name
 Psalm 65
@@ -259,11 +301,47 @@ The pastures are covered with flocks.
 They shout for joy!
   They also sing.
 
+## psalm_3.closing_antiphon
+Praise waits for you, God, in Zion.
+
 ## reading_address
 1 Thess 5:4-5
 
 ## reading
 But you, brothers, aren’t in darkness, that the day should overtake you like a thief. You are all children of light and children of the day. We don’t belong to the night, nor to darkness.
+
+## responsory
+{V.} It is a good thing to give thanks to the LORD, {*} to sing praises to your name, Most High.\
+{R.} It is a good thing to give thanks to the LORD, {/} to sing praises to your name, Most High.\
+{V.} To proclaim your loving kindness in the morning.\
+{R.} To sing praises to your name, Most High.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} It is a good thing to give thanks to the LORD, {/} to sing praises to your name, Most High.
+
+## opening_canticle_antiphon
+To grant to us that we, being delivered out of the hand of our enemies, should serve him without fear.
+
+## closing_canticle_antiphon
+To grant to us that we, being delivered out of the hand of our enemies, should serve him without fear.
+
+## intercessions
+Christ is the light of the world. In the light of this morning let us turn to him\
+//Lord, be our light.//\\
+
+Sun of justice, you scatter the darkness of the night,\
+{**-**} scatter also the darkness of our sins.\\
+
+You walked among the sick and the poor,\
+{**-**} open our eyes to those we shall meet today.\\
+
+You spoke words of truth and of mercy,\
+{**-**} guard our tongues from every harsh word.\\
+
+You prayed to the Father at dawn,\
+{**-**} teach us to begin every work with prayer.\\
+
+You are the way to the Father,\
+{**-**} lead all who seek you along a straight path.\\
 
 # terce
 
@@ -283,6 +361,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Remember your word to your servant.
+
 ## psalm_1.psalm_name
 Psalm 119:49-56 (VII Zayin)
 
@@ -303,6 +384,12 @@ I have remembered your name, LORD, in the night,
   and I obey your law.
 This is my way,
   that I keep your precepts.
+
+## psalm_1.closing_antiphon
+Remember your word to your servant.
+
+## psalm_2.opening_antiphon
+The fool has said in his heart, “There is no God.”
 
 ## psalm_2.psalm_name
 Psalm 53
@@ -329,6 +416,12 @@ Oh that the salvation of Israel would come out of Zion!
   then Jacob shall rejoice,
   and Israel shall be glad.
 
+## psalm_2.closing_antiphon
+The fool has said in his heart, “There is no God.”
+
+## psalm_3.opening_antiphon
+Save me, God, by your name. Vindicate me in your might.
+
 ## psalm_3.psalm_name
 Psalm 54:3-6, 8-9
 
@@ -347,11 +440,18 @@ With a free will offering, I will sacrifice to you.
 For he has delivered me out of all trouble.
   My eye has seen triumph over my enemies.
 
+## psalm_3.closing_antiphon
+Save me, God, by your name. Vindicate me in your might.
+
 ## reading_address
 1 Cor 12:4-6
 
 ## reading
 Now there are various kinds of gifts, but the same Spirit. There are various kinds of service, and the same Lord. There are various kinds of workings, but the same God who works all things in all.
+
+## verset
+<div>{V.} Search me, God, and know my heart.\</div>
+<div>{R.} Try me, and know my thoughts.\\</div>
 
 # sext
 
@@ -371,6 +471,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Remember your word to your servant.
+
 ## psalm_1.psalm_name
 Psalm 119:49-56 (VII Zayin)
 
@@ -391,6 +494,12 @@ I have remembered your name, LORD, in the night,
   and I obey your law.
 This is my way,
   that I keep your precepts.
+
+## psalm_1.closing_antiphon
+Remember your word to your servant.
+
+## psalm_2.opening_antiphon
+The fool has said in his heart, “There is no God.”
 
 ## psalm_2.psalm_name
 Psalm 53
@@ -417,6 +526,12 @@ Oh that the salvation of Israel would come out of Zion!
   then Jacob shall rejoice,
   and Israel shall be glad.
 
+## psalm_2.closing_antiphon
+The fool has said in his heart, “There is no God.”
+
+## psalm_3.opening_antiphon
+Save me, God, by your name. Vindicate me in your might.
+
 ## psalm_3.psalm_name
 Psalm 54:3-6, 8-9
 
@@ -435,11 +550,18 @@ With a free will offering, I will sacrifice to you.
 For he has delivered me out of all trouble.
   My eye has seen triumph over my enemies.
 
+## psalm_3.closing_antiphon
+Save me, God, by your name. Vindicate me in your might.
+
 ## reading_address
 1 Cor 12:12-13
 
 ## reading
 For as the body is one and has many members, and all the members of the body, being many, are one body; so also is Christ. For in one Spirit we were all baptized into one body, whether Jews or Greeks, whether bond or free; and were all given to drink into one Spirit.
+
+## verset
+<div>{V.} My soul rests in God alone.\</div>
+<div>{R.} My salvation is from him.\\</div>
 
 # none
 
@@ -459,6 +581,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Remember your word to your servant.
+
 ## psalm_1.psalm_name
 Psalm 119:49-56 (VII Zayin)
 
@@ -479,6 +604,12 @@ I have remembered your name, LORD, in the night,
   and I obey your law.
 This is my way,
   that I keep your precepts.
+
+## psalm_1.closing_antiphon
+Remember your word to your servant.
+
+## psalm_2.opening_antiphon
+The fool has said in his heart, “There is no God.”
 
 ## psalm_2.psalm_name
 Psalm 53
@@ -505,6 +636,12 @@ Oh that the salvation of Israel would come out of Zion!
   then Jacob shall rejoice,
   and Israel shall be glad.
 
+## psalm_2.closing_antiphon
+The fool has said in his heart, “There is no God.”
+
+## psalm_3.opening_antiphon
+Save me, God, by your name. Vindicate me in your might.
+
 ## psalm_3.psalm_name
 Psalm 54:3-6, 8-9
 
@@ -523,11 +660,18 @@ With a free will offering, I will sacrifice to you.
 For he has delivered me out of all trouble.
   My eye has seen triumph over my enemies.
 
+## psalm_3.closing_antiphon
+Save me, God, by your name. Vindicate me in your might.
+
 ## reading_address
 1 Cor 12:24b, 25-26
 
 ## reading
 But God composed the body together, giving more abundant honor to the inferior part, that there should be no division in the body, but that the members should have the same care for one another. When one member suffers, all the members suffer with it. When one member is honored, all the members rejoice with it.
+
+## verset
+<div>{V.} I delight to do your will, my God.\</div>
+<div>{R.} Yes, your law is within my heart.\\</div>
 
 # evening-prayer
 
@@ -556,6 +700,9 @@ Father of mercies! hear our cry;
 Hear us, coequal Son!
 Who reignest with the Holy Ghost
 While ceaseless ages run.
+
+## psalm_1.opening_antiphon
+Hear this, all you peoples. Listen, all you inhabitants of the world.
 
 ## psalm_1.psalm_name
 Psalm 49:2-13
@@ -588,6 +735,12 @@ Their inward thought is that their houses will endure forever,
 But man, despite his riches, doesn’t endure.
   He is like the animals that perish.
 
+## psalm_1.closing_antiphon
+Hear this, all you peoples. Listen, all you inhabitants of the world.
+
+## psalm_2.opening_antiphon
+This is the destiny of those who are foolish.
+
 ## psalm_2.psalm_name
 Psalm 49:14-21
 
@@ -612,6 +765,12 @@ Though while he lived he blessed his soul—
 A man who has riches without understanding,
   is like the animals that perish.
 
+## psalm_2.closing_antiphon
+This is the destiny of those who are foolish.
+
+## psalm_3.opening_antiphon
+Worthy are you, our Lord and God, the Holy One, to receive the glory, the honor, and the power.
+
 ## psalm_3.psalm_name
 Canticle (Rev 4:11; 5:9, 10, 12)
 
@@ -627,11 +786,47 @@ and made us kings and priests to our God;
   and we will reign on the earth.”
 saying with a loud voice, “Worthy is the Lamb who has been killed to receive the power, wealth, wisdom, strength, honor, glory, and blessing!”
 
+## psalm_3.closing_antiphon
+Worthy are you, our Lord and God, the Holy One, to receive the glory, the honor, and the power.
+
 ## reading_address
 Rom 3:23-25a
 
 ## reading
 For all have sinned, and fall short of the glory of God; being justified freely by his grace through the redemption that is in Christ Jesus, whom God sent to be an atoning sacrifice through faith in his blood, for a demonstration of his righteousness.
+
+## responsory
+{V.} God is our refuge and strength, {*} a very present help in trouble.\
+{R.} God is our refuge and strength, {/} a very present help in trouble.\
+{V.} Therefore we won’t be afraid, though the earth changes.\
+{R.} A very present help in trouble.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} God is our refuge and strength, {/} a very present help in trouble.
+
+## opening_canticle_antiphon
+He has shown strength with his arm. He has scattered the proud in the imagination of their hearts.
+
+## closing_canticle_antiphon
+He has shown strength with his arm. He has scattered the proud in the imagination of their hearts.
+
+## intercessions
+As the evening falls let us call on Christ, who is the light that no darkness can overcome\
+//Christ, our light, hear us.//\\
+
+Lord Jesus, you are the light of the world,\
+{**-**} let your light shine in all who walk in darkness.\\
+
+You calmed the storm on the sea,\
+{**-**} bring peace to all who are troubled tonight.\\
+
+You welcomed sinners and ate with them,\
+{**-**} bring back those who have strayed from you.\\
+
+You know the needs of every family,\
+{**-**} keep our homes in your love.\\
+
+You opened paradise to the repentant thief,\
+{**-**} open the gates of your kingdom to the dead.\\
 
 # night-prayer
 
@@ -650,6 +845,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+Hear my prayer, LORD. Listen to my petitions.
 
 ## psalm_1.psalm_name
 Psalm 143:1-11
@@ -687,8 +885,14 @@ Your Spirit is good.
 Revive me, LORD, for your name’s sake.
   In your righteousness, bring my soul out of trouble.
 
+## psalm_1.closing_antiphon
+Hear my prayer, LORD. Listen to my petitions.
+
 ## reading_address
 1 Pet 5:8-9a
 
 ## reading
 Be sober and self-controlled. Be watchful. Your adversary, the devil, walks around like a roaring lion, seeking whom he may devour. Withstand him steadfast in your faith.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

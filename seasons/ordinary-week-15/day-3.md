@@ -3,9 +3,11 @@ season-week: ordinary-week-15
 psalter-week: 3
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -63,3 +65,39 @@ Is there, then, here any room left for doubt, when the Father clearly calls from
 Do not consider the merits of individuals, but the office of the priests. Or, if you look at the merits, consider the priest as Elijah. Look upon the merits of Peter also, or of Paul, who handed down to us this mystery which they had received of the Lord Jesus. To those of old a visible fire was sent that they might believe; for us who believe, the Lord works invisibly; for them that happened for a figure, for us for warning. Believe, then, that the Lord Jesus is present at the invocation of the priest, Who said: “Where two or three are, there am I also.” How much where the Church is, and where His Mysteries are, does He vouchsafe to impart His presence!
 
 You went down, then (into the water), remember what you replied to the questions, that you believe in the Father, that you believe in the Son, that you believe in the Holy Spirit. The statement there is not: I believe in a greater and in a less and in a lowest person, but you are bound by the same guarantee of your own voice, to believe in the Son in like manner as you believe in the Father; and to believe in the Holy Spirit in like manner as you believe in the Son, with this one exception, that you confess that you must believe in the cross of the Lord Jesus alone.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

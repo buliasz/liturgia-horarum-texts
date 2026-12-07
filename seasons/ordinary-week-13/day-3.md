@@ -3,9 +3,11 @@ season-week: ordinary-week-13
 psalter-week: 1
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - teresa-way-of-perfection-stanbrook
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -43,3 +45,39 @@ Is there any one, however uncultured, who would not consider beforehand how to a
 The good Jesus bids us say these words which ask that this kingdom may come in us—‘Hallowed be Thy name; Thy kingdom come.’ How great is the wisdom of our Master and our Spouse! It is well that we should all learn what we ask for when praying for this kingdom. His Majesty knew that, unless He enabled us to do so by giving us His kingdom here on earth, our natural defects would render us unfit either to hallow, praise, magnify, glorify, or extol the holy name of the eternal Father. The good Jesus therefore placed the two petitions close together. I will tell you what I understand about the matter, that you may realise what you are praying for, how eager we should be to gain it, and how we should strive to please Him Who can give it to us.
 
 Among the many other joys, the principal happiness of heaven appears to me to consist in a disregard of all earthly things and in a peace and glory that dwell in a soul which rejoices in the bliss of its companions. It lives in perfect peace and feels supreme satisfaction in seeing that all those around it honour and praise God and bless His name, and in knowing that they never offend Him. In heaven every one loves Him; the soul cares for nothing but loving Him: it cannot cease to do so because it knows Him as He is. If only we really knew Him we should do the same in this world, although not so constantly and so perfectly as in heaven; yet very differently from what we do now.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -3,9 +3,11 @@ season-week: ordinary-week-14
 psalter-week: 2
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -47,3 +49,39 @@ Ye see, dearly beloved, how great and marvelous a thing is love, and there is no
 For all our transgressions which we have committed through any of the wiles of the adversary, let us entreat that we may obtain forgiveness. Yea and they also, who set themselves up as leaders of faction and division, ought to look to the common ground of hope. For such as walk in fear and love desire that they themselves should fall into suffering rather than their neighbors; and they pronounce condemnation against themselves rather than against the harmony which hath been handed down to us nobly and righteously. For it is good for a man to make confession of his trespasses rather than to harden his heart, as the heart of those was hardened who made sedition against Moses the servant of God; whose condemnation was clearly manifest.
 
 Who therefore is noble among you? Who is compassionate? Who is fulfilled with love? Let him say; If by reason of me there be faction and strife and divisions, I retire, I depart, whither ye will, and I do that which is ordered by the people: only let the flock of Christ be at peace with its duly appointed presbyters. He that shall have done this, shall win for himself great renown in Christ, and every place will receive him: for the earth is the Lord’s and the fullness thereof. Thus have they done and will do, that live as citizens of that kingdom of God which bringeth no regrets.
+
+## big_reading_1.responsory
+{R.} Know that the LORD, he is God. {*} It is he who has made us, and we are his.\
+{V.} We are his people, and the sheep of his pasture {*} It is he who has made us, and we are his.
+
+## big_reading_2.responsory
+{R.} In you, LORD, I take refuge. {*} Let me never be disappointed.\
+{V.} Deliver me in your righteousness {*} Let me never be disappointed.
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

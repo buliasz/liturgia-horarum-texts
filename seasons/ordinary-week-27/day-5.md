@@ -3,9 +3,11 @@ season-week: ordinary-week-27
 psalter-week: 3
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -37,3 +39,39 @@ The growth of religion in the soul must be analogous to the growth of the body, 
 In like manner, it behoves Christian doctrine to follow the same laws of progress, so as to be consolidated by years, enlarged by time, refined by age, and yet, withal, to continue uncorrupt and unadulterate, complete and perfect in all the measurement of its parts, and, so to speak, in all its proper members and senses, admitting no change, no waste of its distinctive property, no variation in its limits.
 
 For example: Our forefathers in the old time sowed wheat in the Church’s field. It would be most unmeet and iniquitous if we, their descendants, instead of the genuine truth of corn, should reap the counterfeit error of tares. This rather should be the result,—there should be no discrepancy between the first and the last. From doctrine which was sown as wheat, we should reap, in the increase, doctrine of the same kind—wheat also; so that when in process of time any of the original seed is developed, and now flourishes under cultivation, no change may ensue in the character of the plant. There may supervene shape, form, variation in outward appearance, but the nature of each kind must remain the same.
+
+## big_reading_1.responsory
+{R.} Blessed are those whose ways are blameless, {*} who walk according to the LORD’s law.\
+{V.} Who seek him with their whole heart {*} who walk according to the LORD’s law.
+
+## big_reading_2.responsory
+{R.} The LORD is near to all those who call on him, {*} to all who call on him in truth.\
+{V.} He will fulfill the desire of those who fear him {*} to all who call on him in truth.
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -3,9 +3,11 @@ season-week: ordinary-week-9
 psalter-week: 1
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - library-of-the-fathers-moralia
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -84,3 +86,39 @@ Wherefore, Job, hear my speeches, and hearken to all my words. Behold, I have op
 Let us consider from what a height of pride he comes down in admonishing Job to listen to him, in saying that he had opened his mouth, in promising that his tongue would speak in his throat. For the teaching of the boastful has this peculiarity, that they cannot modestly suggest what they teach, and cannot communicate in a right manner the truths they hold rightly. For they make it plain by their words that they fancy themselves, when teaching, to be seated on some lofty eminence, and that they look upon their hearers as standing far beneath them, as on lower ground, as persons whom they hardly deign to address, not in the tone of advice, but of authority. Well does the Lord address them by the Prophet, But ye ruled them with austerity and power. For they rule with austerity and power, who are eager to correct those under them, not by calmly reasoning, but to bend them by the severity of command.
 
 But sound teaching, on the other hand, the more earnestly avoids this sin of pride in thought, the more eagerly it assails with the shafts of its words the teacher of pride himself. For it takes heed lest it be rather preaching him by a haughty demeanour, whom it assails with holy words in the hearts of its hearers. For it endeavours to state in its words, and to set forth in its doings, humility, which is the mistress and mother of all virtues, in order that it may enforce it on the disciples of truth more by its conduct than by its words. Whence Paul in speaking to the Thessalonians, as if he had forgotten the height of his own Apostleship, We became as children in the midst of you. Whence the Apostle Peter, when saying, Ever ready to satisfy every one that asketh you a reason of the hope that is in you, asserted that in the science of teaching the manner of one’s teaching is to be strictly attended to, by subjoining, But with modesty and fear, having a good conscience. But in that which the Apostle Paul says to his disciple, These things exhort and teach with all authority; he does not recommend the tyranny of power, but the authority of his life. For that is enjoined with authority which is practised before it is advised. For when conscience makes the tongue falter, it detracts from the authority of one’s talking. He did not recommend him therefore the authority of haughty words, but the confidence of good conduct. Whence it is said of the Lord, He was teaching as having authority, not as the Scribes and Pharisees. For He alone in a singular and peculiar manner spoke with sound authority, because He had committed no sins from infirmity. For He possessed that from the power of His Godhead, which He has bestowed in us through the sinlessness of His Manhood.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

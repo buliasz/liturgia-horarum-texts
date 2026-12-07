@@ -3,9 +3,11 @@ season-week: ordinary-week-14
 psalter-week: 2
 weekday: 2
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - library-of-the-fathers-expositions
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -69,3 +71,39 @@ Therefore, Brethren, above all things I exhort you to this charity, not only tow
 Again he saith, But why dost thou judge thy brother, or why dost thou set at nought thy brother? And in another place, Ye do wrong and defraud, and that your brethren. They then, who say, ye are not our brethren, call us Pagans. And therefore do they wish to rebaptize us, saying that we have not that which they give. Whence followeth their error, to deny that we are their brethren. But why said the Prophet unto us, Say ye, Ye are our brethren; except because we acknowledge in them that which we repeat not. They then, by not acknowledging our Baptism, deny that we are their Brethren; we, by not repeating theirs, but acknowledging it ours, say unto them, Ye are our brethren. Let them say, Why seek ye us? what would ye with us? Let us answer, Ye are our brethren. Let them say, Depart from us, we have no concern with you. We certainly have concern with you: we confess one Christ: in one body, under one Head, we ought to be.
 
 Brethren, we adjure you by the very bowels of that Love, by Whose milk we are nourished, by Whose bread we are strengthened, even by Christ our Lord, by His Mercy I adjure you, (for it is time that we should shew toward them great charity, abundant mercy in praying God for them, that He would give them again sober sense, that they may repent, and see that they have nothing at all to say contrary to the truth; there remaineth to them nought but only the weakness of animosity, which is so much the more weak, as it thinketh that it hath more strength,) for the weak, for the carnally wise, for the animal, and carnal, yet for our brethren, celebrating the same Sacraments, though not with us, yet the same; responding the same Amen, though not with us, yet the same; for them pour forth the marrow of your charity unto God.
+
+## big_reading_1.responsory
+{R.} Teach me your way, LORD. {*} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name {*} I will walk in your truth.
+
+## big_reading_2.responsory
+{R.} My help comes from the LORD, {*} who made heaven and earth.\
+{V.} I will lift up my eyes to the hills {*} who made heaven and earth.
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
