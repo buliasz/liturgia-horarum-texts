@@ -224,3 +224,15 @@
     University of Toronto copy. The words of the translation are not changed;
     where the Liturgy of the Hours abridges a section, the reading starts and ends at the same
     sentences (seasons/fathers.yaml, trim).
+- id: traditional-english-prayers
+  title: Traditional English prayers and translations from the Latin
+  author: Traditional; translations by the contributors of this repository
+  license: Public domain (the traditional texts); CC BY-SA 4.0 (the translations made for this repository)
+  notes: >-
+    The fixed texts in ordinary/texts that are not quoted from the World English Bible. Traditional
+    forms in common use since the 16th–19th centuries, written down here without a single printed
+    source: the Our Father, the Glory to the Father, "O God, come to my assistance", "Let us bless the
+    Lord", the Te Deum (the translation of the Book of Common Prayer, 1549, in modern spelling), Hail,
+    Holy Queen and We fly to thy patronage. Translated from the Latin for this repository: the
+    antiphon of the Canticle of Simeon (Salva nos, Domine), the blessing of Night Prayer (Noctem
+    quietam) and the prayer of Night Prayer on solemnities (Visita, quaesumus).
