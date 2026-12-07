@@ -3,8 +3,11 @@ season-week: ordinary-week-12
 psalter-week: 4
 weekday: 6
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - imitation-of-christ-benham
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -41,3 +44,52 @@ David answered, “Behold the spear, O king! Let one of the young men come over 
 Then Saul said to David, “You are blessed, my son David. You will both do mightily, and will surely prevail.”
 
 So David went his way, and Saul returned to his place.
+
+## big_reading_2.title
+From the Imitation of Christ
+
+## big_reading_2.address
+3, 9
+
+## big_reading_2.text
+“My Son, I must be thy Supreme and final end, if thou desirest to be truly happy. Out of such purpose thy affection shall be purified, which too often is sinfully bent upon itself and upon created things. For if thou seekest thyself in any matter, straightway thou wilt fail within thyself and grow barren. Therefore refer everything to Me first of all, for it is I who gave thee all. So look upon each blessing as flowing from the Supreme Good, and thus all things are to be attributed to Me as their source.
+
+“From Me the humble and great, the poor and the rich, draw water as from a living fountain, and those who serve Me with a free and faithful spirit shall receive grace for grace. But he who will glory apart from Me, or will be delighted with any good which lieth in himself, shall not be established in true joy, nor shall be enlarged in heart, but shall be greatly hindered and thrown into tribulation. Therefore thou must not ascribe any good to thyself, nor look upon virtue as belonging to any man, but ascribe it all unto God, without whom man hath nothing. I gave all, I will receive all again, and with great strictness require I the giving of thanks.
+
+“This is the Truth, and by it the vanity of boasting is put to flight. And if heavenly grace and true charity shall enter into thee, there shall be no envy, nor straitening of the heart, nor shall any self-love take possession of thee. For divine charity conquereth all things, and enlargeth all the powers of the soul. If thou art truly wise, thou wilt rejoice in Me alone, thou wilt hope in Me alone; for there is none good but one, that is God, Who is to be praised above all things, and in all things to receive blessing.”
+
+## big_reading_1.responsory
+{R.} Happy is he who has the God of Jacob for his help, {*} whose hope is in the LORD, his God.\
+{V.} Who made heaven and earth {*} whose hope is in the LORD, his God.
+
+## big_reading_2.responsory
+{R.} The LORD is my rock, my fortress, and my deliverer; {*} my God, my rock, in whom I take refuge.\
+{V.} My shield, and the horn of my salvation, my high tower {*} my God, my rock, in whom I take refuge.
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Serve the LORD with gladness. Come before his presence with singing.
 
 # office-of-readings
 
@@ -38,6 +43,9 @@ Father of mercies! hear our cry;
 Hear us, coequal Son!
 Who reignest with the Holy Ghost
 While ceaseless ages run.
+
+## psalm_1.opening_antiphon
+Surely God is good to Israel, to those who are pure in heart.
 
 ## psalm_1.psalm_name
 Psalm 73:1-12
@@ -68,6 +76,12 @@ They say, “How does God know?
 Behold, these are the wicked.
   Being always at ease, they increase in riches.
 
+## psalm_1.closing_antiphon
+Surely God is good to Israel, to those who are pure in heart.
+
+## psalm_2.opening_antiphon
+Surely I have cleansed my heart in vain.
+
 ## psalm_2.psalm_name
 Psalm 73:13-20
 
@@ -88,6 +102,12 @@ How they are suddenly destroyed!
   They are completely swept away with terrors.
 As a dream when one wakes up,
   so, Lord, when you awake, you will despise their fantasies.
+
+## psalm_2.closing_antiphon
+Surely I have cleansed my heart in vain.
+
+## psalm_3.opening_antiphon
+For my soul was grieved. I was embittered in my heart.
 
 ## psalm_3.psalm_name
 Psalm 73:21-28
@@ -110,6 +130,13 @@ For, behold, those who are far from you shall perish.
 But it is good for me to come close to God.
   I have made the Lord GOD my refuge,
   that I may tell of all your works.
+
+## psalm_3.closing_antiphon
+For my soul was grieved. I was embittered in my heart.
+
+## verset
+<div>{V.} Open my eyes.\</div>
+<div>{R.} That I may see wondrous things out of your law.\\</div>
 
 # morning-prayer
 
@@ -159,6 +186,9 @@ And to his sole-begotten Son;
 The same, O Holy Ghost! to Thee,
 While everlasting ages run.
 
+## psalm_1.opening_antiphon
+Lord, you have been our dwelling place for all generations.
+
 ## psalm_1.psalm_name
 Psalm 90
 
@@ -202,6 +232,12 @@ Let the favor of the Lord our God be on us.
   Establish the work of our hands for us.
   Yes, establish the work of our hands.
 
+## psalm_1.closing_antiphon
+Lord, you have been our dwelling place for all generations.
+
+## psalm_2.opening_antiphon
+Sing to the LORD a new song, and his praise from the end of the earth.
+
 ## psalm_2.psalm_name
 Canticle (Isa 42:10-16)
 
@@ -237,6 +273,12 @@ I will bring the blind by a way that they don’t know.
   I will do these things,
   and I will not forsake them.
 
+## psalm_2.closing_antiphon
+Sing to the LORD a new song, and his praise from the end of the earth.
+
+## psalm_3.opening_antiphon
+Praise the LORD! Praise the LORD’s name!
+
 ## psalm_3.psalm_name
 Psalm 135:1-12
 
@@ -269,11 +311,47 @@ Sihon king of the Amorites,
 and gave their land for a heritage,
   a heritage to Israel, his people.
 
+## psalm_3.closing_antiphon
+Praise the LORD! Praise the LORD’s name!
+
 ## reading_address
 Jdt 8:25-27
 
 ## reading
 “Besides all this let’s give thanks to the Lord our God, who tries us, even as he did our fathers also. Remember all the things which he did to Abraham, and all the things in which he tried Isaac, and all the things which happened to Jacob in Mesopotamia of Syria, when he kept the sheep of Laban his mother’s brother. For he has not tried us in the fire, as he did them, to search out their hearts, neither has he taken vengeance on us; but the Lord scourges those who come near to him, to admonish them.”
+
+## responsory
+{V.} Cause me to hear your loving kindness in the morning, {*} for I trust in you.\
+{R.} Cause me to hear your loving kindness in the morning, {/} for I trust in you.\
+{V.} Cause me to know the way in which I should walk.\
+{R.} For I trust in you.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Cause me to hear your loving kindness in the morning, {/} for I trust in you.
+
+## opening_canticle_antiphon
+To show mercy toward our fathers, to remember his holy covenant.
+
+## closing_canticle_antiphon
+To show mercy toward our fathers, to remember his holy covenant.
+
+## intercessions
+With the new week we offer our work to God our Father, who made all things good, and we pray\
+//Bless the work of our hands, O Lord.//\\
+
+Father, you give us this day as a gift,\
+{**-**} teach us to use its hours for your glory.\\
+
+You call us to share in your work of creation,\
+{**-**} let our labour serve our neighbours.\\
+
+You know those who have no work and those who work beyond their strength,\
+{**-**} give them help and rest.\\
+
+You watch over children and the young,\
+{**-**} guard them on their way today.\\
+
+You are faithful in every season,\
+{**-**} keep us faithful in the small things of this day.\\
 
 # terce
 
@@ -293,6 +371,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Your testimonies are wonderful.
+
 ## psalm_1.psalm_name
 Psalm 119:129-136 (XVII Pe)
 
@@ -313,6 +394,12 @@ Make your face shine on your servant.
   Teach me your statutes.
 Streams of tears run down my eyes,
   because they don’t observe your law.
+
+## psalm_1.closing_antiphon
+Your testimonies are wonderful.
+
+## psalm_2.opening_antiphon
+God presides in the great assembly.
 
 ## psalm_2.psalm_name
 Psalm 82
@@ -337,6 +424,12 @@ Nevertheless you shall die like men,
 Arise, God, judge the earth,
   for you inherit all of the nations.
 
+## psalm_2.closing_antiphon
+God presides in the great assembly.
+
+## psalm_3.opening_antiphon
+In my distress, I cried to the LORD.
+
 ## psalm_3.psalm_name
 Psalm 120
 
@@ -356,11 +449,18 @@ My soul has had her dwelling too long
 I am for peace,
   but when I speak, they are for war.
 
+## psalm_3.closing_antiphon
+In my distress, I cried to the LORD.
+
 ## reading_address
 Lev 20:26
 
 ## reading
 You shall be holy to me, for I, the LORD, am holy, and have set you apart from the peoples, that you should be mine.
+
+## verset
+<div>{V.} Create in me a clean heart, O God.\</div>
+<div>{R.} Renew a right spirit within me.\\</div>
 
 # sext
 
@@ -380,6 +480,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Your testimonies are wonderful.
+
 ## psalm_1.psalm_name
 Psalm 119:129-136 (XVII Pe)
 
@@ -400,6 +503,12 @@ Make your face shine on your servant.
   Teach me your statutes.
 Streams of tears run down my eyes,
   because they don’t observe your law.
+
+## psalm_1.closing_antiphon
+Your testimonies are wonderful.
+
+## psalm_2.opening_antiphon
+God presides in the great assembly.
 
 ## psalm_2.psalm_name
 Psalm 82
@@ -424,6 +533,12 @@ Nevertheless you shall die like men,
 Arise, God, judge the earth,
   for you inherit all of the nations.
 
+## psalm_2.closing_antiphon
+God presides in the great assembly.
+
+## psalm_3.opening_antiphon
+In my distress, I cried to the LORD.
+
 ## psalm_3.psalm_name
 Psalm 120
 
@@ -443,11 +558,18 @@ My soul has had her dwelling too long
 I am for peace,
   but when I speak, they are for war.
 
+## psalm_3.closing_antiphon
+In my distress, I cried to the LORD.
+
 ## reading_address
 Wis 15:1, 3
 
 ## reading
 But you, our God, are gracious and true, patient, and in mercy ordering all things. For to be acquainted with you is perfect righteousness, and to know your dominion is the root of immortality.
+
+## verset
+<div>{V.} Oh taste and see that the LORD is good.\</div>
+<div>{R.} Blessed is the man who takes refuge in him.\\</div>
 
 # none
 
@@ -467,6 +589,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Your testimonies are wonderful.
+
 ## psalm_1.psalm_name
 Psalm 119:129-136 (XVII Pe)
 
@@ -487,6 +612,12 @@ Make your face shine on your servant.
   Teach me your statutes.
 Streams of tears run down my eyes,
   because they don’t observe your law.
+
+## psalm_1.closing_antiphon
+Your testimonies are wonderful.
+
+## psalm_2.opening_antiphon
+God presides in the great assembly.
 
 ## psalm_2.psalm_name
 Psalm 82
@@ -511,6 +642,12 @@ Nevertheless you shall die like men,
 Arise, God, judge the earth,
   for you inherit all of the nations.
 
+## psalm_2.closing_antiphon
+God presides in the great assembly.
+
+## psalm_3.opening_antiphon
+In my distress, I cried to the LORD.
+
 ## psalm_3.psalm_name
 Psalm 120
 
@@ -530,11 +667,18 @@ My soul has had her dwelling too long
 I am for peace,
   but when I speak, they are for war.
 
+## psalm_3.closing_antiphon
+In my distress, I cried to the LORD.
+
 ## reading_address
 Bar 4:21b-22
 
 ## reading
 Cry to God, and he will deliver you from the power and hand of the enemies. For I have trusted in the Everlasting, that he will save you; and joy has come to me from the Holy One, because of the mercy that will soon come to you from your Everlasting Savior.
+
+## verset
+<div>{V.} Into your hand I commend my spirit.\</div>
+<div>{R.} You redeem me, LORD, God of truth.\\</div>
 
 # evening-prayer
 
@@ -564,6 +708,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Give thanks to the LORD, for he is good.
+
 ## psalm_1.psalm_name
 Psalm 136:1-9
 
@@ -586,6 +733,12 @@ the sun to rule by day,
   for his loving kindness endures forever;
 the moon and stars to rule by night,
   for his loving kindness endures forever;
+
+## psalm_1.closing_antiphon
+Give thanks to the LORD, for he is good.
+
+## psalm_2.opening_antiphon
+To him who struck down the Egyptian firstborn.
 
 ## psalm_2.psalm_name
 Psalm 136:10-26
@@ -626,6 +779,12 @@ who gives food to every creature,
 Oh give thanks to the God of heaven,
   for his loving kindness endures forever.
 
+## psalm_2.closing_antiphon
+To him who struck down the Egyptian firstborn.
+
+## psalm_3.opening_antiphon
+Blessed be the God and Father of our Lord Jesus Christ.
+
 ## psalm_3.psalm_name
 Canticle (Eph 1:3-10)
 
@@ -639,11 +798,47 @@ which he made to abound toward us in all wisdom and prudence,
 making known to us the mystery of his will, according to his good pleasure which he purposed in him
 to an administration of the fullness of the times, to sum up all things in Christ, the things in the heavens and the things on the earth, in him.
 
+## psalm_3.closing_antiphon
+Blessed be the God and Father of our Lord Jesus Christ.
+
 ## reading_address
 1 Thess 3:12-13
 
 ## reading
 May the Lord make you to increase and abound in love toward one another and toward all men, even as we also do toward you, to the end he may establish your hearts blameless in holiness before our God and Father at the coming of our Lord Jesus with all his saints.
+
+## responsory
+{V.} Teach me your way, LORD. {*} I will walk in your truth.\
+{R.} Teach me your way, LORD. {/} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name.\
+{R.} I will walk in your truth.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Teach me your way, LORD. {/} I will walk in your truth.
+
+## opening_canticle_antiphon
+His mercy is for generations and generations on those who fear him.
+
+## closing_canticle_antiphon
+His mercy is for generations and generations on those who fear him.
+
+## intercessions
+Let us give thanks to God for the gifts of this day and pray\
+//Lord, have mercy on your people.//\\
+
+Father, you have kept us throughout this day,\
+{**-**} accept our thanks for all your goodness.\\
+
+Forgive what we have done wrong today,\
+{**-**} and heal the wounds we have caused.\\
+
+Look kindly on those who govern the nations,\
+{**-**} let them seek justice and peace.\\
+
+Comfort the sick and those who care for them,\
+{**-**} give them strength for the night.\\
+
+Receive into your peace those who have died today,\
+{**-**} and let them see your face.\\
 
 # night-prayer
 
@@ -662,6 +857,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+Hear, LORD, and answer me, for I am poor and needy.
 
 ## psalm_1.psalm_name
 Psalm 86
@@ -706,8 +904,14 @@ Show me a sign of your goodness,
   that those who hate me may see it, and be shamed,
   because you, LORD, have helped me, and comforted me.
 
+## psalm_1.closing_antiphon
+Hear, LORD, and answer me, for I am poor and needy.
+
 ## reading_address
 1 Thess 5:9-10
 
 ## reading
 For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ, who died for us, that, whether we wake or sleep, we should live together with him.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

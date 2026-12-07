@@ -3,9 +3,11 @@ season-week: ordinary-week-11
 psalter-week: 3
 weekday: 6
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -45,3 +47,39 @@ What wonder is it, beloved brethren, if such is the prayer which God taught, see
 Nor was it only in words, but in deeds also, that the Lord taught us to pray, Himself praying frequently and beseeching, and thus showing us, by the testimony of His example, what it behoved us to do, as it is written, “But Himself departed into a solitary place, and there prayed.” And again: “He went out into a mountain to pray, and continued all night in prayer to God.” But if He prayed who was without sin, how much more ought sinners to pray; and if He prayed continually, watching through the whole night in uninterrupted petitions, how much more ought we to watch nightly in constantly repeated prayer!
 
 But the Lord prayed and besought not for Himself—for why should He who was guiltless pray on His own behalf?—but for our sins, as He Himself declared, when He said to Peter, “Behold, Satan hath desired that he might sift you as wheat. But I have prayed for thee, that thy faith fail not.” And subsequently He beseeches the Father for all, saying, “Neither pray I for these alone, but for them also which shall believe on me through their word; that they all may be one; as Thou, Father, art in me, and I in Thee, that they also may be one in us.” The Lord’s loving-kindness, no less than His mercy, is great in respect of our salvation, in that, not content to redeem us with His blood, He in addition also prayed for us. Behold now what was the desire of His petition, that like as the Father and Son are one, so also we should abide in absolute unity; so that from this it may be understood how greatly he sins who divides unity and peace, since for this same thing even the Lord besought, desirous doubtless that His people should thus be saved and live in peace, since He knew that discord cannot come into the kingdom of God.
+
+## big_reading_1.responsory
+{R.} Teach me, LORD, the way of your statutes. {*} I will keep them to the end.\
+{V.} Give me understanding, and I will keep your law {*} I will keep them to the end.
+
+## big_reading_2.responsory
+{R.} To proclaim your loving kindness in the morning, {*} and your faithfulness every night.\
+{V.} It is a good thing to give thanks to the LORD {*} and your faithfulness every night.
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

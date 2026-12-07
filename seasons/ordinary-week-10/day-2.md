@@ -3,9 +3,11 @@ season-week: ordinary-week-10
 psalter-week: 2
 weekday: 2
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -49,3 +51,39 @@ The prince of this world would fain tear me in pieces and corrupt my mind to God
 I desire no longer to live after the manner of men; and this shall be, if ye desire it. Desire ye, that ye yourselves also may be desired. In a brief letter I beseech you; believe me. And Jesus Christ shall make manifest unto you these things, that I speak the truth—Jesus Christ, the unerring mouth in whom the Father hath spoken truly. Entreat ye for me, that I may attain through the Holy Spirit. I write not unto you after the flesh, but after the mind of God. If I shall suffer, it was your desire; if I shall be rejected, it was your hatred.
 
 Remember in your prayers the church which is in Syria, which hath God for its shepherd in my stead. Jesus Christ alone shall be its bishop-He and your love. But for myself I am ashamed to be called one of them; for neither am I worthy, being the very last of them and an untimely birth: but I have found mercy that I should be some one, if so be I shall attain unto God. My spirit saluteth you, and the love of the churches which received me in the name of Jesus Christ, not as a mere wayfarer; for even those churches which did not lie on my route after the flesh went before me from city to city.
+
+## big_reading_1.responsory
+{R.} Teach me your way, LORD. {*} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name {*} I will walk in your truth.
+
+## big_reading_2.responsory
+{R.} My help comes from the LORD, {*} who made heaven and earth.\
+{V.} I will lift up my eyes to the hills {*} who made heaven and earth.
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

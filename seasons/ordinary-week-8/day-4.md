@@ -3,9 +3,11 @@ season-week: ordinary-week-8
 psalter-week: 4
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - library-of-the-fathers-moralia
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -73,3 +75,39 @@ What should the ‘law of God’ be here taken to mean, saving charity, whereby 
 But this same Law is called ‘manifold;’ in that charity, full of eager solicitude, dilates into all deeds of virtue. It sets out indeed with but two precepts, but it reaches out into a countless number.
 
 The multiplicity of which same law, Paul rightly counts up, in the words, Charity suffereth long, and is kind; envieth not, vaunteth not itself, is not puffed up, doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil, rejoiceth not in iniquity, but rejoiceth in the truth. For charity ‘suffereth long,’ in that she bears with composure the ills that are brought upon her. She ‘is kind,’ in that she renders good for evil with a bounteous hand. She ‘envieth not,’ in that from her coveting nought in the present life, she thinketh not to envy earthly successes. She ‘is not puffed up,’ in that whereas she eagerly desires the recompense of the interior reward, she does not lift herself up on the score of exterior good things. She ‘doth not behave herself unseemly,’ in that in proportion as she spreads herself out in the love of God and our neighbour alone, whatever is at variance with the rule of right is unknown to her. She is not covetous, in that as she is warmly busied within with her own concerns, she never at all covets what belongs to others. ‘She seeketh not her own,’ in that all that she holds here by a transitory tenure, she disregards as though it were another’s, in that she knows well that nothing is her own but what shall stay with her. She ‘is not easily provoked,’ in that even when prompted by wrongs she never stimulates herself to any motions of self-avenging, whilst for her great labours she looks hereafter for greater rewards. She ‘thinketh no evil,’ in that basing the soul in the love of purity, while she plucks up all hatred by the roots, she cannot harbour in the mind aught that pollutes. She ‘rejoiceth not in iniquity,’ in that as she yearns towards all men with love alone, she does not triumph even in the ruin of those that are against her, but she ‘rejoiceth in the truth,’ in that loving others as herself, by that which she beholds right in others she is filled with joy as if for the growth of her own proficiency.
+
+## big_reading_1.responsory
+{R.} One thing I have asked of the LORD, that I will seek after: {*} that I may dwell in the LORD’s house all the days of my life.\
+{V.} To see the LORD’s beauty {*} that I may dwell in the LORD’s house all the days of my life.
+
+## big_reading_2.responsory
+{R.} God is our refuge and strength, {*} a very present help in trouble.\
+{V.} Therefore we won’t be afraid, though the earth changes {*} a very present help in trouble.
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

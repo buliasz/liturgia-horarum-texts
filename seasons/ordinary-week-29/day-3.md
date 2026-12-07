@@ -3,9 +3,11 @@ season-week: ordinary-week-29
 psalter-week: 1
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -31,3 +33,39 @@ For example, when one prays: “Be Thou glorified among all nations as Thou art 
 These things it is our duty to ask without hesitation for ourselves and for our friends, and for strangers—yea, even for enemies; although in the heart of the person praying, desire for one and for another may arise, differing in nature or in strength according to the more immediate or more remote relationship.
 
 You have now, if I am not mistaken, an answer to two questions,—what kind of person you ought to be if you would pray, and what things you should ask in prayer; and the answer has been given not by my teaching, but by His who has condescended to teach us all. A happy life is to be sought after, and this is to be asked from the Lord God. Many different answers have been given by many in discussing wherein true happiness consists; but why should we go to many teachers, or consider many answers to this question? It has been briefly and truly stated in the divine Scriptures, “Blessed is the people whose God is the Lord.” That we may be numbered among this people, and that we may attain to beholding Him and dwelling for ever with Him, “the end of the commandment is, charity out of a pure heart, and of a good conscience, and of faith unfeigned.” In the same three, hope has been placed instead of a good conscience. Faith, hope, and charity, therefore, lead unto God the man who prays, i.e. who believes, hopes, and desires, and is guided as to what he should ask from the Lord by studying the Lord’s Prayer.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

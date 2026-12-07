@@ -3,8 +3,11 @@ season-week: ordinary-sunday-14
 psalter-week: 2
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +42,52 @@ Then David arose from the earth, and washed and anointed himself, and changed hi
 He said, “While the child was yet alive, I fasted and wept; for I said, ‘Who knows whether the LORD will not be gracious to me, that the child may live?’ But now he is dead. Why should I fast? Can I bring him back again? I will go to him, but he will not return to me.”
 
 David comforted Bathsheba his wife, and went in to her, and lay with her. She bore a son, and he called his name Solomon. The LORD loved him; and he sent by the hand of Nathan the prophet, and he named him Jedidiah, for the LORD’s sake.
+
+## big_reading_2.title
+From a sermon on the fast of the seventh month by Saint Leo the Great, pope
+
+## big_reading_2.address
+88, 1-3
+
+## big_reading_2.text
+Of what avail, dearly-beloved, are religious fasts in winning the mercy of God, and in renewing the fortunes of human frailty, we know from the statements of the holy Prophets, who proclaim that justice of God, Whose vengeance the people of Israel had again and again incurred through their iniquities, cannot be appeased save by fasting. Thus it is that the Prophet Joel warns them, saying, “thus saith the Lord your God, turn ye to Me with all your heart, with fasting and weeping and mourning, and rend your hearts and not your garments, and turn ye to the Lord your God, for He is merciful and patient, and of great kindness, and very merciful,” and again, “sanctify a fast, proclaim a healing, assemble the people, sanctify the church.” And this exhortation must in our days also be obeyed, because these healing remedies must of necessity be proclaimed by us too, in order that in the observance of the ancient sanctification Christian devotion may gain what Jewish transgression lost.
+
+But the respect that is paid to the Divine decrees always brings a special blessing, whatever may be the extent of our voluntary services, so that publicly proclaimed celebrations are of a higher character than those which rest on private institution. For the exercise of self-restraint, which each individual imposes on himself at his own discretion, concerns the benefit of a certain portion only of the Church, but the fast which the whole Church undergoes leaves out no one from the general purification, and God’s people then become strongest, when the hearts of all the faithful meet together in one common act of holy obedience, when in the camp of the Christian army there is on all sides the same making ready for the fight and for defence. Though the cruel enemy rage in restless fury, and spread all round his hidden snares, yet he will be able to catch no one and wound no one, if he find no one off his guard, no one given up to sloth, no one inactive in works of piety.
+
+To this unconquerable strength of unity, therefore, dearly-beloved, we are even now invited by the solemn Fast of the Seventh Month, that we may lift our souls to the Lord free from worldly cares and earthly concerns. And because, always needful as this endeavour is, we cannot all adhere to it perpetually, and often through human frailty we fall back from higher things to the things of earth, let us at least on these days, which are most healthfully ordained for our correction, withdraw ourselves from worldly occupations, and steal a little time for promoting our eternal welfare. “For in many things,” as it is written, “we all stumble.” And though by the daily gift of God we be cleansed from divers pollutions, yet there cling to unwary souls for the most part darker stains, which need a greater care to wash them out, a stronger effort to destroy them. And the fullest abolition of sins is obtained when the whole Church offers up one prayer and one confession. For if the Lord has promised fulfilment of all they shall ask, to the holy and devout agreement of two or three, what shall be denied to many thousands of the people who unite in one act of worship, and with one breath make their common supplications?
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

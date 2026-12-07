@@ -3,9 +3,11 @@ season-week: ordinary-sunday-15
 psalter-week: 3
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -55,3 +57,39 @@ After this the Holy of holies was opened to you, you entered the sanctuary of re
 You saw there the deacon, you saw the priest, you saw the chief priest i.e. the bishop. Consider not the bodily forms, but the grace of the Mysteries. You spoke in the presence of the angels, as it is written: “For the priest’s lips keep knowledge, and they seek the law at his mouth, for he is the angel of the Lord Almighty.” There is no place for deception nor for denial. He is an angel who proclaims the kingdom of Christ and eternal life. He is to be esteemed by you not according to his appearance, but according to his office. Consider what he delivered, reflect upon the rule of life he gave you, recognize his position.
 
 You entered, then, that you might discern your adversary, whom you were to renounce as it were to his face, then you turned to the east; for he who renounces the devil turns to Christ, and beholds Him face to face.
+
+## big_reading_1.responsory
+{R.} Your word is a lamp to my feet, {*} and a light for my path.\
+{V.} I have sworn, and have confirmed it {*} and a light for my path.
+
+## big_reading_2.responsory
+{R.} The LORD is my light and my salvation. {*} Whom shall I fear?\
+{V.} The LORD is the strength of my life {*} Whom shall I fear?
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

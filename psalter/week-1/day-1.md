@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Serve the LORD with gladness. Come before his presence with singing.
 
 # office-of-readings
 
@@ -39,6 +44,9 @@ Hear us, coequal Son!
 Who reignest with the Holy Ghost
 While ceaseless ages run.
 
+## psalm_1.opening_antiphon
+LORD, don’t rebuke me in your anger.
+
 ## psalm_1.psalm_name
 Psalm 6
 
@@ -64,6 +72,12 @@ The LORD has heard my supplication.
   The LORD accepts my prayer.
 May all my enemies be ashamed and dismayed.
   They shall turn back, they shall be disgraced suddenly.
+
+## psalm_1.closing_antiphon
+LORD, don’t rebuke me in your anger.
+
+## psalm_2.opening_antiphon
+I will give thanks to the LORD with my whole heart.
 
 ## psalm_2.psalm_name
 Psalm 9:2-11
@@ -91,6 +105,12 @@ The LORD will also be a high tower for the oppressed;
 Those who know your name will put their trust in you,
   for you, LORD, have not forsaken those who seek you.
 
+## psalm_2.closing_antiphon
+I will give thanks to the LORD with my whole heart.
+
+## psalm_3.opening_antiphon
+Sing praises to the LORD, who dwells in Zion.
+
 ## psalm_3.psalm_name
 Psalm 9:12-21
 
@@ -117,6 +137,13 @@ Arise, LORD! Don’t let man prevail.
   Let the nations be judged in your sight.
 Put them in fear, LORD.
   Let the nations know that they are only men.
+
+## psalm_3.closing_antiphon
+Sing praises to the LORD, who dwells in Zion.
+
+## verset
+<div>{V.} Open my eyes.\</div>
+<div>{R.} That I may see wondrous things out of your law.\\</div>
 
 # morning-prayer
 
@@ -166,6 +193,9 @@ And to his sole-begotten Son;
 The same, O Holy Ghost! to Thee,
 While everlasting ages run.
 
+## psalm_1.opening_antiphon
+Give ear to my words, LORD. Consider my meditation.
+
 ## psalm_1.psalm_name
 Psalm 5:2-10, 12-13
 
@@ -196,6 +226,12 @@ Let them also who love your name be joyful in you.
   For you will bless the righteous.
 LORD, you will surround him with favor as with a shield.
 
+## psalm_1.closing_antiphon
+Give ear to my words, LORD. Consider my meditation.
+
+## psalm_2.opening_antiphon
+You are blessed, LORD, the God of Israel our father, forever and ever.
+
 ## psalm_2.psalm_name
 Canticle (1 Chr 29:10-13)
 
@@ -204,6 +240,12 @@ Therefore David blessed the LORD before all the assembly; and David said, “You
 Yours, LORD, is the greatness, the power, the glory, the victory, and the majesty! For all that is in the heavens and on the earth is yours. Yours is the kingdom, LORD, and you are exalted as head above all.
 Both riches and honor come from you, and you rule over all! In your hand is power and might! It is in your hand to make great, and to give strength to all!
 Now therefore, our God, we thank you and praise your glorious name.
+
+## psalm_2.closing_antiphon
+You are blessed, LORD, the God of Israel our father, forever and ever.
+
+## psalm_3.opening_antiphon
+Ascribe to the LORD, you sons of the mighty.
 
 ## psalm_3.psalm_name
 Psalm 29
@@ -234,11 +276,47 @@ The LORD sat enthroned at the Flood.
 The LORD will give strength to his people.
   The LORD will bless his people with peace.
 
+## psalm_3.closing_antiphon
+Ascribe to the LORD, you sons of the mighty.
+
 ## reading_address
 2 Thess 3:10b-13
 
 ## reading
 “If anyone is not willing to work, don’t let him eat.” For we hear of some who walk among you in rebellion, who don’t work at all, but are busybodies. Now those who are that way, we command and exhort in the Lord Jesus Christ, that they work with quietness and eat their own bread. But you, brothers, don’t be weary in doing what is right.
+
+## responsory
+{V.} Cause me to hear your loving kindness in the morning, {*} for I trust in you.\
+{R.} Cause me to hear your loving kindness in the morning, {/} for I trust in you.\
+{V.} Cause me to know the way in which I should walk.\
+{R.} For I trust in you.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Cause me to hear your loving kindness in the morning, {/} for I trust in you.
+
+## opening_canticle_antiphon
+To show mercy toward our fathers, to remember his holy covenant.
+
+## closing_canticle_antiphon
+To show mercy toward our fathers, to remember his holy covenant.
+
+## intercessions
+With the new week we offer our work to God our Father, who made all things good, and we pray\
+//Bless the work of our hands, O Lord.//\\
+
+Father, you give us this day as a gift,\
+{**-**} teach us to use its hours for your glory.\\
+
+You call us to share in your work of creation,\
+{**-**} let our labour serve our neighbours.\\
+
+You know those who have no work and those who work beyond their strength,\
+{**-**} give them help and rest.\\
+
+You watch over children and the young,\
+{**-**} guard them on their way today.\\
+
+You are faithful in every season,\
+{**-**} keep us faithful in the small things of this day.\\
 
 # terce
 
@@ -258,6 +336,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD’s law is perfect, restoring the soul.
+
 ## psalm_1.psalm_name
 Psalm 19:8-15
 
@@ -282,6 +363,12 @@ Then I will be upright.
 Let the words of my mouth and the meditation of my heart
   be acceptable in your sight,
   LORD, my rock, and my redeemer.
+
+## psalm_1.closing_antiphon
+The LORD’s law is perfect, restoring the soul.
+
+## psalm_2.opening_antiphon
+LORD, my God, I take refuge in you.
 
 ## psalm_2.psalm_name
 Psalm 7:2-10
@@ -310,6 +397,12 @@ Oh let the wickedness of the wicked come to an end,
   but establish the righteous;
   their minds and hearts are searched by the righteous God.
 
+## psalm_2.closing_antiphon
+LORD, my God, I take refuge in you.
+
+## psalm_3.opening_antiphon
+My shield is with God, who saves the upright in heart.
+
 ## psalm_3.psalm_name
 Psalm 7:11-18
 
@@ -332,11 +425,18 @@ The trouble he causes shall return to his own head.
 I will give thanks to the LORD according to his righteousness,
   and will sing praise to the name of the LORD Most High.
 
+## psalm_3.closing_antiphon
+My shield is with God, who saves the upright in heart.
+
 ## reading_address
 Rom 13:8, 10
 
 ## reading
 Owe no one anything, except to love one another; for he who loves his neighbor has fulfilled the law. Love doesn’t harm a neighbor. Love therefore is the fulfillment of the law.
+
+## verset
+<div>{V.} Create in me a clean heart, O God.\</div>
+<div>{R.} Renew a right spirit within me.\\</div>
 
 # sext
 
@@ -356,6 +456,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD’s law is perfect, restoring the soul.
+
 ## psalm_1.psalm_name
 Psalm 19:8-15
 
@@ -380,6 +483,12 @@ Then I will be upright.
 Let the words of my mouth and the meditation of my heart
   be acceptable in your sight,
   LORD, my rock, and my redeemer.
+
+## psalm_1.closing_antiphon
+The LORD’s law is perfect, restoring the soul.
+
+## psalm_2.opening_antiphon
+LORD, my God, I take refuge in you.
 
 ## psalm_2.psalm_name
 Psalm 7:2-10
@@ -408,6 +517,12 @@ Oh let the wickedness of the wicked come to an end,
   but establish the righteous;
   their minds and hearts are searched by the righteous God.
 
+## psalm_2.closing_antiphon
+LORD, my God, I take refuge in you.
+
+## psalm_3.opening_antiphon
+My shield is with God, who saves the upright in heart.
+
 ## psalm_3.psalm_name
 Psalm 7:11-18
 
@@ -430,11 +545,18 @@ The trouble he causes shall return to his own head.
 I will give thanks to the LORD according to his righteousness,
   and will sing praise to the name of the LORD Most High.
 
+## psalm_3.closing_antiphon
+My shield is with God, who saves the upright in heart.
+
 ## reading_address
 Jas 1:19b-20, 26
 
 ## reading
 Let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn’t produce the righteousness of God. If anyone among you thinks himself to be religious while he doesn’t bridle his tongue, but deceives his heart, this man’s religion is worthless.
+
+## verset
+<div>{V.} Oh taste and see that the LORD is good.\</div>
+<div>{R.} Blessed is the man who takes refuge in him.\\</div>
 
 # none
 
@@ -454,6 +576,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+The LORD’s law is perfect, restoring the soul.
+
 ## psalm_1.psalm_name
 Psalm 19:8-15
 
@@ -478,6 +603,12 @@ Then I will be upright.
 Let the words of my mouth and the meditation of my heart
   be acceptable in your sight,
   LORD, my rock, and my redeemer.
+
+## psalm_1.closing_antiphon
+The LORD’s law is perfect, restoring the soul.
+
+## psalm_2.opening_antiphon
+LORD, my God, I take refuge in you.
 
 ## psalm_2.psalm_name
 Psalm 7:2-10
@@ -506,6 +637,12 @@ Oh let the wickedness of the wicked come to an end,
   but establish the righteous;
   their minds and hearts are searched by the righteous God.
 
+## psalm_2.closing_antiphon
+LORD, my God, I take refuge in you.
+
+## psalm_3.opening_antiphon
+My shield is with God, who saves the upright in heart.
+
 ## psalm_3.psalm_name
 Psalm 7:11-18
 
@@ -528,11 +665,18 @@ The trouble he causes shall return to his own head.
 I will give thanks to the LORD according to his righteousness,
   and will sing praise to the name of the LORD Most High.
 
+## psalm_3.closing_antiphon
+My shield is with God, who saves the upright in heart.
+
 ## reading_address
 1 Pet 1:17b-19
 
 ## reading
 Pass the time of your living as foreigners here in reverent fear, knowing that you were redeemed, not with corruptible things like silver or gold, from the useless way of life handed down from your fathers, but with precious blood, as of a lamb without blemish or spot, the blood of Christ.
+
+## verset
+<div>{V.} Into your hand I commend my spirit.\</div>
+<div>{R.} You redeem me, LORD, God of truth.\\</div>
 
 # evening-prayer
 
@@ -562,6 +706,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+In the LORD, I take refuge. How can you say to my soul, “Flee as a bird to your mountain”?
+
 ## psalm_1.psalm_name
 Psalm 11
 
@@ -585,6 +732,12 @@ For the LORD is righteous.
   He loves righteousness.
   The upright shall see his face.
 
+## psalm_1.closing_antiphon
+In the LORD, I take refuge. How can you say to my soul, “Flee as a bird to your mountain”?
+
+## psalm_2.opening_antiphon
+LORD, who shall dwell in your sanctuary?
+
 ## psalm_2.psalm_name
 Psalm 15
 
@@ -604,6 +757,12 @@ he who doesn’t lend out his money for usury,
 
 He who does these things shall never be shaken.
 
+## psalm_2.closing_antiphon
+LORD, who shall dwell in your sanctuary?
+
+## psalm_3.opening_antiphon
+Blessed be the God and Father of our Lord Jesus Christ.
+
 ## psalm_3.psalm_name
 Canticle (Eph 1:3-10)
 
@@ -617,11 +776,47 @@ which he made to abound toward us in all wisdom and prudence,
 making known to us the mystery of his will, according to his good pleasure which he purposed in him
 to an administration of the fullness of the times, to sum up all things in Christ, the things in the heavens and the things on the earth, in him.
 
+## psalm_3.closing_antiphon
+Blessed be the God and Father of our Lord Jesus Christ.
+
 ## reading_address
 Col 1:9b-11
 
 ## reading
 That you may be filled with the knowledge of his will in all spiritual wisdom and understanding, that you may walk worthily of the Lord, to please him in all respects, bearing fruit in every good work and increasing in the knowledge of God, strengthened with all power, according to the might of his glory, for all endurance and perseverance with joy.
+
+## responsory
+{V.} Teach me your way, LORD. {*} I will walk in your truth.\
+{R.} Teach me your way, LORD. {/} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name.\
+{R.} I will walk in your truth.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Teach me your way, LORD. {/} I will walk in your truth.
+
+## opening_canticle_antiphon
+His mercy is for generations and generations on those who fear him.
+
+## closing_canticle_antiphon
+His mercy is for generations and generations on those who fear him.
+
+## intercessions
+Let us give thanks to God for the gifts of this day and pray\
+//Lord, have mercy on your people.//\\
+
+Father, you have kept us throughout this day,\
+{**-**} accept our thanks for all your goodness.\\
+
+Forgive what we have done wrong today,\
+{**-**} and heal the wounds we have caused.\\
+
+Look kindly on those who govern the nations,\
+{**-**} let them seek justice and peace.\\
+
+Comfort the sick and those who care for them,\
+{**-**} give them strength for the night.\\
+
+Receive into your peace those who have died today,\
+{**-**} and let them see your face.\\
 
 # night-prayer
 
@@ -640,6 +835,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+Hear, LORD, and answer me, for I am poor and needy.
 
 ## psalm_1.psalm_name
 Psalm 86
@@ -684,8 +882,14 @@ Show me a sign of your goodness,
   that those who hate me may see it, and be shamed,
   because you, LORD, have helped me, and comforted me.
 
+## psalm_1.closing_antiphon
+Hear, LORD, and answer me, for I am poor and needy.
+
 ## reading_address
 1 Thess 5:9-10
 
 ## reading
 For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ, who died for us, that, whether we wake or sleep, we should live together with him.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

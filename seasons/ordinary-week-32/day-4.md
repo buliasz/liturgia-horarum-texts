@@ -3,9 +3,11 @@ season-week: ordinary-week-32
 psalter-week: 4
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +41,39 @@ From a homily by an author of the second century
 For the Lord saith, Every way My Name is blasphemed among all the Gentiles; and again, Woe unto him by reason of whom My Name is blasphemed. Wherein is it blasphemed? In that ye do not the things which I desire. For the Gentiles, when they hear from our mouths the oracles of God, marvel at them for their beauty and greatness; then, when they discover that our works are not worthy of the words which we speak, forthwith they betake themselves to blasphemy, saying that it is an idle story and a delusion. For when they hear from us that God saith, It is no thank unto you, if ye love them that love you, but this is thank unto you, if ye love your enemies and them that hate you; when they hear these things, I say, they marvel at their exceeding goodness; but when they see that we not only do not love us, they laugh us to scorn, and the Name is blasphemed.
 
 Wherefore, brethren, if we do the will of God our Father, we shall be of the first Church, which is spiritual, which was created before the sun and moon; but if we do not the will of the Lord, we shall be of the scripture that saith, My house was made a den of robbers. So therefore let us choose rather to be of the Church of life, that we may be saved. And I do not suppose ye are ignorant that the living Church is the body of Christ: for the scripture saith, God made man, male and female. The male is Christ and the female is the Church. And the Books and the Apostles plainly declare that the Church existeth not now for the first time, but hath been from the beginning: for she was spiritual, as our Jesus also was spiritual, but was manifested in the last days that He might save us. Now the Church, being spiritual was manifested in the flesh of Christ, thereby showing us that if any of us guard her in the flesh and defile her not, he shall receive her again in the Holy Spirit: for this flesh is the counterpart and copy of the spirit. No man therefore, when he hath defiled the copy, shall receive the original for his portion. This therefore is what He meaneth, brethren; Guard ye the flesh, that ye may partake of the spirit. But if we say that the flesh is the Church and the spirit is Christ, then he that hath dealt wantonly with the flesh hath dealt wantonly with the Church. Such an one therefore shall not partake of the spirit, which is Christ. So excellent is the life and immortality which this flesh can receive as its portion, if the Holy Spirit be joined to it. No man can declare or tell those things which the Lord hath prepared for His elect.
+
+## big_reading_1.responsory
+{R.} One thing I have asked of the LORD, that I will seek after: {*} that I may dwell in the LORD’s house all the days of my life.\
+{V.} To see the LORD’s beauty {*} that I may dwell in the LORD’s house all the days of my life.
+
+## big_reading_2.responsory
+{R.} God is our refuge and strength, {*} a very present help in trouble.\
+{V.} Therefore we won’t be afraid, though the earth changes {*} a very present help in trouble.
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

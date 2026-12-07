@@ -3,9 +3,11 @@ season-week: ordinary-week-32
 psalter-week: 4
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -57,3 +59,39 @@ Let us therefore serve God in a pure heart, and we shall be righteous; but if we
 Let us therefore await the kingdom of God betimes in love and righteousness, since we know not the day of God’s appearing.
 
 Therefore, brethren, let us repent forthwith. Let us be sober unto that which is good: for we are full of much folly and wickedness. Let us wipe away from us our former sins, and let us repent with our whole soul and be saved. And let us not be found men-pleasers. Neither let us desire to please one another only, but also those men that are without, by our righteousness, that the Name be not blasphemed by reason of us.
+
+## big_reading_1.responsory
+{R.} See if there is any wicked way in me, {*} and lead me in the everlasting way.\
+{V.} Search me, God, and know my heart {*} and lead me in the everlasting way.
+
+## big_reading_2.responsory
+{R.} The LORD is gracious, merciful, {*} slow to anger, and of great loving kindness.\
+{V.} The LORD is good to all {*} slow to anger, and of great loving kindness.
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

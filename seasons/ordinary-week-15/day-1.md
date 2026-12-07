@@ -3,9 +3,11 @@ season-week: ordinary-week-15
 psalter-week: 3
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -63,3 +65,39 @@ Consider, however, how ancient is the mystery prefigured even in the origin of t
 Take another testimony. All flesh was corrupt by its iniquities. “My Spirit,” says God, “shall not remain among men, because they are flesh.” Whereby God shows that the grace of the Spirit is turned away by carnal impurity and the pollution of grave sin. Upon which, God, willing to restore what was lacking, sent the flood and bade just Noah go up into the ark. And he, after having, as the flood was passing off, sent forth first a raven which did not return, sent forth a dove which is said to have returned with an olive twig. You see the water, you see the wood of the ark, you see the dove, and do you hesitate as to the mystery?
 
 The water, then, is that in which the flesh is dipped, that all carnal sin may be washed away. All wickedness is there buried. The wood is that on which the Lord Jesus was fastened when He suffered for us. The dove is that in the form of which the Holy Spirit descended, as you have read in the New Testament, Who inspires in you peace of soul and tranquillity of mind. The raven is the figure of sin, which goes forth and does not return, if, in you, too, inwardly and outwardly righteousness be preserved.
+
+## big_reading_1.responsory
+{R.} The LORD’s law is perfect, restoring the soul. {*} The LORD’s covenant is sure, making wise the simple.\
+{V.} The LORD’s precepts are right, rejoicing the heart {*} The LORD’s covenant is sure, making wise the simple.
+
+## big_reading_2.responsory
+{R.} God, you are my God. {*} My soul thirsts for you.\
+{V.} I will earnestly seek you {*} My soul thirsts for you.
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

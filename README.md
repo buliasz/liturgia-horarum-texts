@@ -12,12 +12,12 @@ organizations are welcome to extend this common repository, if the licence of th
 publish their texts in a private repository shared with the users by QR codes
 ([how to](https://github.com/buliasz/liturgia-horarum-app/blob/main/docs/TEXT_REPOSITORY.md)).
 
-**Status: preview.** The repository holds the four-week psalter (hymns, psalms, canticles, short
-readings of Ordinary Time), the invitatory and complementary psalms, and the Office of Readings of
-Ordinary Time (the biblical readings and, on some days, the second reading). Antiphons, responsories,
-intercessions, prayers, the other seasons and the celebrations of the saints are not available in an
-open edition yet. Texts are added only from sources whose licence allows it — see
-[SOURCES.md](SOURCES.md).
+**Status: preview.** The repository gives a complete prayer for every hour of every day of the year:
+the four-week psalter, the seasons (Advent, Christmas, Lent, Holy Week, Easter, Ordinary Time) and the
+celebrations of the General Roman Calendar with the Commons of the saints. Where no free text of an
+hour exists, a free text is repeated or a text was written for this repository; the CI checks that no
+hour of the years 2026-2030 is incomplete. Texts are added only from sources whose licence allows it —
+see [SOURCES.md](SOURCES.md).
 
 **A template for your own texts.** Publishers, conferences of bishops, dioceses and congregations can
 start a text repository of their own (public or private, shared with the users by a QR code) from this one:

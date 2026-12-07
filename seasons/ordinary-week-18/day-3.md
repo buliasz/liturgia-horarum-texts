@@ -3,9 +3,11 @@ season-week: ordinary-week-18
 psalter-week: 2
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -44,3 +46,39 @@ This then is the way of light, if anyone desiring to travel on the way to his ap
 Thou shalt not doubt whether a thing shall be or not be. Thou shalt not take the name of the Lord in vain. Thou shalt love thy neighbor more than thine own soul. Thou shalt not murder a child by abortion, nor again shalt thou kill it when it is born. Thou shalt not withhold thy hand from thy son or daughter, but from their youth thou shalt teach them the fear of God. Thou shalt not be found coveting thy neighbors goods; thou shalt not be found greedy of gain. Neither shalt thou cleave with thy soul to the lofty, but shalt walk with the humble and righteous. The accidents that befall thee thou shalt receive as good, knowing that nothing is done without God. Thou shalt not be double minded nor double tongued. Thou shalt be subject unto thy masters as to a type of God in shame and fear. Thou shalt not command in bitterness thy bondservant or thine handmaid who set their hope on the same God, lest haply, they should cease to fear the God who is over both of you; for He came not to call with respect of persons, but to call those whom the Spirit hath prepared.
 
 Thou shalt make thy neighbor partake in all things, and shalt not say that anything is thine own. For if ye are fellow partakers in that which is imperishable, how much rather shall ye be in the things which are perishable. Thou shalt not be hasty with thy tongue, for the mouth is a snare of death. So far as thou art able, thou shalt be pure for thy soul’s sake. Be not thou found holding out thy hands to receive, and drawing them in to give. Thou shalt love as the apple of thine eye every one that speaketh unto thee the word of the Lord. Thou shalt remember the day of judgment night and day, and thou shalt seek out day by day the persons of the saints, either laboring by word and going to exhort them and meditating how thou mayest save souls by thy word, or thou shalt work with thy hands for a ransom for thy sins. Thou shall not hesitate to give, neither shalt thou murmur when giving, but thou shalt know who is the good paymaster of thy reward. Thou shalt keep those things which thou hast received, neither adding to them nor taking away from them. Thou shalt utterly hate the Evil One. Thou shalt judge righteously. Thou shalt not make a schism, but thou shalt pacify them that contend by bringing them together. Thou shalt confess thy sins. Thou shalt not betake thyself to prayer with an evil conscience. This is the way of light.
+
+## big_reading_1.responsory
+{R.} See if there is any wicked way in me, {*} and lead me in the everlasting way.\
+{V.} Search me, God, and know my heart {*} and lead me in the everlasting way.
+
+## big_reading_2.responsory
+{R.} The LORD is gracious, merciful, {*} slow to anger, and of great loving kindness.\
+{V.} The LORD is good to all {*} slow to anger, and of great loving kindness.
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

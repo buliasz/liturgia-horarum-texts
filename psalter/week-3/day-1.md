@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Serve the LORD with gladness. Come before his presence with singing.
 
 # office-of-readings
 
@@ -39,6 +44,9 @@ Hear us, coequal Son!
 Who reignest with the Holy Ghost
 While ceaseless ages run.
 
+## psalm_1.opening_antiphon
+The Mighty One, God, the LORD, speaks.
+
 ## psalm_1.psalm_name
 Psalm 50:1-6
 
@@ -56,6 +64,12 @@ He calls to the heavens above,
   those who have made a covenant with me by sacrifice.”
 The heavens shall declare his righteousness,
   for God himself is judge.
+
+## psalm_1.closing_antiphon
+The Mighty One, God, the LORD, speaks.
+
+## psalm_2.opening_antiphon
+Hear, my people, and I will speak.
 
 ## psalm_2.psalm_name
 Psalm 50:7-15
@@ -81,6 +95,12 @@ Offer to God the sacrifice of thanksgiving.
 Call on me in the day of trouble.
   I will deliver you, and you will honor me.”
 
+## psalm_2.closing_antiphon
+Hear, my people, and I will speak.
+
+## psalm_3.opening_antiphon
+What right do you have to declare my statutes.
+
 ## psalm_3.psalm_name
 Psalm 50:16-23
 
@@ -105,6 +125,13 @@ You have done these things, and I kept silent.
   lest I tear you into pieces, and there be no one to deliver.
 Whoever offers the sacrifice of thanksgiving glorifies me,
   and prepares his way so that I will show God’s salvation to him.”
+
+## psalm_3.closing_antiphon
+What right do you have to declare my statutes.
+
+## verset
+<div>{V.} Open my eyes.\</div>
+<div>{R.} That I may see wondrous things out of your law.\\</div>
 
 # morning-prayer
 
@@ -154,6 +181,9 @@ And to his sole-begotten Son;
 The same, O Holy Ghost! to Thee,
 While everlasting ages run.
 
+## psalm_1.opening_antiphon
+How lovely are your dwellings.
+
 ## psalm_1.psalm_name
 Psalm 84
 
@@ -186,6 +216,12 @@ For the LORD God is a sun and a shield.
 LORD of Armies,
   blessed is the man who trusts in you.
 
+## psalm_1.closing_antiphon
+How lovely are your dwellings.
+
+## psalm_2.opening_antiphon
+It shall happen in the latter days.
+
 ## psalm_2.psalm_name
 Canticle (Isa 2:2-5)
 
@@ -208,6 +244,12 @@ Nation shall not lift up sword against nation,
   neither shall they learn war any more.
 
 House of Jacob, come, and let’s walk in the light of the LORD.
+
+## psalm_2.closing_antiphon
+It shall happen in the latter days.
+
+## psalm_3.opening_antiphon
+Sing to the LORD a new song! Sing to the LORD, all the earth.
 
 ## psalm_3.psalm_name
 Psalm 96
@@ -245,11 +287,47 @@ Let the heavens be glad, and let the earth rejoice.
 He will judge the world with righteousness,
   the peoples with his truth.
 
+## psalm_3.closing_antiphon
+Sing to the LORD a new song! Sing to the LORD, all the earth.
+
 ## reading_address
 Jas 2:12-13
 
 ## reading
 So speak and so do as men who are to be judged by the law of freedom. For judgment is without mercy to him who has shown no mercy. Mercy triumphs over judgment.
+
+## responsory
+{V.} Cause me to hear your loving kindness in the morning, {*} for I trust in you.\
+{R.} Cause me to hear your loving kindness in the morning, {/} for I trust in you.\
+{V.} Cause me to know the way in which I should walk.\
+{R.} For I trust in you.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Cause me to hear your loving kindness in the morning, {/} for I trust in you.
+
+## opening_canticle_antiphon
+To show mercy toward our fathers, to remember his holy covenant.
+
+## closing_canticle_antiphon
+To show mercy toward our fathers, to remember his holy covenant.
+
+## intercessions
+With the new week we offer our work to God our Father, who made all things good, and we pray\
+//Bless the work of our hands, O Lord.//\\
+
+Father, you give us this day as a gift,\
+{**-**} teach us to use its hours for your glory.\\
+
+You call us to share in your work of creation,\
+{**-**} let our labour serve our neighbours.\\
+
+You know those who have no work and those who work beyond their strength,\
+{**-**} give them help and rest.\\
+
+You watch over children and the young,\
+{**-**} guard them on their way today.\\
+
+You are faithful in every season,\
+{**-**} keep us faithful in the small things of this day.\\
 
 # terce
 
@@ -269,6 +347,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+LORD, your word is settled in heaven forever.
+
 ## psalm_1.psalm_name
 Psalm 119:89-96 (XII Lamedh)
 
@@ -288,6 +369,12 @@ The wicked have waited for me, to destroy me.
   I will consider your statutes.
 I have seen a limit to all perfection,
   but your commands are boundless.
+
+## psalm_1.closing_antiphon
+LORD, your word is settled in heaven forever.
+
+## psalm_2.opening_antiphon
+In you, LORD, I take refuge. Never let me be disappointed.
 
 ## psalm_2.psalm_name
 Psalm 71:1-13
@@ -322,6 +409,12 @@ God, don’t be far from me.
 Let my accusers be disappointed and consumed.
   Let them be covered with disgrace and scorn who want to harm me.
 
+## psalm_2.closing_antiphon
+In you, LORD, I take refuge. Never let me be disappointed.
+
+## psalm_3.opening_antiphon
+But I will always hope, and will add to all of your praise.
+
 ## psalm_3.psalm_name
 Psalm 71:14-24
 
@@ -354,11 +447,18 @@ My tongue will also talk about your righteousness all day long,
   for they are disappointed, and they are confounded,
   who want to harm me.
 
+## psalm_3.closing_antiphon
+But I will always hope, and will add to all of your praise.
+
 ## reading_address
 2 Cor 13:11
 
 ## reading
 Finally, brothers, rejoice! Be perfected. Be comforted. Be of the same mind. Live in peace, and the God of love and peace will be with you.
+
+## verset
+<div>{V.} Create in me a clean heart, O God.\</div>
+<div>{R.} Renew a right spirit within me.\\</div>
 
 # sext
 
@@ -378,6 +478,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+LORD, your word is settled in heaven forever.
+
 ## psalm_1.psalm_name
 Psalm 119:89-96 (XII Lamedh)
 
@@ -397,6 +500,12 @@ The wicked have waited for me, to destroy me.
   I will consider your statutes.
 I have seen a limit to all perfection,
   but your commands are boundless.
+
+## psalm_1.closing_antiphon
+LORD, your word is settled in heaven forever.
+
+## psalm_2.opening_antiphon
+In you, LORD, I take refuge. Never let me be disappointed.
 
 ## psalm_2.psalm_name
 Psalm 71:1-13
@@ -431,6 +540,12 @@ God, don’t be far from me.
 Let my accusers be disappointed and consumed.
   Let them be covered with disgrace and scorn who want to harm me.
 
+## psalm_2.closing_antiphon
+In you, LORD, I take refuge. Never let me be disappointed.
+
+## psalm_3.opening_antiphon
+But I will always hope, and will add to all of your praise.
+
 ## psalm_3.psalm_name
 Psalm 71:14-24
 
@@ -463,11 +578,18 @@ My tongue will also talk about your righteousness all day long,
   for they are disappointed, and they are confounded,
   who want to harm me.
 
+## psalm_3.closing_antiphon
+But I will always hope, and will add to all of your praise.
+
 ## reading_address
 Rom 6:22
 
 ## reading
 But now, being made free from sin and having become servants of God, you have your fruit of sanctification and the result of eternal life.
+
+## verset
+<div>{V.} Oh taste and see that the LORD is good.\</div>
+<div>{R.} Blessed is the man who takes refuge in him.\\</div>
 
 # none
 
@@ -487,6 +609,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+LORD, your word is settled in heaven forever.
+
 ## psalm_1.psalm_name
 Psalm 119:89-96 (XII Lamedh)
 
@@ -506,6 +631,12 @@ The wicked have waited for me, to destroy me.
   I will consider your statutes.
 I have seen a limit to all perfection,
   but your commands are boundless.
+
+## psalm_1.closing_antiphon
+LORD, your word is settled in heaven forever.
+
+## psalm_2.opening_antiphon
+In you, LORD, I take refuge. Never let me be disappointed.
 
 ## psalm_2.psalm_name
 Psalm 71:1-13
@@ -540,6 +671,12 @@ God, don’t be far from me.
 Let my accusers be disappointed and consumed.
   Let them be covered with disgrace and scorn who want to harm me.
 
+## psalm_2.closing_antiphon
+In you, LORD, I take refuge. Never let me be disappointed.
+
+## psalm_3.opening_antiphon
+But I will always hope, and will add to all of your praise.
+
 ## psalm_3.psalm_name
 Psalm 71:14-24
 
@@ -572,11 +709,18 @@ My tongue will also talk about your righteousness all day long,
   for they are disappointed, and they are confounded,
   who want to harm me.
 
+## psalm_3.closing_antiphon
+But I will always hope, and will add to all of your praise.
+
 ## reading_address
 Col 1:21-22
 
 ## reading
 You, being in past times alienated and enemies in your mind in your evil deeds, yet now he has reconciled in the body of his flesh through death, to present you holy and without defect and blameless before him.
+
+## verset
+<div>{V.} Into your hand I commend my spirit.\</div>
+<div>{R.} You redeem me, LORD, God of truth.\\</div>
 
 # evening-prayer
 
@@ -606,6 +750,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+I lift up my eyes to you, you who sit in the heavens.
+
 ## psalm_1.psalm_name
 Psalm 123
 
@@ -620,6 +767,12 @@ Have mercy on us, LORD, have mercy on us,
   for we have endured much contempt.
 Our soul is exceedingly filled with the scoffing of those who are at ease,
   with the contempt of the proud.
+
+## psalm_1.closing_antiphon
+I lift up my eyes to you, you who sit in the heavens.
+
+## psalm_2.opening_antiphon
+If it had not been the LORD who was on our side.
 
 ## psalm_2.psalm_name
 Psalm 124
@@ -641,6 +794,12 @@ Our soul has escaped like a bird out of the fowler’s snare.
 Our help is in the LORD’s name,
   who made heaven and earth.
 
+## psalm_2.closing_antiphon
+If it had not been the LORD who was on our side.
+
+## psalm_3.opening_antiphon
+Blessed be the God and Father of our Lord Jesus Christ.
+
 ## psalm_3.psalm_name
 Canticle (Eph 1:3-10)
 
@@ -654,11 +813,47 @@ which he made to abound toward us in all wisdom and prudence,
 making known to us the mystery of his will, according to his good pleasure which he purposed in him
 to an administration of the fullness of the times, to sum up all things in Christ, the things in the heavens and the things on the earth, in him.
 
+## psalm_3.closing_antiphon
+Blessed be the God and Father of our Lord Jesus Christ.
+
 ## reading_address
 Jas 4:11-12
 
 ## reading
 Don’t speak against one another, brothers. He who speaks against a brother and judges his brother, speaks against the law and judges the law. But if you judge the law, you are not a doer of the law but a judge. Only one is the lawgiver, who is able to save and to destroy. But who are you to judge another?
+
+## responsory
+{V.} Teach me your way, LORD. {*} I will walk in your truth.\
+{R.} Teach me your way, LORD. {/} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name.\
+{R.} I will walk in your truth.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Teach me your way, LORD. {/} I will walk in your truth.
+
+## opening_canticle_antiphon
+His mercy is for generations and generations on those who fear him.
+
+## closing_canticle_antiphon
+His mercy is for generations and generations on those who fear him.
+
+## intercessions
+Let us give thanks to God for the gifts of this day and pray\
+//Lord, have mercy on your people.//\\
+
+Father, you have kept us throughout this day,\
+{**-**} accept our thanks for all your goodness.\\
+
+Forgive what we have done wrong today,\
+{**-**} and heal the wounds we have caused.\\
+
+Look kindly on those who govern the nations,\
+{**-**} let them seek justice and peace.\\
+
+Comfort the sick and those who care for them,\
+{**-**} give them strength for the night.\\
+
+Receive into your peace those who have died today,\
+{**-**} and let them see your face.\\
 
 # night-prayer
 
@@ -677,6 +872,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+Hear, LORD, and answer me, for I am poor and needy.
 
 ## psalm_1.psalm_name
 Psalm 86
@@ -721,8 +919,14 @@ Show me a sign of your goodness,
   that those who hate me may see it, and be shamed,
   because you, LORD, have helped me, and comforted me.
 
+## psalm_1.closing_antiphon
+Hear, LORD, and answer me, for I am poor and needy.
+
 ## reading_address
 1 Thess 5:9-10
 
 ## reading
 For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ, who died for us, that, whether we wake or sleep, we should live together with him.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

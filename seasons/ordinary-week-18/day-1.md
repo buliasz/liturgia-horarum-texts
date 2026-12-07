@@ -3,9 +3,11 @@ season-week: ordinary-week-18
 psalter-week: 2
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -78,3 +80,39 @@ He speaketh again therefore to them concerning these things; Wherefore fast ye f
 But unto us He saith; Behold, this is the fast which I have chosen, saith the Lord; loosen every band of wickedness, untie the tightened cords of forcible contracts, send away the broken ones released and tear in pieces every unjust bond. Break thy bread to the hungry, and if thou seest one naked clothe him; bring the shelterless into thy house, and if thou seest a humble man, thou shalt not despise him, neither shall any one of thy household and of thine own seed.
 
 Let us flee from all vanity, let us entirely hate the works of the evil way. Do not entering in privily stand apart by yourselves, as if ye were already justified, but assemble yourselves together and consult concerning the common welfare. For the scripture saith; Woe unto them that are wise for themselves, and understanding in their own sight. Let us become spiritual, let us become a temple perfect unto God. As far as in us lies, let us exercise ourselves in the fear of God, and let us strive to keep His commandments, that we may rejoice in His ordinances. The Lord judgeth the world without respect of persons; each man shall receive according to his deeds. If he be good, his righteousness shall go before him in the way; if he be evil, the recompense of his evil-doing is before him; lest perchance, if we relax as men that are called, we should slumber over our sins, and the prince of evil receive power against us and thrust us out from the kingdom of the Lord. Moreover understand this also, my brothers. When ye see that after so many signs and wonders wrought in Israel, even then they were abandoned, let us give heed, lest haply we be found, as the scripture saith, many are called but few are chosen.
+
+## big_reading_1.responsory
+{R.} I delight to do your will, my God. {*} Yes, your law is within my heart.\
+{V.} I have proclaimed glad news of righteousness in the great assembly {*} Yes, your law is within my heart.
+
+## big_reading_2.responsory
+{R.} Sing to the LORD a new song! {*} Sing to the LORD, all the earth.\
+{V.} Proclaim his salvation from day to day! {*} Sing to the LORD, all the earth.
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

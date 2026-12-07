@@ -3,9 +3,11 @@ season-week: ordinary-sunday-8
 psalter-week: 4
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - library-of-the-fathers-moralia
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -53,3 +55,39 @@ And that man sincere and upright, one that feared God, and eschewed evil.
 Whoso longs for the eternal country, lives without doubt sincere and upright; I mean, perfect in practice, and right in faith, sincere in the good that he does in this lower state, right in the high truths which he minds in his inner self. For there are some who in the good actions that they do are not sincere, whereas they look to them not for a reward within but to win favour without. Hence it is well said by a certain wise man, Woe to the sinner that goeth two ways; for the sinner goes two ways, when at the same time that what he sets forth in deed is of God, what he aims at in thought is of the world.
 
 Now it is well said, one that feared God and eschewed evil; in that the holy Church of the elect enters indeed upon its paths of simplicity and of uprightness in fear, but finishes them in charity, and it is hers then entirely ‘to depart from evil,’ when she has begun now from the love of God to feel unwillingness to sin. But whilst she still does good deeds from fear, she has not entirely departed from evil; because she sins even herein, that she would sin if she could have done it without punishment. So then when Job is said to fear God, it is rightly related that he also ‘departs from evil,’ in that whereas charity follows upon fear, that offence which is left behind in the mind is even trodden under foot in the purpose of the heart.
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -3,9 +3,11 @@ season-week: ordinary-week-5
 psalter-week: 1
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - library-of-the-fathers-ambrose-letters
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -41,3 +43,39 @@ And in order to encourage us to suffer, he adds that all things which we suffer 
 And to exalt the greatness of this future revelation, he adds that the creation also waits for this revelation of the sons of God, which now is made subject to vanity, not willingly, but in hope, because it hopes for the reward of its ministry from Christ, or else because it also will be delivered from the bondage of corruption, and received into the glorious liberty of the sons of God, that there may be one liberty of the creation and of the sons of God, when their glory shall have been revealed. But now, so long as this revelation is delayed, the whole creation groans together, looking for the glory of our adoption and redemption, already travailing with that Spirit of salvation, and willing to be delivered from the servitude of vanity.
 
 We need not then to be perplexed by the words, We, which have the first-fruits of the Spirit, groan within ourselves, waiting for the adoption, to wit the redemption of our body, for the sense is plain, forasmuch as they, having the first-fruits of the Spirit, groan, waiting for the adoption of sons. This adoption of sons is the redemption of the whole body, when he who is to be the son of God by adoption shall see face to face that Divine and Eternal Good; for there is the adoption of sons in the Church of God, when the Spirit cries, Abba, Father, as it is written to the Galatians. But this will be perfected when all shall rise again in incorruption power and glory who are counted worthy to see the Face of God, for then the human race will judge itself to be truly redeemed. And so the Apostle boasts, saying, For we are saved by hope. For hope saves, as also faith, whereof it is said, Thy faith hath saved thee.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

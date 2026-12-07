@@ -1,0 +1,485 @@
+# Intercessions of the seasons, written for this repository (CC BY-SA 4.0; sources.yaml:
+# written-for-this-repository), in the form of psalter/intercessions.yaml. They are not a translation or an
+# adaptation of any official text. Evening Prayer ends with a petition for the dead.
+
+advent-morning-1:
+  intro: "Christ, the Sun of justice, is coming. Let us go out to meet him with joy and pray"
+  response: "Come, Lord Jesus."
+  petitions:
+    - "Lord Jesus, you came in humility to save us, | come again in glory and make all things new."
+    - "You are the light that shines in the darkness, | let your light rise in our hearts this morning."
+    - "The prophets foretold your coming, | open our ears to your word throughout this day."
+    - "John the Baptist prepared your way, | make our paths straight and our hearts ready."
+    - "You will come to judge the living and the dead, | find us watchful and at work when you come."
+
+advent-morning-2:
+  intro: "With hope let us pray to God our Father, who keeps his promises from age to age"
+  response: "Father, let your kingdom come."
+  petitions:
+    - "You promised a Saviour to our first parents, | keep alive in us the hope of your salvation."
+    - "You chose the Virgin Mary to bear your Son, | make us ready to receive him as she did."
+    - "You comfort your people in their exile, | comfort all who are far from home this day."
+    - "You make the desert bloom, | let our good works bear fruit in this season."
+    - "You will wipe away every tear, | strengthen those who wait for you in pain."
+
+advent-evening-1:
+  intro: "Let us pray to Christ, who came to visit his people and will come again"
+  response: "Come, Lord, and do not delay."
+  petitions:
+    - "Lord Jesus, you came to seek and to save the lost, | bring back to you those who have strayed."
+    - "You are the hope of the nations, | let all peoples come to know your peace."
+    - "You came to heal the broken-hearted, | bind up the wounds of the sick and the sorrowful."
+    - "You will come like a thief in the night, | keep our lamps burning until you come."
+    - "You will raise the dead on the last day, | let our departed brothers and sisters see your face."
+
+advent-evening-2:
+  intro: "As the night falls, let us look for the Lord who is near and call upon him"
+  response: "Lord, show us your mercy."
+  petitions:
+    - "You spoke through the prophets in the darkness of exile, | speak a word of hope to those who despair."
+    - "You came to us in the weakness of a child, | protect children and those who are not yet born."
+    - "You call your Church to prepare your way, | make her a voice crying out for justice and mercy."
+    - "You are the faithful one, | keep us faithful to you through the night and the day."
+    - "You open the gates of your kingdom, | welcome into it all who have died in your peace."
+
+christmas-morning-1:
+  intro: "The Word was made flesh and lived among us. With the angels let us praise him and pray"
+  response: "Glory to you, Lord Jesus."
+  petitions:
+    - "Lord Jesus, you were born of the Virgin Mary, | make your home in our hearts this day."
+    - "You were laid in a manger, | teach us to welcome the poor and the homeless."
+    - "The shepherds came with haste to see you, | give us eager hearts to seek you."
+    - "The angels sang peace on earth, | grant your peace to the nations and to our families."
+    - "You became a child to make us children of God, | renew in us the grace of our baptism."
+
+christmas-morning-2:
+  intro: "Let us give thanks to God the Father, who has given us his Son, and pray"
+  response: "Father, through your Son, hear us."
+  petitions:
+    - "You so loved the world that you gave your only Son, | let us love one another as he loved us."
+    - "Your Son came as the light of the world, | let our lives shine with his light today."
+    - "You sent him to the lowly and the humble, | keep us humble and glad in his presence."
+    - "You gave him a mother and a home, | bless our homes and all who live in them."
+    - "In him you have shown your kindness to all, | make us kind to everyone we meet."
+
+christmas-evening-1:
+  intro: "Let us praise Christ, the Son of God and son of Mary, and pray"
+  response: "Christ, born for us, hear our prayer."
+  petitions:
+    - "Lord Jesus, you came to share our life, | let us share your divine life for ever."
+    - "You were born in a stable in the night, | be near all who are cold and alone tonight."
+    - "Herod sought your life, | protect children who suffer from violence and war."
+    - "You were made known to the nations, | let your Church bring your light to every people."
+    - "You came to lead us into the Father's house, | bring the departed into the joy of your kingdom."
+
+christmas-evening-2:
+  intro: "With Mary, who kept these things in her heart, let us pray to God our Father"
+  response: "Father, remember your mercy."
+  petitions:
+    - "You fulfilled your promises in the birth of your Son, | fulfil the hopes of all who wait for you."
+    - "You gave Joseph the care of the Child and his mother, | strengthen fathers and mothers in their work."
+    - "You revealed your Son to Simeon and Anna in the temple, | give to the old the joy of seeing your salvation."
+    - "You gathered the shepherds and the wise men to your Son, | gather all Christians into one."
+    - "Through your Son you give eternal life, | give it to our brothers and sisters who have died."
+
+epiphany-morning:
+  intro: "Christ has appeared to the nations as their light. Let us adore him and pray"
+  response: "Christ, light of the nations, enlighten us."
+  petitions:
+    - "Lord Jesus, the wise men came from the east to worship you, | let all who seek the truth find you."
+    - "They offered you gold, frankincense and myrrh, | accept the offering of our lives this day."
+    - "You were baptized in the Jordan, | let us live as children of the Father in the Holy Spirit."
+    - "At Cana you revealed your glory, | change the water of our poor works into the wine of your love."
+    - "You are the light of every nation, | bring the light of faith to those who do not know you."
+
+epiphany-evening:
+  intro: "Let us pray to the Father, who made known his Son to all the nations"
+  response: "Father, let all the peoples praise you."
+  petitions:
+    - "You led the wise men by a star, | lead the rulers of the nations to seek justice and peace."
+    - "You warned them in a dream to go home by another way, | turn our steps away from evil."
+    - "Over the waters of the Jordan you said: This is my beloved Son, | let us listen to him."
+    - "You call every people to share in your promise, | make your Church a home for all."
+    - "You receive into your light all who have looked for you, | give eternal rest to the departed."
+
+lent-morning-1:
+  intro: "Let us bless Christ, who fasted forty days in the desert for our sake, and pray"
+  response: "Lord, teach us to turn back to you."
+  petitions:
+    - "Lord Jesus, you lived not on bread alone but on every word from the mouth of God, | let your word nourish us today."
+    - "You overcame the tempter in the desert, | give us strength when we are tempted."
+    - "You call us to fast in secret, | keep us from seeking the praise of others."
+    - "You came to call sinners to repentance, | open the hearts of those who have turned away from you."
+    - "You made yourself poor for our sake, | teach us to share our bread with the hungry."
+
+lent-morning-2:
+  intro: "Let us pray to God the Father, who is rich in mercy and slow to anger"
+  response: "Father, have mercy on your people."
+  petitions:
+    - "You give us these days as a time of grace, | let us not receive your grace in vain."
+    - "You desire not the death of the sinner, | turn us from our sins and give us life."
+    - "You ask of us a contrite heart, | make our prayer and fasting pleasing to you."
+    - "You see what is done in secret, | let our almsgiving be humble and generous."
+    - "You gave the law on the mountain, | write your commandments in our hearts."
+
+lent-evening-1:
+  intro: "Let us pray to Christ, who gave his life for the sheep and is near to all who call on him"
+  response: "Lord, remember your people."
+  petitions:
+    - "Lord Jesus, you went up to Jerusalem to suffer for us, | let us follow you on the way of the cross."
+    - "You welcomed the prodigal son home, | bring back those who have wandered far from you."
+    - "You gave the Samaritan woman living water, | give that water to those who thirst for you."
+    - "You opened the eyes of the man born blind, | enlighten catechumens preparing for baptism."
+    - "You called Lazarus out of the tomb, | raise our departed brothers and sisters to life."
+
+lent-evening-2:
+  intro: "As the day ends, let us ask forgiveness from God our Father, whose mercy has no end"
+  response: "Lord, forgive us and hear us."
+  petitions:
+    - "You sent your Son to reconcile the world to yourself, | make us ministers of reconciliation."
+    - "You never tire of forgiving, | teach us to forgive those who have wronged us."
+    - "You are the strength of the weak, | support the sick, the poor and those who are in prison."
+    - "You call your Church to penance and renewal, | let her shine with the holiness of your Son."
+    - "You do not abandon those who die in hope, | grant the departed a place of light and peace."
+
+passion-morning:
+  intro: "Let us adore Christ, who humbled himself and became obedient unto death, even death on a cross"
+  response: "By your cross, Lord, save us."
+  petitions:
+    - "Lord Jesus, you set your face towards Jerusalem, | give us courage to do the will of the Father."
+    - "You were betrayed by a friend and denied by Peter, | keep us faithful to you in the hour of trial."
+    - "You were silent before your accusers, | teach us meekness when we suffer wrong."
+    - "You took up the cross for our salvation, | help us to carry our cross each day."
+    - "You prayed for those who crucified you, | give us hearts that forgive."
+
+passion-evening:
+  intro: "Let us pray to Christ, who was lifted up on the cross to draw all people to himself"
+  response: "Lord, by your passion have mercy on us."
+  petitions:
+    - "You poured out your blood for the forgiveness of sins, | cleanse us and the whole world from sin."
+    - "You gave your mother to the beloved disciple, | let the Church receive her as her mother."
+    - "You promised paradise to the penitent thief, | open the gates of mercy to sinners."
+    - "You were laid in the tomb, | let us be buried with you so as to rise with you."
+    - "You went down to the dead to set them free, | bring the departed into the light of your resurrection."
+
+easter-morning-1:
+  intro: "Christ is risen and dies no more. With joy let us pray to him"
+  response: "Risen Lord, give us life."
+  petitions:
+    - "Lord Jesus, on the first day of the week you rose from the tomb, | let this day be filled with the light of your resurrection."
+    - "You appeared to Mary Magdalene in the garden, | let those who seek you in tears find you."
+    - "You walked with the disciples on the road to Emmaus, | walk with us and open the Scriptures to us."
+    - "You were made known in the breaking of the bread, | let us know you in the Eucharist we share."
+    - "You sent the apostles to proclaim your resurrection, | make us witnesses of your life today."
+
+easter-morning-2:
+  intro: "Let us praise God the Father, who raised Jesus from the dead, and pray"
+  response: "Father, renew us in your Son."
+  petitions:
+    - "You brought your Son out of the darkness of death, | bring us out of the darkness of sin."
+    - "You gave us new birth in the waters of baptism, | let us live as your children in the freedom of the Spirit."
+    - "You made the risen Christ the firstborn of many, | let the newly baptized grow in faith and love."
+    - "You give peace through the risen Lord, | give peace to troubled hearts and to the nations at war."
+    - "You call us to seek the things that are above, | free our hearts from the love of passing things."
+
+easter-evening-1:
+  intro: "In the evening of the first day the risen Lord stood among his disciples. Let us pray to him"
+  response: "Lord, stay with us."
+  petitions:
+    - "Lord Jesus, you showed the disciples your hands and your side, | strengthen the faith of those who doubt."
+    - "You breathed on them and gave them the Holy Spirit, | renew your Church in the gift of the Spirit."
+    - "You gave the apostles power to forgive sins, | let sinners find your mercy in the Church."
+    - "You prepared breakfast for the disciples by the lake, | provide for the hungry and the poor."
+    - "You are the resurrection and the life, | raise our departed brothers and sisters to the glory of your kingdom."
+
+easter-evening-2:
+  intro: "Let us pray to Christ, the Good Shepherd, who laid down his life for his sheep and took it up again"
+  response: "Good Shepherd, hear us."
+  petitions:
+    - "You know your own and your own know you, | gather into your flock those who are scattered."
+    - "You gave Peter the care of your sheep, | sustain the Pope and the bishops in their ministry."
+    - "You call each one by name, | let young people hear your call and follow you."
+    - "You lead your flock to green pastures, | give rest to those who are weary tonight."
+    - "You have overcome death for ever, | lead the departed through the valley of death into your light."
+
+spirit-morning:
+  intro: "Christ has gone up to the Father and has sent us the Spirit he promised. Let us pray"
+  response: "Lord, send us your Spirit."
+  petitions:
+    - "Lord Jesus, you promised not to leave us orphans, | let us know you near us through your Spirit this day."
+    - "You promised the Spirit of truth, | lead your Church into all the truth."
+    - "You sent the apostles to the ends of the earth, | give boldness to all who preach your Gospel."
+    - "You pray to the Father that we may be one, | heal the divisions among Christians."
+    - "You give the Spirit who prays within us, | teach us to pray as we ought."
+
+spirit-evening:
+  intro: "With Mary and the apostles gathered in prayer, let us call upon the Father"
+  response: "Father, renew the face of the earth."
+  petitions:
+    - "You poured out your Spirit at Pentecost, | pour out your gifts on your Church today."
+    - "Your Spirit gave the apostles tongues of fire, | let all peoples hear the Gospel in their own tongue."
+    - "Your Spirit is the giver of life, | comfort the sick and the dying."
+    - "Your Spirit is the bond of love, | make our families and communities one in love."
+    - "By your Spirit you will raise our mortal bodies, | raise the departed to everlasting life."
+
+trinity-morning:
+  intro: "Let us bless the Father, the Son and the Holy Spirit, one God, and pray"
+  response: "Holy Trinity, one God, have mercy on us."
+  petitions:
+    - "Father, you created all things by your Word, | let all creation praise you this day."
+    - "Son of God, you became man to reveal the Father, | let us know the Father through you."
+    - "Holy Spirit, you pour the love of God into our hearts, | make us live in that love."
+    - "Holy Trinity, in your name we were baptized, | keep us faithful to our baptism."
+    - "Holy Trinity, you live in those who love you, | make our hearts your dwelling place."
+
+trinity-evening:
+  intro: "Through Christ, in the Holy Spirit, let us pray to God the Father"
+  response: "Glory to you, Father, Son and Holy Spirit."
+  petitions:
+    - "You sent your Son and your Spirit for our salvation, | let all people come to know you, the one true God."
+    - "You make your Church one, as you are one, | bring all Christians into unity."
+    - "You give the Spirit of adoption, | let us call you Father with trust."
+    - "You are the beginning and end of all things, | let us find in you our rest."
+    - "You call us to see you face to face, | bring the departed to the vision of your glory."
+
+corpus-morning:
+  intro: "Let us adore Christ, who gave us his Body and his Blood, and pray"
+  response: "Christ, bread of life, give us life."
+  petitions:
+    - "Lord Jesus, you are the living bread come down from heaven, | let us hunger for you above all things."
+    - "You gave yourself to the apostles at the Last Supper, | let our celebration of the Eucharist make us one."
+    - "You fed the crowds in the desert, | give daily bread to all who are hungry."
+    - "You remain with us in the sacrament of your love, | teach us to adore you in spirit and in truth."
+    - "You are the food of travellers, | strengthen those who will receive you for the last time."
+
+corpus-evening:
+  intro: "Let us pray to Christ, priest of the new covenant in his blood"
+  response: "Lord, remember your covenant."
+  petitions:
+    - "You offered yourself once for all, | let your sacrifice bear fruit in the whole world."
+    - "You gave the Church the command: Do this in memory of me, | sustain the priests who serve at your altar."
+    - "You make of many grains one bread, | make of us one body in you."
+    - "You promised that whoever eats this bread will live for ever, | raise up on the last day the departed who received you."
+    - "You prepare for us the banquet of your kingdom, | let us sit at your table with all the saints."
+
+heart-morning:
+  intro: "Let us pray to Christ, meek and humble of heart, who loved us to the end"
+  response: "Heart of Jesus, have mercy on us."
+  petitions:
+    - "Lord Jesus, from your pierced side flowed blood and water, | wash us and give us life from the fountain of your heart."
+    - "You call all who labour and are burdened, | give rest to the weary and the oppressed."
+    - "You had compassion on the crowds, | make our hearts compassionate like yours."
+    - "You went in search of the lost sheep, | bring back those who have strayed from you."
+    - "You loved your own to the end, | let us remain in your love."
+
+heart-evening:
+  intro: "Let us pray to Christ, whose heart was pierced for our sins"
+  response: "Lord, by your love, save us."
+  petitions:
+    - "From your open heart the Church was born, | make her holy and without blemish."
+    - "You were wounded for our sins, | heal the wounds of sin in the world."
+    - "You draw all people to yourself, | let those who do not know your love come to believe."
+    - "You forgive those who repent, | teach us to forgive one another."
+    - "You open to us the gate of life, | welcome the departed into the joy of your heart."
+
+king-morning:
+  intro: "Let us praise Christ, the King of the universe, to whom the Father has given all power in heaven and on earth"
+  response: "Your kingdom come, Lord."
+  petitions:
+    - "Lord Jesus, you are the firstborn of all creation, | let all things be renewed in you."
+    - "You reign from the cross, | teach us that to serve is to reign."
+    - "You are the King of truth, | let all who seek the truth hear your voice."
+    - "You will come to judge the living and the dead, | find us ready, serving you in the least of our brothers and sisters."
+    - "You will hand over the kingdom to the Father, | let us share your kingdom of justice, love and peace."
+
+king-evening:
+  intro: "Let us pray to Christ the King, who loves us and has freed us from our sins by his blood"
+  response: "Lord, remember us in your kingdom."
+  petitions:
+    - "You made us a kingdom and priests for God, | let your Church serve you in holiness."
+    - "You are the Prince of peace, | give peace to the nations and wisdom to those who govern them."
+    - "You care for the poor and the needy, | let no one be forgotten in our society."
+    - "You opened paradise to the penitent thief, | have mercy on all who turn to you at the end of life."
+    - "You are the Lord of the living and the dead, | bring the departed into your eternal kingdom."
+
+# The Common of Saints.
+
+bvm-morning:
+  intro: "Let us praise Christ, born of the Virgin Mary, and pray to him with confidence"
+  response: "Lord, may your Mother pray for us."
+  petitions:
+    - "You chose Mary to be your Mother, | make us also a dwelling fit for you."
+    - "Mary heard your word and kept it in her heart, | let your word take root in us today."
+    - "Mary stood by your Cross, | stand by all who suffer and are alone."
+    - "You gave your Mother to the beloved disciple, | teach us to welcome one another as your family."
+    - "Mary went with haste to serve Elizabeth, | make us quick to help those in need."
+
+bvm-evening:
+  intro: "Let us give thanks to God the Father, who looked upon the lowliness of his handmaid, and say"
+  response: "Father, show us your mercy."
+  petitions:
+    - "You did great things for the Virgin Mary, | do great things also in your Church."
+    - "You cast down the mighty and lift up the lowly, | raise up the poor and those who have no voice."
+    - "You filled the hungry with good things, | feed all who lack their daily bread."
+    - "Mary waited with the apostles for the Holy Spirit, | send your Spirit on all who pray together."
+    - "You took Mary into your glory, | bring our departed brothers and sisters into your presence."
+
+apostles-morning:
+  intro: "Let us pray to Christ, who built his Church on the foundation of the apostles"
+  response: "Lord, keep your Church in your truth."
+  petitions:
+    - "You called the apostles to follow you, | give us the grace to answer your call today."
+    - "You sent them to make disciples of all nations, | let your Gospel reach every people."
+    - "You gave them power to forgive sins, | let all who are burdened find your mercy."
+    - "You prayed that their faith might not fail, | strengthen those who doubt and those who are tempted."
+    - "The apostles bore witness to your resurrection, | make us witnesses of your life in our work."
+
+apostles-evening:
+  intro: "Let us pray to God the Father, who has given us the faith of the apostles"
+  response: "Lord, gather your people in one."
+  petitions:
+    - "You made the apostles shepherds of your flock, | bless our bishops and all who serve your people."
+    - "You kept the apostles one in prayer and in the breaking of bread, | heal the divisions among Christians."
+    - "You gave them courage in persecution, | strengthen those who suffer for the name of Jesus."
+    - "You sent them out poor and trusting, | make your Church free from the love of riches."
+    - "You opened the gates of heaven to the apostles, | open them also to our departed."
+
+martyrs-morning:
+  intro: "Let us praise Christ, the faithful witness, who gave the martyrs strength to lay down their lives"
+  response: "Lord, make us faithful to you."
+  petitions:
+    - "The martyrs loved you more than their own lives, | let us love you above all things."
+    - "They forgave those who put them to death, | teach us to forgive those who wrong us."
+    - "They confessed your name before the world, | give us courage to speak of you today."
+    - "Their blood became the seed of the Church, | let our sufferings bear fruit for others."
+    - "You were with them in their trial, | be with all who are persecuted for their faith."
+
+martyrs-evening:
+  intro: "Let us pray to God the Father, who raised up the martyrs to share the glory of his Son"
+  response: "Father, hear the prayer of your Church."
+  petitions:
+    - "You gave the martyrs victory in weakness, | give strength to all who are weak and afraid."
+    - "You did not abandon them in prison and in death, | comfort prisoners and those condemned to die."
+    - "You made them a sign of your love for all, | let Christians be a sign of peace in a divided world."
+    - "You wiped away their tears, | console those who mourn this evening."
+    - "You gave the martyrs a crown of life, | give eternal life to our departed."
+
+pastors-morning:
+  intro: "Let us pray to Christ, the Good Shepherd, who lays down his life for the sheep"
+  response: "Lord, shepherd your people."
+  petitions:
+    - "You gave your Church holy pastors, | let us follow their teaching and example."
+    - "You know your sheep by name, | seek out those who have strayed from you."
+    - "You fed the crowds who followed you, | feed us with your word and your body."
+    - "You washed the feet of your disciples, | make all who lead your people humble servants."
+    - "You call workers into your harvest, | call many to serve you as priests and missionaries."
+
+pastors-evening:
+  intro: "Let us pray to God, who cares for his flock through the shepherds he gives"
+  response: "Lord, be with your servants."
+  petitions:
+    - "Bless our Pope and our bishops, | keep them faithful to the Gospel of your Son."
+    - "Give your priests wisdom and patience, | let them be signs of your mercy to all."
+    - "Strengthen pastors who work in danger and poverty, | let them not lose heart."
+    - "Guide the teachers of your Church, | let them hand on the truth with love."
+    - "You rewarded your servants with eternal joy, | receive our departed into your peace."
+
+virgins-morning:
+  intro: "Let us praise Christ, the Bridegroom, who calls us to the wedding feast of heaven"
+  response: "Lord, keep us undivided in your love."
+  petitions:
+    - "You chose holy virgins to belong to you alone, | let our hearts be wholly yours."
+    - "The wise virgins kept their lamps burning, | keep us watchful for your coming."
+    - "You gave them freedom to serve you and their neighbour, | free us from all that holds us back."
+    - "You were their joy and their treasure, | let us seek you above every gift."
+    - "You protect the pure of heart, | guard the young from every harm."
+
+virgins-evening:
+  intro: "Let us pray to God the Father, who has called us to holiness in body and soul"
+  response: "Lord, make us holy."
+  petitions:
+    - "Bless all who have given their lives to you in consecrated chastity, | keep them faithful and joyful."
+    - "Give strength to those who are tempted, | let them find in you their rest."
+    - "Protect children and young people, | let them grow in purity and truth."
+    - "Comfort women who suffer violence and contempt, | let them know their dignity in your sight."
+    - "You welcome the wise virgins into the feast, | welcome our departed into your kingdom."
+
+saints-morning:
+  intro: "Let us praise Christ, the source of all holiness, and pray to him"
+  response: "Lord, make us holy."
+  petitions:
+    - "You called your saints to follow you in every way of life, | let us serve you in our daily work."
+    - "You gave them a love that seeks no reward, | teach us to give without counting the cost."
+    - "Your saints found you in the poor and the sick, | open our eyes to see you in our neighbour."
+    - "They were faithful in small things, | let us be faithful in the duties of this day."
+    - "They prayed without ceasing, | teach us to pray."
+
+saints-evening:
+  intro: "Let us pray to God the Father, who is glorified in the assembly of his saints"
+  response: "Father, hear our prayer."
+  petitions:
+    - "You made your saints a light for their own time, | raise up saints in our time also."
+    - "You blessed the families of your saints, | bless our homes and those we love."
+    - "You gave them patience in trials, | strengthen the sick and the lonely."
+    - "You led them through the narrow gate, | guide all who are searching for you."
+    - "You gave your saints a share in your glory, | give our departed a place among them."
+
+dedication-morning:
+  intro: "Let us pray to Christ, the living stone, on whom we are built into a spiritual house"
+  response: "Lord, build up your Church."
+  petitions:
+    - "You made us temples of the Holy Spirit, | keep us holy in body and soul."
+    - "You are the cornerstone of your Church, | let her stand firm on you."
+    - "You drove out of the temple those who made it a market, | cleanse your Church of all that is unworthy."
+    - "Your house is a house of prayer for all peoples, | let all who enter our churches find you."
+    - "You are present where two or three are gathered, | be with our communities today."
+
+dedication-evening:
+  intro: "Let us pray to God the Father, who dwells in the heavenly Jerusalem and among his people"
+  response: "Lord, dwell among us."
+  petitions:
+    - "Bless all who build and care for your churches, | let them build also your living Church."
+    - "Unite in one family all who are baptized, | let them gather at one table."
+    - "Let those who are far from you come home, | welcome them in your house."
+    - "Bring peace to the cities of the earth, | let them be places of justice and love."
+    - "Bring our departed into the holy city, | where there is no more mourning or pain."
+
+angels-morning:
+  intro: "Let us praise God, whom the angels worship without ceasing"
+  response: "Holy, holy, holy Lord."
+  petitions:
+    - "You sent your angels to guard us in all our ways, | keep us safe this day."
+    - "Your angels rejoice over one sinner who repents, | turn our hearts to you."
+    - "Michael fought against the powers of evil, | defend us in the hour of temptation."
+    - "Gabriel announced the coming of your Son, | let us receive your word with faith."
+    - "Raphael guided Tobias on his way, | guide all travellers and heal the sick."
+
+angels-evening:
+  intro: "Let us pray to God the Father, who sends his angels to serve those who will inherit salvation"
+  response: "Lord, protect us."
+  petitions:
+    - "Let your angels watch over our homes this night, | keep us from every danger."
+    - "Your angels see your face always, | protect the little ones whom they guard."
+    - "Send your holy angels to those who are dying, | let them not fear."
+    - "Let us join our praise with the song of the angels, | now and for ever."
+    - "Let your angels lead our departed into paradise, | to the joy of your presence."
+
+dead-morning:
+  intro: "Let us pray to Christ, who rose from the dead and will raise up our mortal bodies"
+  response: "Lord, you are our life and our resurrection."
+  petitions:
+    - "You wept at the tomb of Lazarus, | comfort all who mourn."
+    - "You conquered death by your death, | free us from the fear of death."
+    - "You are the resurrection and the life, | give life to all who believe in you."
+    - "You promised the thief a place in paradise, | have mercy on all who die today."
+    - "You will come again in glory, | let us be ready to meet you."
+
+dead-evening:
+  intro: "Let us pray to God the Father, who did not spare his own Son, but gave him up for us all"
+  response: "Lord, give them eternal rest."
+  petitions:
+    - "Remember our parents, relatives and friends who have died, | let them see your face."
+    - "Remember those who have no one to pray for them, | let them find mercy with you."
+    - "Remember those who died suddenly or by violence, | receive them in your peace."
+    - "Remember those who served your people, | give them the reward of faithful servants."
+    - "Remember all the faithful departed, | bring them to the light where there is no darkness."

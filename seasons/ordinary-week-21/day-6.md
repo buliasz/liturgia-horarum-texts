@@ -3,9 +3,11 @@ season-week: ordinary-week-21
 psalter-week: 1
 weekday: 6
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -47,3 +49,39 @@ For what is the profit, when His table indeed is full of golden cups, but He per
 Let this then be thy thought with regard to Christ also, when He is going about a wanderer, and a stranger, needing a roof to cover Him; and thou, neglecting to receive Him, deckest out a pavement, and walls, and capitals of columns, and hangest up silver chains by means of lamps, but Himself bound in prison thou wilt not even look upon.
 
 And these things I say, not forbidding munificence in these matters, but admonishing you to do those other works together with these, or rather even before these. Because for not having done these no one was ever blamed, but for those, hell is threatened, and unquenchable fire, and the punishment with evil spirits. Do not therefore while adorning His house overlook thy brother in distress, for he is more properly a temple than the other.
+
+## big_reading_1.responsory
+{R.} Teach me, LORD, the way of your statutes. {*} I will keep them to the end.\
+{V.} Give me understanding, and I will keep your law {*} I will keep them to the end.
+
+## big_reading_2.responsory
+{R.} To proclaim your loving kindness in the morning, {*} and your faithfulness every night.\
+{V.} It is a good thing to give thanks to the LORD {*} and your faithfulness every night.
+
+## prayer
+Almighty and merciful God, by whose gift your faithful serve you worthily and in a manner deserving of praise, grant, we pray, that we may run without stumbling towards your promises. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty and merciful God, by whose gift your faithful serve you worthily and in a manner deserving of praise, grant, we pray, that we may run without stumbling towards your promises. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty and merciful God, by whose gift your faithful serve you worthily and in a manner deserving of praise, grant, we pray, that we may run without stumbling towards your promises. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty and merciful God, by whose gift your faithful serve you worthily and in a manner deserving of praise, grant, we pray, that we may run without stumbling towards your promises. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty and merciful God, by whose gift your faithful serve you worthily and in a manner deserving of praise, grant, we pray, that we may run without stumbling towards your promises. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty and merciful God, by whose gift your faithful serve you worthily and in a manner deserving of praise, grant, we pray, that we may run without stumbling towards your promises. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

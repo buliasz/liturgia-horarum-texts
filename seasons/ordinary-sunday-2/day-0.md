@@ -3,9 +3,11 @@ season-week: ordinary-sunday-2
 psalter-week: 2
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +41,39 @@ I do not command you, as though I were somewhat. For even though I am in bonds f
 So then it becometh you to run in harmony with the mind of the bishop; which thing also ye do. For your honorable presbytery, which is worthy of God, is attuned to the bishop, even as its strings to a lyre. Therefore in your concord and harmonious love Jesus Christ is sung. And do ye, each and all, form yourselves into a chorus, that being harmonious in concord and taking the key note of God ye may in unison sing with one voice through Jesus Christ unto the Father, that He may both hear you and acknowledge you by your good deeds to be members of His Son. It is therefore profitable for you to be in blameless unity, that ye may also be partakers of God always.
 
 For if I in a short time had such converse with your bishop, which was not after the manner of men but in the Spirit, how much more do I congratulate you who are closely joined with him as the Church is with Jesus Christ and as Jesus Christ is with the Father, that all things may be harmonious in unity. Let no man be deceived. If any one be not within the precinct of the altar, he lacketh the bread of God. For, if the prayer of one and another hath so great force, how much more that of the bishop and of the whole Church.
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

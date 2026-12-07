@@ -1,0 +1,417 @@
+# Eastertide (Easter Sunday to Pentecost, with Evening Prayer of Holy Saturday) and the solemnities of the
+# Lord that follow Pentecost (Trinity, the Body and Blood of Christ, the Sacred Heart): what
+# tools/seasons.py writes in seasons/<key>/… and sanctorale/<MM>/… . Facts only, the texts come from the
+# sources named (see seasons/advent-christmas.yaml and seasons/lent.yaml):
+#
+# - first: the biblical reading of the Office of Readings (the index of catholic-resources.org); on Easter
+#   Sunday, which has the readings of the Vigil there, the first of them;
+# - second: the second reading from the Fathers; where the index names a reading without a free English
+#   translation, another passage of the Fathers on the same mystery is read (Saint Leo the Great on the
+#   Resurrection and the Ascension, Saint Cyril of Jerusalem, Saint Augustine on the Gospel of John, which
+#   is read at Mass in these weeks, Saint Gregory Nazianzen);
+# - short readings: the index of short readings of catholic-resources.org (the solemnities after Pentecost
+#   are not in it: their short readings are chosen for this repository);
+# - antiphons, responsories: verses of the Gospels and the Psalms chosen for this repository; in
+#   Eastertide the antiphons end with Alleluia (`alleluia`);
+# - prayers: seasons/collects.yaml; intercessions: seasons/intercessions.yaml; hymns: seasons/hymns.yaml
+#   (or psalter/hymns.yaml).
+#
+# The moveable solemnities are celebrations under a key date with the rule easter-offset (the days after
+# Easter Sunday); their Evening Prayer I is a file of its own under the day before (with one day less).
+# The Ascension is kept on the Thursday of the sixth week of Easter.
+
+works:
+  leo-sermon-71:
+    {file: npnf212, at: ["Sermon LXXI."], until: "Sermon LXXII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Resurrection of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-72:
+    {file: npnf212, at: ["Sermon LXXII."], until: "Sermon LXXIII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Resurrection of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-73:
+    {file: npnf212, at: ["Sermon LXXIII."], until: "Sermon LXXIV.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Ascension of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-74:
+    {file: npnf212, at: ["Sermon LXXIV."], until: "Sermon LXXV.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the Ascension of the Lord by Saint Leo the Great, pope"}
+  leo-sermon-75:
+    {file: npnf212, at: ["Sermon LXXV."], until: "Sermon LXXVII.", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on Pentecost by Saint Leo the Great, pope"}
+  cyril-lecture-14:
+    {file: npnf207, at: ["Lecture XIV."], until: "Lecture XV.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  cyril-lecture-16:
+    {file: npnf207, at: ["Lecture XVI."], until: "Lecture XVII.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  cyril-lecture-20:
+    {file: npnf207, at: ["Lecture XX."], until: "Lecture XXI.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  cyril-lecture-21:
+    {file: npnf207, at: ["Lecture XXI."], until: "Lecture XXII.", source: nicene-post-nicene-fathers,
+     title: "the catechetical instructions of Saint Cyril of Jerusalem, bishop"}
+  augustine-john-46:
+    {file: npnf107, at: ["Tractate XLVI."], until: "Tractate XLVII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-47:
+    {file: npnf107, at: ["Tractate XLVII."], until: "Tractate XLVIII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-65:
+    {file: npnf107, at: ["Tractate LXV."], until: "Tractate LXVI.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-67:
+    {file: npnf107, at: ["Tractate LXVII."], until: "Tractate LXVIII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-69:
+    {file: npnf107, at: ["Tractate LXIX."], until: "Tractate LXX.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-76:
+    {file: npnf107, at: ["Tractate LXXVI."], until: "Tractate LXXVII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-77:
+    {file: npnf107, at: ["Tractate LXXVII."], until: "Tractate LXXVIII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-80:
+    {file: npnf107, at: ["Tractate LXXX."], until: "Tractate LXXXI.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-83:
+    {file: npnf107, at: ["Tractate LXXXIII."], until: "Tractate LXXXIV.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-94:
+    {file: npnf107, at: ["Tractate XCIV."], until: "Tractate XCV.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-95:
+    {file: npnf107, at: ["Tractate XCV."], until: "Tractate XCVI.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-101:
+    {file: npnf107, at: ["Tractate CI."], until: "Tractate CII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-105:
+    {file: npnf107, at: ["Tractate CV."], until: "Tractate CVI.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-110:
+    {file: npnf107, at: ["Tractate CX."], until: "Tractate CXI.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-120:
+    {file: npnf107, at: ["Tractate CXX."], until: "Tractate CXXI.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-121:
+    {file: npnf107, at: ["Tractate CXXI."], until: "Tractate CXXII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-122:
+    {file: npnf107, at: ["Tractate CXXII."], until: "Tractate CXXIII.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-john-124:
+    {file: npnf107, at: ["Tractate CXXIV."], until: "Introduction.", source: nicene-post-nicene-fathers,
+     title: "the Tractates on the Gospel of John by Saint Augustine, bishop"}
+  augustine-psalm-148:
+    {file: npnf108, at: ["Psalm CXLVIII."], until: "Psalm CXLIX.", source: nicene-post-nicene-fathers,
+     title: "the Expositions on the Psalms by Saint Augustine, bishop"}
+  gregory-nazianzen-1:
+    {file: npnf207, at: ["Oration I."], until: "Oration II.", sections: roman-text, source: nicene-post-nicene-fathers,
+     title: "a sermon on Easter by Saint Gregory Nazianzen, bishop"}
+  gregory-nazianzen-40:
+    {file: npnf207, at: ["Oration XL."], until: "Oration XLI.", sections: roman-text, source: nicene-post-nicene-fathers,
+     title: "a sermon on holy Baptism by Saint Gregory Nazianzen, bishop"}
+  gregory-nazianzen-41:
+    {file: npnf207, at: ["Oration XLI."], until: "Oration XLII.", sections: roman-text, source: nicene-post-nicene-fathers,
+     title: "a sermon on Pentecost by Saint Gregory Nazianzen, bishop"}
+  justin-apology-61:
+    {file: anf01, at: ["Chapter LXI.--Christian baptism."], until: "Chapter LXII.--Its imitation by demons.", first: 1,
+     source: ante-nicene-fathers, title: "the First Apology of Saint Justin, martyr"}
+  justin-apology-66:
+    {file: anf01, at: ["Chapter LXVI.--Of the Eucharist."], until: "Chapter LXVII.--Weekly worship of the Christians.", first: 1,
+     source: ante-nicene-fathers, title: "the First Apology of Saint Justin, martyr"}
+  justin-apology-67:
+    {file: anf01, at: ["Chapter LXVII.--Weekly worship of the Christians."], until: "Chapter LXVIII.--Conclusion.", first: 1,
+     source: ante-nicene-fathers, title: "the First Apology of Saint Justin, martyr"}
+  irenaeus-3-17:
+    {file: anf01, at: ["Against Heresies: Book III", "Chapter XVII.--The apostles teach..."],
+     until: "Chapter XVIII.--Continuation...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+  irenaeus-5-2:
+    {file: anf01, at: ["Against Heresies: Book V", "Chapter II.--When Christ visited us..."],
+     until: "Chapter III.--The power and glory...", source: ante-nicene-fathers,
+     title: "the treatise Against Heresies by Saint Irenaeus, bishop"}
+
+seasons:
+  easter:
+    alleluia: true
+    hymns: {office-of-readings: rex-sempiterne-caelitum, morning-prayer: aurora-caelum-purpurat, evening-prayer: ad-regias-agni-dapes}
+    invitatory: {ref: Rom 6:9}
+    responsories:
+      morning-prayer: {ref: Ps 118:22-23, lines: [1, 2, 3]}
+      evening-prayer: {ref: Ps 118:23-24, lines: [3, 4, 1]}
+    intercessions:
+      morning-prayer: [easter-morning-1, easter-morning-2]
+      evening-prayer: [easter-evening-1, easter-evening-2]
+    oor-responsories:
+      # by weekday (Sunday first), after the first and after the second reading
+      1: [{ref: Ps 118:15-17, lines: [5, 6, 3]}, {ref: Ps 16:9-10, lines: [1, 2, 3]}, {ref: Ps 30:2-4, lines: [5, 6, 3]},
+          {ref: Ps 66:1-3, lines: [1, 2, 4]}, {ref: Ps 98:1-2, lines: [1, 2, 4]}, {ref: Ps 116:8-9, lines: [1, 4, 2]},
+          {ref: Ps 57:8-9, lines: [4, 5, 1]}]
+      2: [{ref: Ps 118:22-24, lines: [5, 6, 1]}, {ref: Ps 118:28-29, lines: [1, 2, 3]}, {ref: Ps 66:16-17, lines: [1, 2, 3]},
+          {ref: Ps 103:1-2, lines: [1, 2, 3]}, {ref: Ps 18:2-3, lines: [2, 3, 1]}, {ref: Ps 16:9-10, lines: [3, 4, 1]},
+          {ref: Ps 98:1-2, lines: [4, 5, 1]}]
+    short-readings:
+      0: {morning-prayer: Acts 10:40-43, terce: 1 Cor 15:3b-5, sext: Eph 2:4-6, none: Rom 6:4, evening-prayer: Heb 10:12-14,
+          evening-prayer-1: 1 Pet 2:9-10}
+      1: {morning-prayer: Rom 10:8b-10, terce: Rev 1:17c-18, sext: "Col 2:9, 12", none: "2 Tim 2:8, 11", evening-prayer: Heb 8:1b-3a}
+      2: {morning-prayer: Acts 13:30-33, terce: Col 3:1-2, sext: 1 Pet 3:21-22a, none: Acts 4:11-12, evening-prayer: 1 Pet 2:4-5}
+      3: {morning-prayer: Rom 6:8-11, terce: Rom 4:24-25, sext: 1 John 5:5-6a, none: Eph 4:23-24, evening-prayer: Heb 7:24-27}
+      4: {morning-prayer: Rom 8:10-11, terce: 1 Cor 12:13, sext: Titus 3:5b-7, none: Col 1:12-14, evening-prayer: "1 Pet 3:18, 22"}
+      5: {morning-prayer: Acts 5:30-32, terce: "Acts 2:32, 36", sext: Gal 3:27-28, none: 1 Cor 5:7-8, evening-prayer: Heb 5:8-10}
+      6: {morning-prayer: Rom 14:7-9, terce: Rom 5:10-11, sext: 1 Cor 15:20-22, none: 2 Cor 5:14-15}
+      octave: {morning-prayer: Acts 10:40-43, terce: 1 Cor 15:3b-5, sext: Eph 2:4-6, none: Rom 6:4, evening-prayer: Heb 10:12-14}
+  easter-octave:
+    like: easter
+    invitatory: {ref: Ps 118:24, lines: [1]}
+  ascension:
+    # From the Ascension to Pentecost.
+    like: easter
+    hymns: {office-of-readings: salutis-humanae-sator, morning-prayer: aeterne-rex-altissime, evening-prayer: salutis-humanae-sator}
+    invitatory: {ref: Ps 47:6, lines: [1, 2]}
+    responsories:
+      morning-prayer: {ref: Ps 47:6-7, lines: [1, 2, 3]}
+      evening-prayer: {ref: Ps 68:19, lines: [1, 2, 3]}
+    intercessions:
+      morning-prayer: [spirit-morning, easter-morning-1]
+      evening-prayer: [spirit-evening, easter-evening-1]
+  after-ascension:
+    # The seventh week of Easter, with its own short readings of Evening Prayer.
+    like: ascension
+    short-readings:
+      0: {morning-prayer: Acts 10:40-43, terce: 1 Cor 15:3b-5, sext: Eph 2:4-6, none: Rom 6:4, evening-prayer: Heb 10:12-14,
+          evening-prayer-1: 1 Pet 2:9-10}
+      1: {morning-prayer: Rom 10:8b-10, terce: Rev 1:17c-18, sext: "Col 2:9, 12", none: "2 Tim 2:8, 11", evening-prayer: Rom 8:14-17}
+      2: {morning-prayer: Acts 13:30-33, terce: Col 3:1-2, sext: 1 Pet 3:21-22a, none: Acts 4:11-12, evening-prayer: Rom 8:26-27}
+      3: {morning-prayer: Rom 6:8-11, terce: Rom 4:24-25, sext: 1 John 5:5-6a, none: Eph 4:23-24, evening-prayer: 1 Cor 2:9b-10}
+      4: {morning-prayer: Rom 8:10-11, terce: 1 Cor 12:13, sext: Titus 3:5b-7, none: Col 1:12-14, evening-prayer: 1 Cor 6:19-20}
+      5: {morning-prayer: Acts 5:30-32, terce: "Acts 2:32, 36", sext: Gal 3:27-28, none: 1 Cor 5:7-8,
+          evening-prayer: "Gal 5:16, 22-23a, 25"}
+      6: {morning-prayer: Rom 14:7-9, terce: Rom 5:10-11, sext: 1 Cor 15:20-22, none: 2 Cor 5:14-15}
+  pentecost:
+    like: easter
+    hymns: {office-of-readings: jam-christus-astra, morning-prayer: beata-nobis-gaudia, evening-prayer: veni-creator}
+    invitatory: {ref: Ps 104:30, lines: [1]}
+    responsories:
+      morning-prayer: {ref: Ps 143:10, lines: [1, 2, 3]}
+      evening-prayer: {ref: Isa 44:3, lines: [3, 4, 1]}
+    intercessions:
+      morning-prayer: [spirit-morning]
+      evening-prayer: [spirit-evening]
+  trinity:
+    like: easter
+    alleluia: false
+    hymns: {office-of-readings: tu-trinitatis, morning-prayer: summae-parens, evening-prayer: iam-sol}
+    invitatory: {ref: Isa 6:3, lines: [2]}
+    responsories:
+      morning-prayer: {ref: Ps 145:2-3, lines: [3, 4, 1]}
+      evening-prayer: {ref: Ps 33:6-7, lines: [1, 2, 3]}
+    intercessions:
+      morning-prayer: [trinity-morning]
+      evening-prayer: [trinity-evening]
+  corpus-christi:
+    like: easter
+    alleluia: false
+    hymns: {office-of-readings: sacris-solemniis, morning-prayer: verbum-supernum-prodiens-corpus-christi, evening-prayer: pange-lingua}
+    invitatory: {ref: Ps 34:9, lines: [1]}
+    responsories:
+      morning-prayer: {ref: Ps 147:12-14, lines: [6, 5, 1]}
+      evening-prayer: {ref: Ps 111:4-5, lines: [3, 4, 1]}
+    intercessions:
+      morning-prayer: [corpus-morning]
+      evening-prayer: [corpus-evening]
+  sacred-heart:
+    like: easter
+    alleluia: false
+    hymns: {office-of-readings: auctor-beate-saeculi, morning-prayer: jesu-dulcis-memoria, evening-prayer: auctor-beate-saeculi}
+    invitatory: {ref: Ps 36:8, lines: [1]}
+    responsories:
+      morning-prayer: {ref: Jer 31:3, lines: [2, 3, 1]}
+      evening-prayer: {ref: Ps 33:20-21, lines: [3, 4, 1]}
+    intercessions:
+      morning-prayer: [heart-morning]
+      evening-prayer: [heart-evening]
+
+keys:
+  easter-day:
+    # Easter Sunday, and under weekday 6 the Evening Prayer of Holy Saturday (a day of the Triduum).
+    season: easter-octave
+    collect: easter-day
+    psalmody: sunday
+    psalter: {0: 1-0, 6: 1-6}
+    night-prayer: {0: 0, 6: 6}
+    days:
+      0: {first: Exod 14:15-15:1a, second: {work: gregory-nazianzen-1, sections: "1-5", address: "1, 1-5"},
+          short-readings: octave, morning-prayer: {ref: Mark 16:2}, evening-prayer: {ref: Matt 28:6}}
+      6: {season: passion, psalmody: psalter, collect: paschal-triduum, short-readings: {evening-prayer: 1 Pet 1:18-21},
+          evening-prayer: {ref: Matt 27:61}}
+  easter-octave:
+    season: easter-octave
+    collect: easter-day
+    psalmody: sunday
+    short-readings: octave
+    days:
+      1: {first: 1 Pet 1:1-21, second: {work: leo-sermon-71, sections: "1-2", address: "71, 1-2"}, collect: easter-monday,
+          morning-prayer: {ref: Matt 28:9}, evening-prayer: {ref: Matt 28:10}}
+      2: {first: 1 Pet 1:22-2:10, second: {work: leo-sermon-71, sections: "3-4", address: "71, 3-4"}, collect: easter-tuesday,
+          morning-prayer: {ref: John 20:16}, evening-prayer: {ref: John 20:17}}
+      3: {first: 1 Pet 2:11-25, second: {work: leo-sermon-72, sections: "1-2", address: "72, 1-2"}, collect: easter-wednesday,
+          morning-prayer: {ref: Luke 24:32}, evening-prayer: {ref: Luke 24:29}}
+      4: {first: 1 Pet 3:1-17, second: {work: cyril-lecture-20, sections: "4-6", address: "20, 4-6"}, collect: easter-thursday,
+          morning-prayer: {ref: Luke 24:36}, evening-prayer: {ref: Luke 24:39}}
+      5: {first: 1 Pet 3:18-4:11, second: {work: cyril-lecture-21, sections: "1-3", address: "21, 1-3"}, collect: easter-friday,
+          morning-prayer: {ref: John 21:6}, evening-prayer: {ref: John 21:12}}
+      6: {first: 1 Pet 4:12-5:14, second: {work: cyril-lecture-22, sections: "1; 3-6; 9", address: "22, 1. 3-6. 9"},
+          collect: easter-saturday, morning-prayer: {ref: Mark 16:15}}
+  easter-sunday-2:
+    season: easter
+    collect: easter-2
+    days:
+      0: {first: Col 3:1-17, second: {work: augustine-john-121, sections: "4-5", address: "121, 4-5"},
+          morning-prayer: {ref: John 20:29}, evening-prayer: {ref: John 20:28}}
+      6: {evening-prayer: {ref: John 20:20}, evening-short-reading: 1 Pet 2:9-10}
+  easter-week-2:
+    season: easter
+    collect: easter-2
+    days:
+      1: {first: Rev 1:1-20, second: {work: leo-sermon-72, sections: "3-4", address: "72, 3-4"}}
+      2: {first: Rev 2:1-11, second: {work: leo-sermon-72, sections: "5-7", address: "72, 5-7"}}
+      3: {first: Rev 2:12-29, second: {work: leo-sermon-63, sections: "3; 6-7", address: "63, 3. 6-7"}}
+      4: {first: Rev 3:1-22, second: {work: cyril-lecture-14, sections: "2-4", address: "14, 2-4"}}
+      5: {first: Rev 4:1-11, second: {work: cyril-lecture-13, sections: "38-40", address: "13, 38-40"}}
+      6: {first: Rev 5:1-14, second: {work: gregory-nazianzen-45, sections: "1-2", address: "45, 1-2"}}
+  easter-sunday-3:
+    season: easter
+    collect: easter-3
+    days:
+      0: {first: Rev 6:1-17, second: {parts: [{work: justin-apology-66, sections: "1"}, {work: justin-apology-67, sections: "1"}],
+          address: "66-67"},
+          morning-prayer: {ref: Luke 24:35}, evening-prayer: {ref: John 21:12}}
+      6: {evening-prayer: {ref: Luke 24:32}}
+  easter-week-3:
+    season: easter
+    collect: easter-3
+    days:
+      1: {first: Rev 7:1-17, second: {work: gregory-nazianzen-45, sections: "28-30", address: "45, 28-30"}}
+      2: {first: Rev 8:1-13, second: {work: leo-sermon-71, sections: "5-6", address: "71, 5-6"}}
+      3: {first: Rev 9:1-12, second: {work: justin-apology-61, sections: "1", address: "61"}}
+      4: {first: Rev 9:13-21, second: {work: irenaeus-5-2, sections: "2-3", address: "5, 2, 2-3"}}
+      5: {first: Rev 10:1-11, second: {work: cyril-lecture-14, sections: "17-18", address: "14, 17-18"}}
+      6: {first: Rev 11:1-19, second: {work: augustine-john-26, sections: "13", address: "26, 13"}}
+  easter-sunday-4:
+    season: easter
+    collect: easter-4
+    days:
+      0: {first: Rev 12:1-17, second: {work: augustine-john-46, sections: "1-2", address: "46, 1-2"},
+          morning-prayer: {ref: John 10:14}, evening-prayer: {ref: John 10:27}}
+      6: {evening-prayer: {ref: John 10:11}}
+  easter-week-4:
+    season: easter
+    collect: easter-4
+    days:
+      1: {first: Rev 13:1-18, second: {work: cyril-lecture-16, sections: "1-4", address: "16, 1-4"}}
+      2: {first: Rev 14:1-13, second: {work: augustine-john-47, sections: "3", address: "47, 3"}}
+      3: {first: Rev 14:14-15:4, second: {work: cyril-lecture-16, sections: "11-12", address: "16, 11-12"}}
+      4: {first: Rev 15:5-16:21, second: {work: augustine-john-65, sections: "1-2", address: "65, 1-2"}}
+      5: {first: Rev 17:1-18, second: {work: 1 Clem, ref: "36:1-2; 37-38"}}
+      6: {first: Rev 18:1-20, second: {work: augustine-john-67, sections: "1-2", address: "67, 1-2"}}
+  easter-sunday-5:
+    season: easter
+    collect: easter-5
+    days:
+      0: {first: Rev 18:21-19:10, second: {work: augustine-john-69, sections: "1; 4", address: "69, 1. 4"},
+          morning-prayer: {ref: John 14:6}, evening-prayer: {ref: John 15:5}}
+      6: {evening-prayer: {ref: John 14:1}}
+  easter-week-5:
+    season: easter
+    collect: easter-5
+    days:
+      1: {first: Rev 19:11-21, second: {work: gregory-nazianzen-1, sections: "6-7", address: "1, 6-7"}}
+      2: {first: Rev 20:1-15, second: {work: augustine-john-77, sections: "3-4", address: "77, 3-4"}}
+      3: {first: Rev 21:1-8, second: {work: Diogn, ref: "5-6"}}
+      4: {first: Rev 21:9-27, second: {work: augustine-john-80, sections: "1-2", address: "80, 1-2"}}
+      5: {first: Rev 22:1-9, second: {work: augustine-john-83, sections: "1-2", address: "83, 1-2"}}
+      6: {first: Rev 22:10-21, second: {work: augustine-psalm-148, sections: "1-2", address: "Ps 148, 1-2"}}
+  easter-sunday-6:
+    season: easter
+    collect: easter-6
+    days:
+      0: {first: 1 John 1:1-10, second: {work: augustine-john-76, sections: "2-3", address: "76, 2-3"},
+          morning-prayer: {ref: John 14:23}, evening-prayer: {ref: John 15:9}}
+      6: {evening-prayer: {ref: John 14:15}}
+  easter-week-6:
+    # The Thursday is the Ascension (sanctorale, easter-offset); its file here is a fallback.
+    season: easter
+    collect: easter-6
+    days:
+      1: {first: 1 John 2:1-11, second: {work: augustine-john-94, sections: "1-2", address: "94, 1-2"}}
+      2: {first: 1 John 2:12-17, second: {work: augustine-john-95, sections: "1", address: "95, 1"}}
+      3: {first: 1 John 2:18-29, second: {work: leo-sermon-73, sections: "2-4", address: "73, 2-4"}}
+      4: {first: 1 John 3:1-10, second: {work: augustine-john-101, sections: "5", address: "101, 5"}}
+      5: {first: 1 John 3:1-10, second: {work: leo-sermon-74, sections: "1; 5", address: "74, 1. 5"}, season: ascension,
+          collect: ascension}
+      6: {first: 1 John 3:11-17, second: {work: augustine-john-124, sections: "7", address: "124, 7"}, season: ascension,
+          collect: ascension}
+  easter-sunday-7:
+    season: after-ascension
+    collect: easter-7
+    days:
+      0: {first: 1 John 3:18-24, second: {work: augustine-john-105, sections: "1-3", address: "105, 1-3"},
+          morning-prayer: {ref: John 17:3}, evening-prayer: {ref: John 14:18}}
+      6: {evening-prayer: {ref: John 17:5}}
+  easter-week-7:
+    season: after-ascension
+    collect: easter-7
+    days:
+      1: {first: 1 John 4:1-10, second: {work: cyril-lecture-16, sections: "1; 11-12; 16", address: "16, 1. 11-12. 16"}}
+      2: {first: 1 John 4:11-21, second: {work: gregory-nazianzen-41, sections: "11-12", address: "41, 11-12"}}
+      3: {first: 1 John 5:1-12, second: {work: gregory-nazianzen-41, sections: "13-14", address: "41, 13-14"}}
+      4: {first: 1 John 5:13-21, second: {work: augustine-john-110, sections: "1; 5", address: "110, 1. 5"}}
+      5: {first: 2 John 1-13, second: {work: augustine-john-122, sections: "1-2", address: "122, 1-2"}}
+      6: {first: 3 John 1-15, second: {work: leo-sermon-75, sections: "1-2", address: "75, 1-2"}}
+  pentecost:
+    season: pentecost
+    collect: pentecost
+    psalmody: sunday
+    psalter: {0: 1-0, 6: 1-6}
+    night-prayer: {0: 0, 6: 6}
+    days:
+      0: {first: Rom 8:5-27, second: {work: irenaeus-3-17, sections: "1-3", address: "3, 17, 1-3"},
+          short-readings: {morning-prayer: Acts 5:30-32, terce: 1 Cor 12:13, sext: Titus 3:5b-7, none: 2 Cor 1:21-22,
+                           evening-prayer: Eph 4:3-6},
+          morning-prayer: {ref: Acts 2:4}, evening-prayer: {ref: John 20:22}}
+      6: {evening-prayer: {ref: John 14:26}, evening-short-reading: Rom 8:11}
+
+# The key dates of the moveable solemnities are only keys (see the header).
+celebrations:
+  - {date: "05-14", name: "THE ASCENSION OF THE LORD", rank: solemnity, season: ascension, psalmody: sunday,
+     rule: easter-offset, arg: "39", collect: ascension,
+     first: Eph 4:1-24, second: {work: leo-sermon-74, sections: "2-4", address: "74, 2-4"},
+     short-readings: {morning-prayer: Heb 10:12-14, terce: Rev 1:17c-18, sext: Heb 8:1b-3a, none: Col 3:1-2,
+                      evening-prayer: "1 Pet 3:18, 22"},
+     morning-prayer: {ref: Luke 24:51}, evening-prayer: {ref: Mark 16:19},
+     eve: {evening-prayer: {ref: John 17:5}, short-reading: Eph 2:4-6}}
+  - {date: "05-31", name: "THE MOST HOLY TRINITY", rank: solemnity, season: trinity, psalmody: sunday,
+     rule: easter-offset, arg: "56", collect: trinity,
+     first: 1 Cor 2:1-16, second: {work: gregory-nazianzen-40, sections: "41-42", address: "40, 41-42"},
+     responsories: [{ref: Ps 145:2-3, lines: [1, 2, 3]}, {ref: Ps 8:2-3, lines: [1, 2, 3]}],
+     short-readings: {morning-prayer: 1 Cor 12:4-6, terce: Gal 4:4-6, sext: Rom 5:5, none: Eph 4:4-6,
+                      evening-prayer: Rom 11:33-36},
+     morning-prayer: {ref: Matt 28:19}, evening-prayer: {ref: Isa 6:3, lines: [2, 3]},
+     eve: {evening-prayer: {ref: Ps 96:9, lines: [1, 2]}, short-reading: Eph 4:3-6}}
+  - {date: "06-04", name: "THE MOST HOLY BODY AND BLOOD OF CHRIST", rank: solemnity, season: corpus-christi, psalmody: sunday,
+     rule: easter-offset, arg: "60", collect: corpus-christi,
+     first: Exod 24:1-11, second: {work: ambrose-mysteries, sections: "50-54", address: "50-54"},
+     responsories: [{ref: Ps 34:9-10, lines: [1, 2, 3]}, {ref: Ps 23:5, lines: [1, 2, 4]}],
+     short-readings: {morning-prayer: Mal 1:11, terce: Prov 9:1-2, sext: Wis 16:20, none: Acts 2:42,
+                      evening-prayer: 1 Cor 11:23-25},
+     morning-prayer: {ref: John 6:51}, evening-prayer: {ref: Ps 111:4-5, lines: [3, 4]},
+     eve: {evening-prayer: {ref: Ps 34:9, lines: [1, 2]}, short-reading: 1 Cor 10:16-17}}
+  - {date: "06-12", name: "THE MOST SACRED HEART OF JESUS", rank: solemnity, season: sacred-heart, psalmody: sunday,
+     rule: easter-offset, arg: "68", collect: sacred-heart,
+     first: Rom 8:28-39, second: {work: augustine-john-120, sections: "2-3", address: "120, 2-3"},
+     responsories: [{ref: Ps 36:8-9, lines: [1, 2, 3]}, {ref: Ps 36:6-7, lines: [1, 2, 3]}],
+     short-readings: {morning-prayer: Jer 31:33, terce: 1 John 4:9-10, sext: Eph 2:4-6, none: Rom 8:31b-32,
+                      evening-prayer: Eph 5:2},
+     morning-prayer: {ref: John 19:34}, evening-prayer: {ref: Jer 31:3, lines: [2, 3]},
+     eve: {evening-prayer: {ref: Ps 36:8, lines: [1, 2]}, short-reading: Rom 5:8-9}}

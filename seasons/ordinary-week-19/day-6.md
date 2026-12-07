@@ -3,8 +3,11 @@ season-week: ordinary-week-19
 psalter-week: 3
 weekday: 6
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -64,3 +67,52 @@ You will cast all their sins into the depths of the sea.\
 You will give truth to Jacob,\
 and mercy to Abraham,\
 as you have sworn to our fathers from the days of old.
+
+## big_reading_2.title
+From the Confessions of Saint Augustine, bishop
+
+## big_reading_2.address
+8, 16-18
+
+## big_reading_2.text
+Such was the story of Pontitianus. But Thou, O Lord, whilst he was speaking, didst turn me towards myself, taking me from behind my back, where I had placed myself while unwilling to exercise self-scrutiny; and Thou didst set me face to face with myself, that I might behold how foul I was, and how crooked and sordid, bespotted and ulcerous. And I beheld and loathed myself; and whither to fly from myself I discovered not. And if I sought to turn my gaze away from myself, he continued his narrative, and Thou again opposedst me unto myself, and thrustedst me before my own eyes, that I might discover my iniquity, and hate it. I had known it, but acted as though I knew it not,—winked at it, and forgot it.
+
+But now, the more ardently I loved those whose healthful affections I heard tell of, that they had given up themselves wholly to Thee to be cured, the more did I abhor myself when compared with them. For many of my years (perhaps twelve) had passed away since my nineteenth, when, on the reading of Cicero’s Hortensius, I was roused to a desire for wisdom; and still I was delaying to reject mere worldly happiness, and to devote myself to search out that whereof not the finding alone, but the bare search, ought to have been preferred before the treasures and kingdoms of this world, though already found, and before the pleasures of the body, though encompassing me at my will. But I, miserable young man, supremely miserable even in the very outset of my youth, had entreated chastity of Thee, and said, “Grant me chastity and continency, but not yet.” For I was afraid lest Thou shouldest hear me soon, and soon deliver me from the disease of concupiscence, which I desired to have satisfied rather than extinguished. And I had wandered through perverse ways in a sacrilegious superstition; not indeed assured thereof, but preferring that to the others, which I did not seek religiously, but opposed maliciously.
+
+And I had thought that I delayed from day to day to reject worldly hopes and follow Thee only, because there did not appear anything certain whereunto to direct my course. And now had the day arrived in which I was to be laid bare to myself, and my conscience was to chide me. “Where art thou, O my tongue? Thou saidst, verily, that for an uncertain truth thou wert not willing to cast off the baggage of vanity. Behold, now it is certain, and yet doth that burden still oppress thee; whereas they who neither have so worn themselves out with searching after it, nor yet have spent ten years and more in thinking thereon, have had their shoulders unburdened, and gotten wings to fly away.” Thus was I inwardly consumed and mightily confounded with an horrible shame, while Pontitianus was relating these things. And he, having finished his story, and the business he came for, went his way. And unto myself, what said I not within myself? With what scourges of rebuke lashed I not my soul to make it follow me, struggling to go after Thee! Yet it drew back; it refused, and exercised not itself. All its arguments were exhausted and confuted. There remained a silent trembling; and it feared, as it would death, to be restrained from the flow of that custom whereby it was wasting away even to death.
+
+## big_reading_1.responsory
+{R.} Teach me, LORD, the way of your statutes. {*} I will keep them to the end.\
+{V.} Give me understanding, and I will keep your law {*} I will keep them to the end.
+
+## big_reading_2.responsory
+{R.} To proclaim your loving kindness in the morning, {*} and your faithfulness every night.\
+{V.} It is a good thing to give thanks to the LORD {*} and your faithfulness every night.
+
+## prayer
+O God, who show your almighty power above all by sparing and by having mercy, multiply your mercy upon us, that, as we run towards your promises, you may make us sharers in the good things of heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who show your almighty power above all by sparing and by having mercy, multiply your mercy upon us, that, as we run towards your promises, you may make us sharers in the good things of heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who show your almighty power above all by sparing and by having mercy, multiply your mercy upon us, that, as we run towards your promises, you may make us sharers in the good things of heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who show your almighty power above all by sparing and by having mercy, multiply your mercy upon us, that, as we run towards your promises, you may make us sharers in the good things of heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who show your almighty power above all by sparing and by having mercy, multiply your mercy upon us, that, as we run towards your promises, you may make us sharers in the good things of heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who show your almighty power above all by sparing and by having mercy, multiply your mercy upon us, that, as we run towards your promises, you may make us sharers in the good things of heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

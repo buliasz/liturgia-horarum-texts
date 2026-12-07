@@ -8,9 +8,14 @@ source:
   - liber-hymnarius-index
   - english-hymnal-1906
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Praise the LORD, all you nations! Extol him, all you peoples!
 
 # office-of-readings
 
@@ -40,6 +45,9 @@ Hear us, coequal Son!
 Who reignest with the Holy Ghost
 While ceaseless ages run.
 
+## psalm_1.opening_antiphon
+The Mighty One, God, the LORD, speaks.
+
 ## psalm_1.psalm_name
 Psalm 50:1-6
 
@@ -57,6 +65,12 @@ He calls to the heavens above,
   those who have made a covenant with me by sacrifice.”
 The heavens shall declare his righteousness,
   for God himself is judge.
+
+## psalm_1.closing_antiphon
+The Mighty One, God, the LORD, speaks.
+
+## psalm_2.opening_antiphon
+Hear, my people, and I will speak.
 
 ## psalm_2.psalm_name
 Psalm 50:7-15
@@ -81,6 +95,12 @@ Offer to God the sacrifice of thanksgiving.
   Pay your vows to the Most High.
 Call on me in the day of trouble.
   I will deliver you, and you will honor me.”
+
+## psalm_2.closing_antiphon
+Hear, my people, and I will speak.
+
+## psalm_3.opening_antiphon
+What right do you have to declare my statutes.
 
 ## psalm_3.psalm_name
 Psalm 50:16-23
@@ -107,6 +127,13 @@ You have done these things, and I kept silent.
 Whoever offers the sacrifice of thanksgiving glorifies me,
   and prepares his way so that I will show God’s salvation to him.”
 
+## psalm_3.closing_antiphon
+What right do you have to declare my statutes.
+
+## verset
+<div>{V.} I will hear what God, the LORD, will speak.\</div>
+<div>{R.} For he will speak peace to his people, his saints.\\</div>
+
 # morning-prayer
 
 ## hymn
@@ -129,6 +156,9 @@ To God the Father glory be,
 And to his sole-begotten Son;
 The same, O Holy Ghost! to Thee,
 While everlasting ages run.
+
+## psalm_1.opening_antiphon
+It is a good thing to give thanks to the LORD.
 
 ## psalm_1.psalm_name
 Psalm 92
@@ -167,6 +197,12 @@ They will still produce fruit in old age.
 He is my rock,
   and there is no unrighteousness in him.
 
+## psalm_1.closing_antiphon
+It is a good thing to give thanks to the LORD.
+
+## psalm_2.opening_antiphon
+For I will take you from among the nations and gather you out of all the countries.
+
 ## psalm_2.psalm_name
 Canticle (Ezek 36:24-28)
 
@@ -176,6 +212,12 @@ I will sprinkle clean water on you, and you will be clean. I will cleanse you fr
 I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh.
 I will put my Spirit within you, and cause you to walk in my statutes. You will keep my ordinances and do them.
 You will dwell in the land that I gave to your fathers. You will be my people, and I will be your God.
+
+## psalm_2.closing_antiphon
+For I will take you from among the nations and gather you out of all the countries.
+
+## psalm_3.opening_antiphon
+LORD, our Lord, how majestic is your name in all the earth!
 
 ## psalm_3.psalm_name
 Psalm 8
@@ -200,11 +242,47 @@ All sheep and cattle,
 LORD, our Lord,
   how majestic is your name in all the earth!
 
+## psalm_3.closing_antiphon
+LORD, our Lord, how majestic is your name in all the earth!
+
 ## reading_address
 2 Pet 3:13-15a
 
 ## reading
 But, according to his promise, we look for new heavens and a new earth, in which righteousness dwells. Therefore, beloved, seeing that you look for these things, be diligent to be found in peace, without defect and blameless in his sight. Regard the patience of our Lord as salvation.
+
+## responsory
+{V.} Serve the LORD with gladness. {*} Come before his presence with singing.\
+{R.} Serve the LORD with gladness. {/} Come before his presence with singing.\
+{V.} Know that the LORD, he is God.\
+{R.} Come before his presence with singing.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Serve the LORD with gladness. {/} Come before his presence with singing.
+
+## opening_canticle_antiphon
+Salvation from our enemies and from the hand of all who hate us.
+
+## closing_canticle_antiphon
+Salvation from our enemies and from the hand of all who hate us.
+
+## intercessions
+With Mary, the mother of the Lord, let us praise God, who has done great things, and pray\
+//Through Mary's prayers, hear us, O Lord.//\\
+
+Lord, you chose the Virgin Mary to be the mother of your Son,\
+{**-**} make us attentive to your word as she was.\\
+
+Mary kept all things in her heart,\
+{**-**} teach us to ponder your works in silence.\\
+
+At Cana she told the servants to do whatever your Son would say,\
+{**-**} make us ready to do your will.\\
+
+She stood faithful at the foot of the cross,\
+{**-**} strengthen those who keep watch with the suffering and the dying.\\
+
+She prayed with the apostles for the Holy Spirit,\
+{**-**} renew your Church in the gift of the Spirit.\\
 
 # terce
 
@@ -224,6 +302,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Let my cry come before you, LORD.
+
 ## psalm_1.psalm_name
 Psalm 119:169-176 (XXII Taw)
 
@@ -244,6 +325,12 @@ Let my soul live, that I may praise you.
   Let your ordinances help me.
 I have gone astray like a lost sheep.
   Seek your servant, for I don’t forget your commandments.
+
+## psalm_1.closing_antiphon
+Let my cry come before you, LORD.
+
+## psalm_2.opening_antiphon
+My heart overflows with a noble theme.
 
 ## psalm_2.psalm_name
 Psalm 45:2-10
@@ -270,6 +357,12 @@ All your garments smell like myrrh, aloes, and cassia.
 Kings’ daughters are among your honorable women.
   At your right hand the queen stands in gold of Ophir.
 
+## psalm_2.closing_antiphon
+My heart overflows with a noble theme.
+
+## psalm_3.opening_antiphon
+Listen, daughter, consider, and turn your ear.
+
 ## psalm_3.psalm_name
 Psalm 45:11-18
 
@@ -291,11 +384,18 @@ Your sons will take the place of your fathers.
 I will make your name to be remembered in all generations.
   Therefore the peoples shall give you thanks forever and ever.
 
+## psalm_3.closing_antiphon
+Listen, daughter, consider, and turn your ear.
+
 ## reading_address
 Dan 6:27b-28a
 
 ## reading
 For he is the living God, and steadfast forever. His kingdom is that which will not be destroyed. His dominion will be even to the end. He delivers and rescues. He works signs and wonders in heaven and in earth.
+
+## verset
+<div>{V.} Search me, God, and know my heart.\</div>
+<div>{R.} Try me, and know my thoughts.\\</div>
 
 # sext
 
@@ -315,6 +415,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Let my cry come before you, LORD.
+
 ## psalm_1.psalm_name
 Psalm 119:169-176 (XXII Taw)
 
@@ -335,6 +438,12 @@ Let my soul live, that I may praise you.
   Let your ordinances help me.
 I have gone astray like a lost sheep.
   Seek your servant, for I don’t forget your commandments.
+
+## psalm_1.closing_antiphon
+Let my cry come before you, LORD.
+
+## psalm_2.opening_antiphon
+My heart overflows with a noble theme.
 
 ## psalm_2.psalm_name
 Psalm 45:2-10
@@ -361,6 +470,12 @@ All your garments smell like myrrh, aloes, and cassia.
 Kings’ daughters are among your honorable women.
   At your right hand the queen stands in gold of Ophir.
 
+## psalm_2.closing_antiphon
+My heart overflows with a noble theme.
+
+## psalm_3.opening_antiphon
+Listen, daughter, consider, and turn your ear.
+
 ## psalm_3.psalm_name
 Psalm 45:11-18
 
@@ -382,11 +497,18 @@ Your sons will take the place of your fathers.
 I will make your name to be remembered in all generations.
   Therefore the peoples shall give you thanks forever and ever.
 
+## psalm_3.closing_antiphon
+Listen, daughter, consider, and turn your ear.
+
 ## reading_address
 Rom 15:5-7
 
 ## reading
 Now the God of perseverance and of encouragement grant you to be of the same mind with one another according to Christ Jesus, that with one accord you may with one mouth glorify the God and Father of our Lord Jesus Christ. Therefore accept one another, even as Christ also accepted you, to the glory of God.
+
+## verset
+<div>{V.} My soul rests in God alone.\</div>
+<div>{R.} My salvation is from him.\\</div>
 
 # none
 
@@ -406,6 +528,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Let my cry come before you, LORD.
+
 ## psalm_1.psalm_name
 Psalm 119:169-176 (XXII Taw)
 
@@ -426,6 +551,12 @@ Let my soul live, that I may praise you.
   Let your ordinances help me.
 I have gone astray like a lost sheep.
   Seek your servant, for I don’t forget your commandments.
+
+## psalm_1.closing_antiphon
+Let my cry come before you, LORD.
+
+## psalm_2.opening_antiphon
+My heart overflows with a noble theme.
 
 ## psalm_2.psalm_name
 Psalm 45:2-10
@@ -452,6 +583,12 @@ All your garments smell like myrrh, aloes, and cassia.
 Kings’ daughters are among your honorable women.
   At your right hand the queen stands in gold of Ophir.
 
+## psalm_2.closing_antiphon
+My heart overflows with a noble theme.
+
+## psalm_3.opening_antiphon
+Listen, daughter, consider, and turn your ear.
+
 ## psalm_3.psalm_name
 Psalm 45:11-18
 
@@ -473,11 +610,18 @@ Your sons will take the place of your fathers.
 I will make your name to be remembered in all generations.
   Therefore the peoples shall give you thanks forever and ever.
 
+## psalm_3.closing_antiphon
+Listen, daughter, consider, and turn your ear.
+
 ## reading_address
 Phil 4:8, 9b
 
 ## reading
 Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report: if there is any virtue and if there is anything worthy of praise, think about these things. And the God of peace will be with you.
+
+## verset
+<div>{V.} I delight to do your will, my God.\</div>
+<div>{R.} Yes, your law is within my heart.\\</div>
 
 # evening-prayer
 
@@ -522,6 +666,9 @@ And Holy Ghost: O Three in One,
 Blest Trinity, whom all obey,
 Guard thou thy sheep by night and day.
 
+## psalm_1.opening_antiphon
+I was glad when they said to me.
+
 ## psalm_1.psalm_name
 Psalm 122
 
@@ -544,6 +691,12 @@ For my brothers’ and companions’ sakes,
 For the sake of the house of the LORD our God,
   I will seek your good.
 
+## psalm_1.closing_antiphon
+I was glad when they said to me.
+
+## psalm_2.opening_antiphon
+Out of the depths I have cried to you, LORD.
+
 ## psalm_2.psalm_name
 Psalm 130
 
@@ -565,6 +718,12 @@ Israel, hope in the LORD,
   Abundant redemption is with him.
 He will redeem Israel from all their sins.
 
+## psalm_2.closing_antiphon
+Out of the depths I have cried to you, LORD.
+
+## psalm_3.opening_antiphon
+Who, existing in the form of God, didn’t consider equality with God a thing to be grasped.
+
 ## psalm_3.psalm_name
 Canticle (Phil 2:6-11)
 
@@ -576,11 +735,47 @@ Therefore God also highly exalted him, and gave to him the name which is above e
 that at the name of Jesus every knee should bow, of those in heaven, those on earth, and those under the earth,
 and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.
 
+## psalm_3.closing_antiphon
+Who, existing in the form of God, didn’t consider equality with God a thing to be grasped.
+
 ## reading_address
 2 Pet 1:19-21
 
 ## reading
 We have the more sure word of prophecy; and you do well that you heed it as to a lamp shining in a dark place, until the day dawns and the morning star arises in your hearts, knowing this first, that no prophecy of Scripture is of private interpretation. For no prophecy ever came by the will of man, but holy men of God spoke, being moved by the Holy Spirit.
+
+## responsory
+{V.} From the rising of the sun to its going down, {*} the LORD’s name is to be praised.\
+{R.} From the rising of the sun to its going down, {/} the LORD’s name is to be praised.\
+{V.} The LORD is high above all nations.\
+{R.} The LORD’s name is to be praised.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} From the rising of the sun to its going down, {/} the LORD’s name is to be praised.
+
+## opening_canticle_antiphon
+For he who is mighty has done great things for me. Holy is his name.
+
+## closing_canticle_antiphon
+For he who is mighty has done great things for me. Holy is his name.
+
+## intercessions
+As the Lord's day begins, let us praise God, who gives us rest and joy, and pray\
+//Lord, make us glad in your presence.//\\
+
+You rested on the seventh day from all your works,\
+{**-**} give us true rest in you.\\
+
+You call your people together on the day of the resurrection,\
+{**-**} bless all who will gather tomorrow to celebrate the Eucharist.\\
+
+You are close to those who are alone,\
+{**-**} let no one spend this Sunday without consolation.\\
+
+You give peace to those who trust in you,\
+{**-**} grant peace to the nations and to our families.\\
+
+You will raise the dead on the last day,\
+{**-**} give eternal rest to our brothers and sisters who have died.\\
 
 # night-prayer
 
@@ -599,6 +794,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+Answer me when I call, God of my righteousness.
 
 ## psalm_1.psalm_name
 Psalm 4
@@ -622,6 +820,12 @@ You have put gladness in my heart,
 In peace I will both lay myself down and sleep,
   for you alone, LORD, make me live in safety.
 
+## psalm_1.closing_antiphon
+Answer me when I call, God of my righteousness.
+
+## psalm_2.opening_antiphon
+Look! Praise the LORD, all you servants of the LORD.
+
 ## psalm_2.psalm_name
 Psalm 134
 
@@ -633,8 +837,14 @@ Lift up your hands in the sanctuary.
 May the LORD bless you from Zion,
   even he who made heaven and earth.
 
+## psalm_2.closing_antiphon
+Look! Praise the LORD, all you servants of the LORD.
+
 ## reading_address
 Deut 6:4-7
 
 ## reading
 Hear, Israel: The LORD is our God. The LORD is one. You shall love the LORD your God with all your heart, with all your soul, and with all your might. These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

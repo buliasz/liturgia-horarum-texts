@@ -3,9 +3,11 @@ season-week: ordinary-week-22
 psalter-week: 2
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -90,3 +92,39 @@ From a sermon on the Beatitudes by Saint Leo the Great, pope
 Yet it cannot be doubted that this possession of humility is more easily acquired by the poor than the rich: for submissiveness is the companion of those that want, while loftiness of mind dwells with riches. Notwithstanding, even in many of the rich is found that spirit which uses its abundance not for the increasing of its pride but on works of kindness, and counts that for the greatest gain which it expends in the relief of others’ hardships. It is given to every kind and rank of men to share in this virtue, because men may be equal in will, though unequal in fortune: and it does not matter how different they are in earthly means, who are found equal in spiritual possessions. Blessed, therefore, is poverty which is not possessed with a love of temporal things, and does not seek to be increased with the riches of the world, but is eager to amass heavenly possessions.
 
 Of this high-souled humility the Apostles first, after the Lord, have given us example, who, leaving all that they had without difference at the voice of the heavenly Master, were turned by a ready change from the catching of fish to be fishers of men, and made many like themselves through the imitation of their faith, when with those first-begotten sons of the Church, “the heart of all was one, and the spirit one, of those that believed:” for they, putting away the whole of their things and possessions, enriched themselves with eternal goods, through the most devoted poverty, and in accordance with the Apostles’ preaching rejoiced to have nothing of the world and possess all things with Christ. Hence the blessed Apostle Peter, when he was going up into the temple, and was asked for alms by the lame man, said, “Silver and gold is not mine, but what I have that I give thee: in the Name of Jesus Christ of Nazareth, arise and walk.” What more sublime than this humility? what richer than this poverty? He hath not stores of money, but he hath gifts of nature. He whom his mother had brought forth lame from the womb, is made whole by Peter with a word; and he who gave not Cæsar’s image in a coin, restored Christ’s image on the man. And by the riches of this treasure not he only was aided whose power of walking was restored, but 5,000 men also, who then believed at the Apostle’s exhortation on account of the wonder of this cure. And that poor man who had not what to give to the asker, bestowed so great a bounty of Divine Grace, that, as he had set one man straight on his feet, so he healed these many thousands of believers in their hearts, and made them “leap as an hart” in Christ whom he had found limping in Jewish unbelief.
+
+## big_reading_1.responsory
+{R.} Know that the LORD, he is God. {*} It is he who has made us, and we are his.\
+{V.} We are his people, and the sheep of his pasture {*} It is he who has made us, and we are his.
+
+## big_reading_2.responsory
+{R.} In you, LORD, I take refuge. {*} Let me never be disappointed.\
+{V.} Deliver me in your righteousness {*} Let me never be disappointed.
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

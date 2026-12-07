@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Oh come, let’s worship and bow down. Let’s kneel before the LORD, our Maker, for he is our God.
 
 # office-of-readings
 
@@ -39,6 +44,9 @@ Hear us, coequal Son!
 Who reignest with the Holy Ghost
 While ceaseless ages run.
 
+## psalm_1.opening_antiphon
+Praise the LORD, my soul! All that is within me, praise his holy name!
+
 ## psalm_1.psalm_name
 Psalm 103:1-7
 
@@ -57,6 +65,12 @@ The LORD executes righteous acts,
   and justice for all who are oppressed.
 He made known his ways to Moses,
   his deeds to the children of Israel.
+
+## psalm_1.closing_antiphon
+Praise the LORD, my soul! All that is within me, praise his holy name!
+
+## psalm_2.opening_antiphon
+The LORD is merciful and gracious.
 
 ## psalm_2.psalm_name
 Psalm 103:8-16
@@ -81,6 +95,12 @@ As for man, his days are like grass.
 For the wind passes over it, and it is gone.
   Its place remembers it no more.
 
+## psalm_2.closing_antiphon
+The LORD is merciful and gracious.
+
+## psalm_3.opening_antiphon
+But the LORD’s loving kindness is from everlasting to everlasting with those who fear him.
+
 ## psalm_3.psalm_name
 Psalm 103:17-22
 
@@ -99,6 +119,13 @@ Praise the LORD, all you armies of his,
 Praise the LORD, all you works of his,
   in all places of his dominion.
   Praise the LORD, my soul!
+
+## psalm_3.closing_antiphon
+But the LORD’s loving kindness is from everlasting to everlasting with those who fear him.
+
+## verset
+<div>{V.} The LORD’s law is perfect, restoring the soul.\</div>
+<div>{R.} The LORD’s covenant is sure, making wise the simple.\\</div>
 
 # morning-prayer
 
@@ -127,6 +154,9 @@ To God the Father glory be,
 And to his sole-begotten Son;
 The same, O Holy Ghost! to Thee,
 While everlasting ages run.
+
+## psalm_1.opening_antiphon
+My heart is steadfast, God. I will sing and I will make music with my soul.
 
 ## psalm_1.psalm_name
 Psalm 108
@@ -160,6 +190,12 @@ Give us help against the enemy,
   for the help of man is vain.
 Through God, we will do valiantly,
   for it is he who will tread down our enemies.
+
+## psalm_1.closing_antiphon
+My heart is steadfast, God. I will sing and I will make music with my soul.
+
+## psalm_2.opening_antiphon
+I will greatly rejoice in the LORD!
 
 ## psalm_2.psalm_name
 Canticle (Isa 61:10-62:5)
@@ -196,6 +232,12 @@ For as a young man marries a virgin,
 As a bridegroom rejoices over his bride,
   so your God will rejoice over you.
 
+## psalm_2.closing_antiphon
+I will greatly rejoice in the LORD!
+
+## psalm_3.opening_antiphon
+Praise the LORD! Praise the LORD, my soul.
+
 ## psalm_3.psalm_name
 Psalm 146
 
@@ -226,11 +268,47 @@ The LORD will reign forever;
   your God, O Zion, to all generations.
 Praise the LORD!
 
+## psalm_3.closing_antiphon
+Praise the LORD! Praise the LORD, my soul.
+
 ## reading_address
 Deut 4:39-40a
 
 ## reading
 Know therefore today, and take it to heart, that the LORD himself is God in heaven above and on the earth beneath. There is no one else. You shall keep his statutes and his commandments which I command you today.
+
+## responsory
+{V.} Show me your ways, LORD. {*} Teach me your paths.\
+{R.} Show me your ways, LORD. {/} Teach me your paths.\
+{V.} Guide me in your truth, and teach me.\
+{R.} Teach me your paths.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Show me your ways, LORD. {/} Teach me your paths.
+
+## opening_canticle_antiphon
+In holiness and righteousness before him all the days of our life.
+
+## closing_canticle_antiphon
+In holiness and righteousness before him all the days of our life.
+
+## intercessions
+God our Father hears those who call upon him. With trust let us say\
+//Father, hear your children.//\\
+
+You have brought us safely to the middle of this week,\
+{**-**} keep us from every evil in body and soul.\\
+
+You give wisdom to those who ask,\
+{**-**} grant us understanding in our decisions today.\\
+
+You care for the birds of the air and the lilies of the field,\
+{**-**} free us from anxious care.\\
+
+You gave your Son for the life of the world,\
+{**-**} let our lives be given for others.\\
+
+You gather your scattered children,\
+{**-**} bring all Christians to unity.\\
 
 # terce
 
@@ -250,6 +328,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+I have called with my whole heart.
+
 ## psalm_1.psalm_name
 Psalm 119:145-152 (XIX Qoph)
 
@@ -271,6 +352,12 @@ You are near, LORD.
   All your commandments are truth.
 Of old I have known from your testimonies,
   that you have founded them forever.
+
+## psalm_1.closing_antiphon
+I have called with my whole heart.
+
+## psalm_2.opening_antiphon
+LORD, you God to whom vengeance belongs.
 
 ## psalm_2.psalm_name
 Psalm 94:1-11
@@ -298,6 +385,12 @@ He who disciplines the nations, won’t he punish?
   He who teaches man knows.
 The LORD knows the thoughts of man,
   that they are futile.
+
+## psalm_2.closing_antiphon
+LORD, you God to whom vengeance belongs.
+
+## psalm_3.opening_antiphon
+Blessed is the man whom you discipline, LORD.
 
 ## psalm_3.psalm_name
 Psalm 94:12-23
@@ -329,11 +422,18 @@ He has brought on them their own iniquity,
   and will cut them off in their own wickedness.
   The LORD, our God, will cut them off.
 
+## psalm_3.closing_antiphon
+Blessed is the man whom you discipline, LORD.
+
 ## reading_address
 1 Cor 10:24, 31
 
 ## reading
 Let no one seek his own, but each one his neighbor’s good. Whether therefore you eat or drink, or whatever you do, do all to the glory of God.
+
+## verset
+<div>{V.} Create in me a clean heart, O God.\</div>
+<div>{R.} Renew a right spirit within me.\\</div>
 
 # sext
 
@@ -353,6 +453,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+I have called with my whole heart.
+
 ## psalm_1.psalm_name
 Psalm 119:145-152 (XIX Qoph)
 
@@ -374,6 +477,12 @@ You are near, LORD.
   All your commandments are truth.
 Of old I have known from your testimonies,
   that you have founded them forever.
+
+## psalm_1.closing_antiphon
+I have called with my whole heart.
+
+## psalm_2.opening_antiphon
+LORD, you God to whom vengeance belongs.
 
 ## psalm_2.psalm_name
 Psalm 94:1-11
@@ -401,6 +510,12 @@ He who disciplines the nations, won’t he punish?
   He who teaches man knows.
 The LORD knows the thoughts of man,
   that they are futile.
+
+## psalm_2.closing_antiphon
+LORD, you God to whom vengeance belongs.
+
+## psalm_3.opening_antiphon
+Blessed is the man whom you discipline, LORD.
 
 ## psalm_3.psalm_name
 Psalm 94:12-23
@@ -432,11 +547,18 @@ He has brought on them their own iniquity,
   and will cut them off in their own wickedness.
   The LORD, our God, will cut them off.
 
+## psalm_3.closing_antiphon
+Blessed is the man whom you discipline, LORD.
+
 ## reading_address
 Col 3:17
 
 ## reading
 Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him.
+
+## verset
+<div>{V.} Oh taste and see that the LORD is good.\</div>
+<div>{R.} Blessed is the man who takes refuge in him.\\</div>
 
 # none
 
@@ -456,6 +578,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+I have called with my whole heart.
+
 ## psalm_1.psalm_name
 Psalm 119:145-152 (XIX Qoph)
 
@@ -477,6 +602,12 @@ You are near, LORD.
   All your commandments are truth.
 Of old I have known from your testimonies,
   that you have founded them forever.
+
+## psalm_1.closing_antiphon
+I have called with my whole heart.
+
+## psalm_2.opening_antiphon
+LORD, you God to whom vengeance belongs.
 
 ## psalm_2.psalm_name
 Psalm 94:1-11
@@ -504,6 +635,12 @@ He who disciplines the nations, won’t he punish?
   He who teaches man knows.
 The LORD knows the thoughts of man,
   that they are futile.
+
+## psalm_2.closing_antiphon
+LORD, you God to whom vengeance belongs.
+
+## psalm_3.opening_antiphon
+Blessed is the man whom you discipline, LORD.
 
 ## psalm_3.psalm_name
 Psalm 94:12-23
@@ -535,11 +672,18 @@ He has brought on them their own iniquity,
   and will cut them off in their own wickedness.
   The LORD, our God, will cut them off.
 
+## psalm_3.closing_antiphon
+Blessed is the man whom you discipline, LORD.
+
 ## reading_address
 Col 3:23-24
 
 ## reading
 And whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.
+
+## verset
+<div>{V.} Into your hand I commend my spirit.\</div>
+<div>{R.} You redeem me, LORD, God of truth.\\</div>
 
 # evening-prayer
 
@@ -568,6 +712,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+LORD, you have searched me, and you know me.
 
 ## psalm_1.psalm_name
 Psalm 139:1-12
@@ -600,6 +747,12 @@ even the darkness doesn’t hide from you,
   but the night shines as the day.
   The darkness is like light to you.
 
+## psalm_1.closing_antiphon
+LORD, you have searched me, and you know me.
+
+## psalm_2.opening_antiphon
+For you formed my inmost being.
+
 ## psalm_2.psalm_name
 Psalm 139:13-18, 23-24
 
@@ -626,6 +779,12 @@ Search me, God, and know my heart.
 See if there is any wicked way in me,
   and lead me in the everlasting way.
 
+## psalm_2.closing_antiphon
+For you formed my inmost being.
+
+## psalm_3.opening_antiphon
+We give you thanks, Lord God, the Almighty, the one who is and who was.
+
 ## psalm_3.psalm_name
 Canticle (Rev 11:17-18; 12:10b-12a)
 
@@ -637,11 +796,47 @@ Now the salvation, the power, and the Kingdom of our God, and the authority of h
 They overcame him because of the Lamb’s blood, and because of the word of their testimony. They didn’t love their life, even to death.
 Therefore rejoice, heavens, and you who dwell in them.
 
+## psalm_3.closing_antiphon
+We give you thanks, Lord God, the Almighty, the one who is and who was.
+
 ## reading_address
 1 John 2:3-6
 
 ## reading
 This is how we know that we know him: if we keep his commandments. One who says, “I know him,” and doesn’t keep his commandments, is a liar, and the truth isn’t in him. But God’s love has most certainly been perfected in whoever keeps his word. This is how we know that we are in him: he who says he remains in him ought himself also to walk just like he walked.
+
+## responsory
+{V.} I will lift up my eyes to the hills. {*} Where does my help come from?\
+{R.} I will lift up my eyes to the hills. {/} Where does my help come from?\
+{V.} My help comes from the LORD.\
+{R.} Where does my help come from?\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} I will lift up my eyes to the hills. {/} Where does my help come from?
+
+## opening_canticle_antiphon
+He has put down princes from their thrones, and has exalted the lowly.
+
+## closing_canticle_antiphon
+He has put down princes from their thrones, and has exalted the lowly.
+
+## intercessions
+Let us pray to God our Father, who cares for all his children\
+//Father, keep us in your love.//\\
+
+You gave us your word today,\
+{**-**} let it bear fruit in our lives.\\
+
+You see the work that remains undone,\
+{**-**} let us leave it in your hands and rest in peace.\\
+
+You are the father of the poor,\
+{**-**} provide for those who have no home tonight.\\
+
+You call young people to serve you,\
+{**-**} let them hear your voice and answer gladly.\\
+
+You raised your Son from the dead,\
+{**-**} raise up our departed brothers and sisters to everlasting life.\\
 
 # night-prayer
 
@@ -661,6 +856,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+In you, LORD, I take refuge. Let me never be disappointed.
+
 ## psalm_1.psalm_name
 Psalm 31:2-6
 
@@ -678,6 +876,12 @@ Pluck me out of the net that they have laid secretly for me,
   for you are my stronghold.
 Into your hand I commend my spirit.
   You redeem me, LORD, God of truth.
+
+## psalm_1.closing_antiphon
+In you, LORD, I take refuge. Let me never be disappointed.
+
+## psalm_2.opening_antiphon
+Out of the depths I have cried to you, LORD.
 
 ## psalm_2.psalm_name
 Psalm 130
@@ -700,8 +904,14 @@ Israel, hope in the LORD,
   Abundant redemption is with him.
 He will redeem Israel from all their sins.
 
+## psalm_2.closing_antiphon
+Out of the depths I have cried to you, LORD.
+
 ## reading_address
 Eph 4:26-27
 
 ## reading
 “Be angry, and don’t sin.” Don’t let the sun go down on your wrath, and don’t give place to the devil.
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

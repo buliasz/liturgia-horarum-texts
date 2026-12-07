@@ -3,8 +3,11 @@ season-week: ordinary-week-10
 psalter-week: 2
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - imitation-of-christ-benham
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -35,3 +38,56 @@ The LORD spoke to Joshua, saying, “Command the priests who bear the ark of the
 Joshua therefore commanded the priests, saying, “Come up out of the Jordan!” When the priests who bore the ark of the LORD’s covenant had come up out of the middle of the Jordan, and the soles of the priests’ feet had been lifted up to the dry ground, the waters of the Jordan returned to their place, and went over all its banks, as before. The people came up out of the Jordan on the tenth day of the first month, and encamped in Gilgal, on the east border of Jericho.
 
 The children of Israel encamped in Gilgal. They kept the Passover on the fourteenth day of the month at evening in the plains of Jericho. They ate unleavened cakes and parched grain of the produce of the land on the next day after the Passover, in the same day. The manna ceased on the next day, after they had eaten of the produce of the land. The children of Israel didn’t have manna any more, but they ate of the fruit of the land of Canaan that year.
+
+## big_reading_2.title
+From the Imitation of Christ
+
+## big_reading_2.address
+3, 4
+
+## big_reading_2.text
+“My Son! walk before Me in truth, and in the simplicity of thy heart seek Me continually. He who walketh before Me in the truth shall be safe from evil assaults, and the truth shall deliver him from the wiles and slanders of the wicked. If the truth shall make thee free, thou shalt be free indeed, and shalt not care for the vain words of men.”
+
+Lord, it is true as Thou sayest; let it, I pray Thee, be so with me; let Thy truth teach me, let it keep me and preserve me safe unto the end. Let it free me from all evil and inordinate affection, and I will walk before Thee in great freedom of heart.
+
+“I will teach thee,” saith the Truth, “the things which are right and pleasing before Me. Think upon thy sins with great displeasure and sorrow, and never think thyself anything because of thy good works. Verily thou art a sinner, liable to many passions, yea, tied and bound with them. Of thyself thou always tendest unto nothing, thou wilt quickly fall, quickly be conquered, quickly disturbed, quickly undone. Thou hast nought whereof to glory, but many reasons why thou shouldest reckon thyself vile, for thou art far weaker than thou art able to comprehend.
+
+“Let, therefore, nothing which thou doest seem to thee great; let nothing be grand, nothing of value or beauty, nothing worthy of honour, nothing lofty, nothing praiseworthy or desirable, save what is eternal. Let the eternal truth please thee above all things, let thine own great vileness displease thee continually. Fear, denounce, flee nothing so much as thine own faults and sins, which ought to be more displeasing to thee than any loss whatsoever of goods. There are some who walk not sincerely before me, but being led by curiosity and pride, they desire to know my secret things and to understand the deep things of God, whilst they neglect themselves and their salvation. These often fall into great temptations and sins because of their pride and curiosity, for I am against them.
+
+“Fear thou the judgments of God, fear greatly the wrath of the Almighty. Shrink from debating upon the works of the Most High, but search narrowly thine own iniquities into what great sins thou hast fallen, and how many good things thou hast neglected. There are some who carry their devotion only in books, some in pictures, some in outward signs and figures; some have Me in their mouths, but little in their hearts. Others there are who, being enlightened in their understanding and purged in their affections, continually long after eternal things, hear of earthly things with unwillingness, obey the necessities of nature with sorrow. And these understand what the Spirit of truth speaketh in them; for He teacheth them to despise earthly things and to love heavenly; to neglect the world and to desire heaven all the day and night.”
+
+## big_reading_1.responsory
+{R.} See if there is any wicked way in me, {*} and lead me in the everlasting way.\
+{V.} Search me, God, and know my heart {*} and lead me in the everlasting way.
+
+## big_reading_2.responsory
+{R.} The LORD is gracious, merciful, {*} slow to anger, and of great loving kindness.\
+{V.} The LORD is good to all {*} slow to anger, and of great loving kindness.
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

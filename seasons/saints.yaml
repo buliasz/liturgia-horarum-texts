@@ -1,0 +1,505 @@
+# The saints: the Proper of Saints of the General Roman Calendar and the Commons (tools/seasons.py uses
+# this plan). Facts only, the texts come from the sources named (see seasons/advent-christmas.yaml):
+#
+# - `calendar`: the celebrations of the General Roman Calendar with their dates and ranks (facts, as the
+#   romcal project lists them), each with its Common, its prayer (seasons/collects.yaml; `saint` is the name
+#   said in a prayer of the Common) and what it has of its own. Mary, Mother of the Church and the
+#   Immaculate Heart of Mary move with Easter (`rule: easter-offset`, `arg` days after Easter; `date` only
+#   keeps them in order). Saint Stephen, Saint John and the Holy Innocents are in
+#   seasons/advent-christmas.yaml;
+# - the solemnities and feasts are whole offices with the psalms of Sunday of week 1; the memorials give
+#   the invitatory antiphon, the hymns, the second reading of the Office of Readings with the responsories,
+#   the short readings, responsories, antiphons and intercessions of Morning and Evening Prayer and the
+#   prayer, the rest is that of the weekday. The Commemoration of All the Faithful Departed is a whole
+#   office (`full`) with the psalms of the weekday, not impeded by the privileged days (`rule: not-impeded`);
+# - `seasons`: the Commons (common-…) and a few feasts of the Lord: hymns of the Breviary (Lyra Catholica),
+#   short readings of the index of catholic-resources.org (where it names none, chosen for this repository),
+#   the first reading of the Office of Readings (index of catholic-resources.org), verses of the Psalms and
+#   antiphons from the Gospels chosen for this repository;
+# - `readings`: the second readings of the Office of Readings of each Common, read in turn by the
+#   celebrations that have none of their own: the Apostolic Fathers and the Fathers of the Church chosen
+#   for this repository, as the proper ones (`second` of a celebration), where the index of
+#   catholic-resources.org names a reading that has no open translation.
+
+works:
+  ambrose-virgins-1:
+    {file: npnf210, at: ["Concerning Virgins.", "Book I."], until: "Book II.", source: nicene-post-nicene-fathers,
+     title: "the treatise On Virgins by Saint Ambrose, bishop"}
+  ambrose-satyrus-2:
+    {file: npnf210, at: ["On the Belief in the Resurrection."], until: "Concerning Virgins.", source: nicene-post-nicene-fathers,
+     title: "the book On the death of his brother Satyrus by Saint Ambrose, bishop"}
+  athanasius-antony:
+    {file: npnf204, at: ["Life of Antony.", "Life of Antony."], until: "Letter LIX.--To Epictetus.", source: nicene-post-nicene-fathers,
+     title: "the Life of Saint Antony by Saint Athanasius, bishop"}
+  athanasius-epictetus:
+    {file: npnf204, at: ["Letter LIX.--To Epictetus."], until: "Letter LX.--To Adelphius...", source: nicene-post-nicene-fathers,
+     title: "the letter to Epictetus by Saint Athanasius, bishop"}
+  sulpicius-martin:
+    {file: npnf211, at: ["Letter III. To Bassula, His Mother-In-Law."], until: "Dialogues of Sulpitius Severus.", first: 1,
+     source: nicene-post-nicene-fathers, title: "a letter of Sulpicius Severus on the death of Saint Martin"}
+  leo-sermon-82:
+    {file: npnf212, at: ["Sermon LXXXII."], until: "Sermon LXXXIV...", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the feast of the Apostles Peter and Paul by Saint Leo the Great, pope"}
+  leo-sermon-85:
+    {file: npnf212, at: ["Sermon LXXXV."], until: "Sermon LXXXVIII...", sections: roman, source: nicene-post-nicene-fathers,
+     title: "a sermon on the feast of Saint Lawrence by Saint Leo the Great, pope"}
+  chrysostom-1-corinthians-4:
+    {file: npnf112, at: ["Homily IV."], until: "Homily V.", source: nicene-post-nicene-fathers,
+     title: "the homilies on the first letter to the Corinthians by Saint John Chrysostom, bishop"}
+  augustine-city-22-30:
+    {file: npnf102, at: ["Chapter 30.--Of the Eternal Felicity of the City of God, and of the..."], until: "On Christian Doctrine",
+     first: 1, skip: 1, source: nicene-post-nicene-fathers, title: "the City of God by Saint Augustine, bishop"}
+  cyprian-dress-virgins:
+    {file: anf05, at: ["Treatise II.", "On the Dress of Virgins."], until: "Treatise III.", source: ante-nicene-fathers,
+     title: "the treatise On the Dress of Virgins by Saint Cyprian, bishop and martyr"}
+  gregory-nazianzen-43:
+    {file: npnf207, at: ["Oration XLIII."], until: "Oration XLV.", source: nicene-post-nicene-fathers,
+     title: "the funeral oration on Saint Basil by Saint Gregory Nazianzen, bishop"}
+
+seasons:
+  common-bvm:
+    hymns: {office-of-readings: quem-terra-pontus-sidera, morning-prayer: o-gloriosa-virginum, evening-prayer: ave-maris-stella}
+    invitatory: {ref: Ps 87:3, lines: [1]}
+    responsories:
+      morning-prayer: {ref: Ps 45:10-11, lines: [1, 2, 3]}
+      evening-prayer: {ref: Ps 45:13-15, lines: [3, 4, 5]}
+    intercessions: {morning-prayer: [bvm-morning], evening-prayer: [bvm-evening]}
+    oor-responsories:
+      1: [{ref: Ps 132:13-14, lines: [1, 2, 3]}]
+      2: [{ref: Ps 46:5-6, lines: [1, 2, 3]}]
+    short-readings:
+      feast: {morning-prayer: Isa 61:10, terce: "Zeph 3:14, 15b", sext: Zech 9:9a, none: Jdt 14:7, evening-prayer: Gal 4:4-5,
+              evening-prayer-1: Gal 4:4-5}
+    antiphons: {morning-prayer: {ref: Luke 1:45}, evening-prayer: {ref: Luke 1:48}}
+    first: Gal 3:22-4:7
+  common-apostles:
+    hymns: {office-of-readings: aeterna-christi-munera-apostles, morning-prayer: exsultet-orbis-gaudiis, evening-prayer: exsultet-orbis-gaudiis}
+    invitatory: {ref: Ps 19:3-5, lines: [5, 6]}
+    responsories:
+      morning-prayer: {ref: Ps 19:3-5, lines: [5, 6, 1]}
+      evening-prayer: {ref: Ps 45:16-17, lines: [3, 4, 1]}
+    intercessions: {morning-prayer: [apostles-morning], evening-prayer: [apostles-evening]}
+    oor-responsories:
+      1: [{ref: Ps 96:2-3, lines: [3, 4, 5]}]
+      2: [{ref: Ps 126:5-6, lines: [1, 3, 2]}]
+    short-readings:
+      feast: {morning-prayer: Eph 2:19-20, terce: 2 Cor 5:19b-20, sext: "Acts 5:12a, 14", none: Acts 5:41-42,
+              evening-prayer: Eph 4:11-13, evening-prayer-1: Acts 2:42-45}
+    antiphons: {morning-prayer: {ref: John 15:16}, evening-prayer: {ref: John 15:15}}
+    first: 1 Cor 4:1-16
+  common-martyr:
+    hymns: {office-of-readings: deus-tuorum-militum, morning-prayer: invicte-martyr-unicum, evening-prayer: deus-tuorum-militum}
+    invitatory: {ref: Ps 116:15-16, lines: [1]}
+    responsories:
+      morning-prayer: {ref: Ps 124:7-8, lines: [1, 2, 3]}
+      evening-prayer: {ref: Ps 116:15-16, lines: [1, 4, 2]}
+    intercessions: {morning-prayer: [martyrs-morning], evening-prayer: [martyrs-evening]}
+    oor-responsories:
+      1: [{ref: Ps 66:10-12, lines: [6, 7, 1]}]
+      2: [{ref: Ps 34:18-20, lines: [5, 6, 1]}]
+    short-readings:
+      feast: {morning-prayer: 2 Cor 1:3-5, terce: 1 Pet 5:10-11, sext: Jas 1:12, none: "Wis 3:1-2a, 3b",
+              evening-prayer: 1 Pet 4:13-14, evening-prayer-1: "Rom 8:35, 37-39"}
+    antiphons: {morning-prayer: {ref: Matt 5:10}, evening-prayer: {ref: Matt 10:32}}
+    first: 2 Cor 4:7-5:8
+  common-martyrs:
+    like: common-martyr
+    hymns: {office-of-readings: christo-profusum-sanguinem, morning-prayer: rex-gloriose-martyrum, evening-prayer: sanctorum-meritis}
+    short-readings:
+      feast: {morning-prayer: 2 Cor 1:3-5, terce: 1 Pet 5:10-11, sext: Heb 11:33, none: "Wis 3:1-2a, 3b",
+              evening-prayer: 1 Pet 4:13-14, evening-prayer-1: "Rom 8:35, 37-39"}
+    first: Rom 8:18-39
+  common-virgin-martyr:
+    like: common-martyr
+    hymns: {office-of-readings: virginis-proles, morning-prayer: jesu-corona-virginum, evening-prayer: jesu-corona-virginum}
+  common-pastors:
+    hymns: {office-of-readings: iste-confessor, morning-prayer: jesu-redemptor-omnium-praesulum, evening-prayer: iste-confessor}
+    invitatory: {ref: Ps 23:1-3, lines: [1, 2]}
+    responsories:
+      morning-prayer: {ref: Ps 23:1-3, lines: [1, 2, 4]}
+      evening-prayer: {ref: Ps 78:70-72, lines: [6, 7, 1]}
+    intercessions: {morning-prayer: [pastors-morning], evening-prayer: [pastors-evening]}
+    oor-responsories:
+      1: [{ref: Ps 40:10-11, lines: [1, 2, 4]}]
+      2: [{ref: Ps 37:30-31, lines: [1, 3, 2]}]
+    short-readings:
+      feast: {morning-prayer: Heb 13:7-9a, terce: 1 Tim 4:16, sext: 1 Tim 1:12, none: 1 Tim 3:13,
+              evening-prayer: 1 Pet 5:1-4, evening-prayer-1: 1 Pet 5:1-4}
+    antiphons: {morning-prayer: {ref: John 10:11}, evening-prayer: {ref: Matt 25:21}}
+    first: "Titus 1:7-11; 2:1-8"
+  common-priests:
+    like: common-pastors
+    hymns: {office-of-readings: iste-confessor, morning-prayer: jesu-corona-celsior, evening-prayer: iste-confessor}
+    first: 1 Pet 5:1-11
+  common-doctors:
+    like: common-pastors
+    hymns: {office-of-readings: iste-confessor, morning-prayer: jesu-corona-celsior, evening-prayer: iste-confessor}
+    short-readings:
+      feast: {morning-prayer: Wis 7:13-14, terce: 1 Tim 4:16, sext: 1 Tim 1:12, none: 1 Tim 3:13,
+              evening-prayer: Jas 3:17-18, evening-prayer-1: Jas 3:17-18}
+    antiphons: {morning-prayer: {ref: Matt 5:14}, evening-prayer: {ref: Dan 12:3}}
+    first: Sir 39:1-10
+  common-virgins:
+    hymns: {office-of-readings: virginis-proles-virgin, morning-prayer: jesu-corona-virginum, evening-prayer: jesu-corona-virginum}
+    invitatory: {ref: Ps 45:13-15, lines: [6]}
+    responsories:
+      morning-prayer: {ref: Ps 45:13-15, lines: [3, 4, 6]}
+      evening-prayer: {ref: Ps 73:25-26, lines: [1, 2, 4]}
+    intercessions: {morning-prayer: [virgins-morning], evening-prayer: [virgins-evening]}
+    oor-responsories:
+      1: [{ref: Ps 24:3-5, lines: [6, 7, 3]}]
+      2: [{ref: Ps 42:2-3, lines: [1, 2, 3]}]
+    short-readings:
+      feast: {morning-prayer: Song 8:7, terce: Wis 8:21a, sext: 1 Cor 7:25, none: "Rev 19:6b, 7",
+              evening-prayer: "1 Cor 7:32b, 34a", evening-prayer-1: "1 Cor 7:32b, 34a"}
+    antiphons: {morning-prayer: {ref: Matt 25:6}, evening-prayer: {ref: Matt 13:45-46}}
+    first: 1 Cor 7:25-40
+  common-holy-men:
+    hymns: {office-of-readings: iste-confessor, morning-prayer: jesu-corona-celsior, evening-prayer: iste-confessor}
+    invitatory: {ref: Ps 92:12-14, lines: [3, 4]}
+    responsories:
+      morning-prayer: {ref: Ps 92:12-14, lines: [3, 4, 5]}
+      evening-prayer: {ref: Ps 112:1-3, lines: [2, 3, 7]}
+    intercessions: {morning-prayer: [saints-morning], evening-prayer: [saints-evening]}
+    oor-responsories:
+      1: [{ref: Ps 1:2-3, lines: [3, 4, 1]}]
+      2: [{ref: Ps 37:3-5, lines: [3, 4, 1]}]
+    short-readings:
+      feast: {morning-prayer: Rom 12:1-2, terce: Gal 6:7b-8, sext: 1 Cor 9:26-27a, none: "Phil 4:8, 9b",
+              evening-prayer: Rom 8:28-30, evening-prayer-1: Phil 3:7-8}
+    antiphons: {morning-prayer: {ref: Matt 5:16}, evening-prayer: {ref: Matt 25:21}}
+    first: Col 3:1-17
+  common-holy-women:
+    like: common-holy-men
+    hymns: {office-of-readings: fortem-virili-pectore, morning-prayer: fortem-virili-pectore, evening-prayer: fortem-virili-pectore}
+    responsories:
+      morning-prayer: {ref: Ps 92:12-14, lines: [3, 4, 5]}
+      evening-prayer: {ref: Ps 73:25-26, lines: [3, 4, 1]}
+    first: Prov 31:10-31
+  common-dedication:
+    hymns: {office-of-readings: caelestis-urbs-jerusalem, morning-prayer: alto-ex-olympi-vertice, evening-prayer: caelestis-urbs-jerusalem}
+    invitatory: {ref: Ps 122:1-3, lines: [1, 2]}
+    responsories:
+      morning-prayer: {ref: Ps 122:1-3, lines: [1, 2, 3]}
+      evening-prayer: {ref: Ps 84:2-3, lines: [1, 2, 3]}
+    intercessions: {morning-prayer: [dedication-morning], evening-prayer: [dedication-evening]}
+    oor-responsories:
+      1: [{ref: Ps 84:11, lines: [1, 2, 3]}]
+      2: [{ref: Ps 48:10-11, lines: [1, 2, 4]}]
+    short-readings:
+      feast: {morning-prayer: Isa 56:7, terce: 1 Cor 3:16-17, sext: 2 Cor 6:16, none: "Jer 7:2b, 4-5a, 7a",
+              evening-prayer: "Rev 21:2-3, 22, 27", evening-prayer-1: Eph 2:19-22}
+    antiphons: {morning-prayer: {ref: Luke 19:9}, evening-prayer: {ref: Gen 28:17}}
+    first: 1 Pet 2:1-17
+  common-angels:
+    hymns: {office-of-readings: custodes-hominum, morning-prayer: aeterne-rector-siderum, evening-prayer: custodes-hominum}
+    invitatory: {ref: Ps 103:20-21, lines: [1, 2]}
+    responsories:
+      morning-prayer: {ref: Ps 103:20-21, lines: [1, 2, 4]}
+      evening-prayer: {ref: Ps 91:11-12, lines: [1, 2, 3]}
+    intercessions: {morning-prayer: [angels-morning], evening-prayer: [angels-evening]}
+    oor-responsories:
+      1: [{ref: Ps 148:1-2, lines: [4, 5, 2]}]
+      2: [{ref: Ps 34:8-9, lines: [1, 2, 3]}]
+    short-readings:
+      feast: {morning-prayer: Exod 23:20-21a, terce: Acts 5:17-20, sext: Acts 12:7, none: Acts 10:3-5, evening-prayer: Rev 8:3-4}
+    antiphons: {morning-prayer: {ref: Luke 15:10}, evening-prayer: {ref: Matt 18:10}}
+    first: Exod 23:20-33
+  common-dead:
+    hymns: {office-of-readings: dies-irae, morning-prayer: lux-ecce, evening-prayer: deus-creator}
+    invitatory: {ref: Ps 27:13-14, lines: [1, 2]}
+    responsories:
+      morning-prayer: {ref: Ps 30:3-4, lines: [1, 2, 3]}
+      evening-prayer: {ref: Ps 130:1-3, lines: [4, 5, 1]}
+    intercessions: {morning-prayer: [dead-morning], evening-prayer: [dead-evening]}
+    oor-responsories:
+      1: [{ref: Ps 90:12-14, lines: [1, 2, 6]}]
+      2: [{ref: Ps 23:4, lines: [1, 2, 3]}]
+    short-readings:
+      feast: {morning-prayer: 1 Thess 4:14, terce: Job 19:25-26a, sext: "Wis 1:13-14a, 15", none: Isa 25:8,
+              evening-prayer: 1 Cor 15:55-57}
+    antiphons: {morning-prayer: {ref: John 11:25}, evening-prayer: {ref: John 6:40}}
+    first: 1 Cor 15:12-34
+  transfiguration:
+    like: common-holy-men
+    hymns: {office-of-readings: quicumque-christum-quaeritis, morning-prayer: lux-alma-jesu-mentium, evening-prayer: quicumque-christum-quaeritis}
+    invitatory: {ref: Ps 97:6, lines: [1, 2]}
+    responsories:
+      morning-prayer: {ref: Ps 104:1-2, lines: [3, 4, 2]}
+      evening-prayer: {ref: Ps 27:4, lines: [1, 2, 3]}
+    intercessions: {morning-prayer: [king-morning], evening-prayer: [king-evening]}
+  all-saints:
+    like: common-holy-men
+    hymns: {office-of-readings: placare-christe-servulis, morning-prayer: salutis-aeternae-dator, evening-prayer: placare-christe-servulis}
+    invitatory: {ref: Ps 149:1, lines: [2, 3]}
+    responsories:
+      morning-prayer: {ref: Ps 145:10-11, lines: [1, 2, 3]}
+      evening-prayer: {ref: Ps 149:4-5, lines: [3, 4, 1]}
+
+saints:
+  readings:
+    common-bvm:
+      - {work: irenaeus-5-19, sections: "1", address: "5, 19, 1"}
+      - {work: IgnEph, ref: "18:1-19:3", address: "18, 1-19, 3"}
+      - {work: athanasius-epictetus, sections: "7", address: "7"}
+    common-apostles:
+      - {work: 1 Clem, ref: "42:1-44:5", address: "42, 1-44, 5"}
+      - {work: chrysostom-1-corinthians-4, sections: "7-8", address: "4, 7-8"}
+      - {work: 1 Clem, ref: "5:1-6:2", address: "5, 1-6, 2"}
+    common-martyr: &martyrs
+      - {work: IgnRom, ref: "4:1-6:3", address: "4, 1-6, 3"}
+      - {work: 1 Clem, ref: "5:1-7:4", address: "5, 1-7, 4"}
+      - {work: cyprian-mortality, sections: "18, 24, 26", address: "18. 24. 26"}
+    common-martyrs: *martyrs
+    common-virgin-martyr:
+      - {work: ambrose-virgins-1, sections: "19; 21-22", address: "1, 3, 19. 21-22"}
+      - {work: IgnRom, ref: "4:1-6:3", address: "4, 1-6, 3"}
+      - {work: cyprian-dress-virgins, sections: "3-4; 22", address: "3-4. 22"}
+    common-pastors: &pastors
+      - {work: IgnPol, ref: "1:1-4:3", address: "1, 1-4, 3"}
+      - {work: gregory-pastoral-2-4, sections: "1", address: "2, 4", trim: [["The ruler should be discreet in keeping silence", "He himself at once makes eloquent."]]}
+      - {work: 1 Clem, ref: "42:1-44:5", address: "42, 1-44, 5"}
+      - {work: PolPhil, ref: "5:1-6:3", address: "5, 1-6, 3"}
+    common-priests: *pastors
+    common-doctors:
+      - {work: vincent-commonitory-23, sections: "54-57", address: "23", trim: [["Shall there, then, be no progress", "the nature of each kind must remain the same."]]}
+      - {work: gregory-pastoral-2-4, sections: "1", address: "2, 4", trim: [["The ruler should be discreet in keeping silence", "He himself at once makes eloquent."]]}
+      - {work: chrysostom-1-corinthians-4, sections: "7-8", address: "4, 7-8"}
+    common-virgins:
+      - {work: ambrose-virgins-1, sections: "19; 21-22", address: "1, 3, 19. 21-22"}
+      - {work: cyprian-dress-virgins, sections: "3-4; 22", address: "3-4. 22"}
+    common-holy-men: &holy
+      - {work: Diogn, ref: "5:1-6:10", address: "5, 1-6, 10"}
+      - {work: imitation-1-18, sections: "1-6", address: "1, 18"}
+      - {work: athanasius-antony, sections: "2-3", address: "2-3"}
+      - {work: 1 Clem, ref: "9:1-12:1", address: "9, 1-12, 1"}
+    common-holy-women: *holy
+    common-dedication:
+      - {work: Barn, ref: "16:1-10", address: "16, 1-10"}
+      - {work: augustine-psalm-127, sections: "2", address: "Ps 126 (127), 2"}
+      - {work: IgnEph, ref: "9:1-10:3", address: "9, 1-10, 3"}
+    common-angels:
+      - {work: gregory-nazianzen-38, sections: "9-10", address: "38, 9-10"}
+    common-dead:
+      - {work: ambrose-satyrus-2, sections: "44-47", address: "2, 44-47"}
+      - {work: cyprian-mortality, sections: "18, 24, 26", address: "18. 24. 26"}
+      - {work: 1 Clem, ref: "24:1-26:3", address: "24, 1-26, 3"}
+  calendar:
+    - {date: 01-02, name: 'SAINTS BASIL THE GREAT AND GREGORY NAZIANZEN, BISHOPS AND DOCTORS OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-saints, saint: Saints Basil the Great and Gregory Nazianzen, second: {work: gregory-nazianzen-43, sections: 19-20, address: '43, 19-20'}}
+    - {date: 01-03, name: THE MOST HOLY NAME OF JESUS, rank: optional-memorial, common: common-holy-men, collect: holy-name, season: christmas, first: 'Phil 2:1-11', hymns: {office-of-readings: jesu-dulcis-memoria, morning-prayer: jesu-dulcis-memoria, evening-prayer: jesu-dulcis-memoria}, second: {work: athanasius-incarnation, sections: '10', address: '10', trim: [[much more did God the Word of the all-good Father, and bestowed it upon us.]]}, short-readings: {morning-prayer: 'Col 3:17', terce: 'Rom 10:9', sext: '1 Cor 6:11', none: 'Acts 3:16', evening-prayer: 'Phil 2:9-11'}, morning-prayer: {ref: 'Matt 1:21'}, evening-prayer: {ref: 'Acts 4:12'}}
+    - {date: 01-07, name: 'SAINT RAYMOND OF PENYAFORT, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Raymond of Penyafort}
+    - {date: 01-13, name: 'SAINT HILARY, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Hilary}
+    - {date: 01-17, name: 'SAINT ANTHONY, ABBOT', rank: obligatory-memorial, common: common-holy-men, collect: common-abbot, saint: Saint Anthony, second: {work: athanasius-antony, sections: 2-3, address: 2-3}}
+    - {date: 01-20, name: 'SAINT FABIAN, POPE AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-pope, saint: Saint Fabian}
+    - {date: 01-20, name: 'SAINT SEBASTIAN, MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr, saint: Saint Sebastian}
+    - {date: 01-21, name: 'SAINT AGNES, VIRGIN AND MARTYR', rank: obligatory-memorial, common: common-virgin-martyr, collect: common-martyr, saint: Saint Agnes, second: {work: ambrose-virgins-1, sections: 5; 7-9, address: '1, 2, 5. 7-9'}}
+    - {date: 01-22, name: 'SAINT VINCENT, DEACON AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr, saint: Saint Vincent}
+    - {date: 01-24, name: 'SAINT FRANCIS DE SALES, BISHOP AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Francis de Sales}
+    - {date: 01-25, name: THE CONVERSION OF SAINT PAUL THE APOSTLE, rank: feast, common: common-apostles, collect: conversion-of-paul, first: 'Gal 1:11-24', second: {work: 1 Clem, ref: "5:1-7:4", address: "5, 1-7, 4"}, short-readings: {morning-prayer: 'Acts 26:16b-18', terce: 'Acts 9:15', sext: 'Gal 1:15-16a', none: '1 Cor 15:9-10a', evening-prayer: '1 Cor 15:9-10'}, morning-prayer: {ref: 'Gal 2:20'}, evening-prayer: {ref: '2 Tim 4:7-8'}}
+    - {date: 01-26, name: 'SAINTS TIMOTHY AND TITUS, BISHOPS', rank: obligatory-memorial, common: common-pastors, collect: common-saints, saint: Saints Timothy and Titus}
+    - {date: 01-27, name: 'SAINT ANGELA MERICI, VIRGIN', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Angela Merici}
+    - {date: 01-28, name: 'SAINT THOMAS AQUINAS, PRIEST AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Thomas Aquinas}
+    - {date: 01-31, name: 'SAINT JOHN BOSCO, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint John Bosco}
+    - {date: 02-02, name: THE PRESENTATION OF THE LORD, rank: feast, common: common-bvm, collect: presentation-of-the-lord, first: 'Exod 13:1-3a, 11-16', second: {work: athanasius-epictetus, sections: '7', address: '7'}, hymns: {office-of-readings: quem-terra-pontus-sidera, morning-prayer: o-gloriosa-virginum, evening-prayer: ave-maris-stella}, short-readings: {morning-prayer: 'Mal 3:1', terce: 'Heb 2:14', sext: 'Heb 2:17', none: 'Heb 4:15-16', evening-prayer: 'Heb 10:5-7'}, morning-prayer: {ref: 'Luke 2:32'}, evening-prayer: {ref: 'Luke 2:29-30'}}
+    - {date: 02-03, name: 'SAINT BLAISE, BISHOP AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Blaise}
+    - {date: 02-03, name: 'SAINT ANSGAR, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Ansgar}
+    - {date: 02-05, name: 'SAINT AGATHA, VIRGIN AND MARTYR', rank: obligatory-memorial, common: common-virgin-martyr, collect: common-martyr, saint: Saint Agatha}
+    - {date: 02-06, name: 'SAINT PAUL MIKI AND COMPANIONS, MARTYRS', rank: obligatory-memorial, common: common-martyrs, collect: common-martyrs, saint: Saint Paul Miki and his Companions}
+    - {date: 02-08, name: SAINT JEROME EMILIANI, rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Jerome Emiliani}
+    - {date: 02-08, name: 'SAINT JOSEPHINE BAKHITA, VIRGIN', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Josephine Bakhita}
+    - {date: 02-10, name: 'SAINT SCHOLASTICA, VIRGIN', rank: obligatory-memorial, common: common-virgins, collect: common-virgin, saint: Saint Scholastica}
+    - {date: 02-11, name: OUR LADY OF LOURDES, rank: optional-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 02-14, name: 'SAINTS CYRIL, MONK, AND METHODIUS, BISHOP', rank: obligatory-memorial, common: common-pastors, collect: common-saints, saint: Saints Cyril and Methodius}
+    - {date: 02-17, name: THE SEVEN HOLY FOUNDERS OF THE SERVITE ORDER, rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: The Seven Holy Founders of the Servite Order}
+    - {date: 02-21, name: 'SAINT PETER DAMIAN, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Peter Damian}
+    - {date: 02-22, name: THE CHAIR OF SAINT PETER THE APOSTLE, rank: feast, common: common-apostles, collect: chair-of-peter, first: 'Acts 11:1-18', second: {work: leo-sermon-3, sections: 2-3, address: '3, 2-3'}, short-readings: {morning-prayer: 'Acts 15:7b-9', terce: 'Isa 22:22', sext: '1 Pet 5:1-2a', none: '2 Pet 1:16-17a', evening-prayer: '1 Pet 1:3-5'}, morning-prayer: {ref: 'Matt 16:18'}, evening-prayer: {ref: 'Matt 16:19'}}
+    - {date: 02-23, name: 'SAINT POLYCARP, BISHOP AND MARTYR', rank: obligatory-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Polycarp, second: {work: IgnPol, ref: "1:1-4:3", address: "1, 1-4, 3"}}
+    - {date: 02-27, name: 'SAINT GREGORY OF NAREK, ABBOT AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Gregory of Narek}
+    - {date: 03-04, name: SAINT CASIMIR, rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Casimir}
+    - {date: 03-07, name: 'SAINTS PERPETUA AND FELICITY, MARTYRS', rank: obligatory-memorial, common: common-martyrs, collect: common-martyrs, saint: Saints Perpetua and Felicity}
+    - {date: 03-08, name: 'SAINT JOHN OF GOD, RELIGIOUS', rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint John of God}
+    - {date: 03-09, name: 'SAINT FRANCES OF ROME, RELIGIOUS', rank: optional-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Frances of Rome}
+    - {date: 03-17, name: 'SAINT PATRICK, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Patrick}
+    - {date: 03-18, name: 'SAINT CYRIL OF JERUSALEM, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Cyril of Jerusalem}
+    - {date: 03-19, name: 'SAINT JOSEPH, SPOUSE OF THE BLESSED VIRGIN MARY', rank: solemnity, common: common-holy-men, collect: joseph, first: 'Heb 11:1-6', hymns: {office-of-readings: te-joseph-celebrent, morning-prayer: te-joseph-celebrent, evening-prayer: te-joseph-celebrent}, short-readings: {morning-prayer: '2 Sam 7:28-29', terce: 'Prov 2:7-8', sext: 'Wis 10:10', none: 'Sir 2:15-16', evening-prayer: 'Col 3:23-24'}, morning-prayer: {ref: 'Matt 1:24'}, evening-prayer: {ref: 'Luke 2:51'}, eve: {short-reading: 'Col 3:23-24', evening-prayer: {ref: 'Matt 1:20'}}}
+    - {date: 03-23, name: 'SAINT TURIBIUS OF MOGROVEJO, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Turibius of Mogrovejo}
+    - {date: 03-25, name: THE ANNUNCIATION OF THE LORD, rank: solemnity, common: common-bvm, collect: annunciation, first: '1 Chr 17:1-15', second: {work: leo-letter-31, sections: 2-3, address: '31, 2-3'}, hymns: {office-of-readings: quem-terra-pontus-sidera, morning-prayer: o-gloriosa-virginum, evening-prayer: ave-maris-stella}, short-readings: {morning-prayer: 'Phil 2:6-7', terce: 'Eph 1:9b-10', sext: '1 John 4:10', none: '1 Tim 2:5b-6a', evening-prayer: '1 John 1:1-2'}, morning-prayer: {ref: 'Luke 1:38'}, evening-prayer: {ref: 'Luke 1:35'}, eve: {short-reading: '1 John 1:1-2', evening-prayer: {ref: 'Luke 1:31'}}}
+    - {date: 04-02, name: 'SAINT FRANCIS OF PAOLA, HERMIT', rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Francis of Paola}
+    - {date: 04-04, name: 'SAINT ISIDORE, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Isidore}
+    - {date: 04-05, name: 'SAINT VINCENT FERRER, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Vincent Ferrer}
+    - {date: 04-07, name: 'SAINT JOHN BAPTIST DE LA SALLE, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint John Baptist de la Salle}
+    - {date: 04-11, name: 'SAINT STANISLAUS, BISHOP AND MARTYR', rank: obligatory-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Stanislaus}
+    - {date: 04-13, name: 'SAINT MARTIN I, POPE AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-pope, saint: Saint Martin I}
+    - {date: 04-21, name: 'SAINT ANSELM, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Anselm}
+    - {date: 04-23, name: 'SAINT GEORGE, MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr, saint: Saint George}
+    - {date: 04-23, name: 'SAINT ADALBERT, BISHOP AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Adalbert}
+    - {date: 04-24, name: 'SAINT FIDELIS OF SIGMARINGEN, PRIEST AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr, saint: Saint Fidelis of Sigmaringen}
+    - {date: 04-25, name: 'SAINT MARK, EVANGELIST', rank: feast, common: common-apostles, collect: mark, first: 'Eph 4:1-16', short-readings: {morning-prayer: '1 Cor 15:1-2a, 3-4', terce: 'Rom 1:16-17', sext: '1 Thess 2:2b-4', none: '2 Tim 1:8b-9', evening-prayer: 'Col 1:3-6a'}, morning-prayer: {ref: 'Mark 16:15'}, evening-prayer: {ref: 'Mark 16:20'}}
+    - {date: 04-28, name: 'SAINT PETER CHANEL, PRIEST AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr, saint: Saint Peter Chanel}
+    - {date: 04-28, name: 'SAINT LOUIS GRIGNION DE MONTFORT, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Louis Grignion de Montfort}
+    - {date: 04-29, name: 'SAINT CATHERINE OF SIENA, VIRGIN AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-virgins, collect: common-virgin, saint: Saint Catherine of Siena, second: {work: catherine-dialogue-13, sections: 1; 1; 1, address: '4, 13', trim: [['My Lord, turn the eyes of Your mercy', if You pardon so many creatures], [For what is it to me if I have life, to create man in Your image and similitude], [What reason had You for creating man, that You do mercy to Your creatures.]]}}
+    - {date: 04-30, name: 'SAINT PIUS V, POPE', rank: optional-memorial, common: common-pastors, collect: common-pope, saint: Saint Pius V}
+    - {date: 05-01, name: SAINT JOSEPH THE WORKER, rank: optional-memorial, common: common-holy-men, collect: joseph}
+    - {date: 05-02, name: 'SAINT ATHANASIUS, BISHOP AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Athanasius, second: {work: athanasius-incarnation, sections: '10', address: '10', trim: [[much more did God the Word of the all-good Father, and bestowed it upon us.]]}}
+    - {date: 05-03, name: 'SAINTS PHILIP AND JAMES, APOSTLES', rank: feast, common: common-apostles, collect: philip-and-james, first: '1 Cor 4:1-16', morning-prayer: {ref: 'John 14:9'}, evening-prayer: {ref: 'John 14:6'}}
+    - {date: 05-10, name: 'SAINT JOHN OF ÁVILA, PRIEST AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint John of Ávila}
+    - {date: 05-12, name: 'SAINTS NEREUS AND ACHILLEUS, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saints Nereus and Achilleus}
+    - {date: 05-12, name: 'SAINT PANCRAS, MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr, saint: Saint Pancras}
+    - {date: 05-13, name: OUR LADY OF FATIMA, rank: optional-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 05-14, name: 'SAINT MATTHIAS, APOSTLE', rank: feast, common: common-apostles, collect: matthias, first: 'Acts 1:15-26', morning-prayer: {ref: 'John 15:16'}, evening-prayer: {ref: 'Acts 1:26'}}
+    - {date: 05-18, name: 'SAINT JOHN I, POPE AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-pope, saint: Saint John I}
+    - {date: 05-20, name: 'SAINT BERNARDINE OF SIENA, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Bernardine of Siena}
+    - {date: 05-21, name: 'SAINT CHRISTOPHER MAGALLANES, PRIEST, AND COMPANIONS, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saint Christopher Magallanes and his Companions}
+    - {date: 05-22, name: 'SAINT RITA OF CASCIA, RELIGIOUS', rank: optional-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Rita of Cascia}
+    - {date: 05-25, arg: '50', rule: easter-offset, name: 'BLESSED VIRGIN MARY, MOTHER OF THE CHURCH', rank: obligatory-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 05-25, name: 'SAINT BEDE THE VENERABLE, PRIEST AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Bede the Venerable}
+    - {date: 05-25, name: 'SAINT GREGORY VII, POPE', rank: optional-memorial, common: common-pastors, collect: common-pope, saint: Saint Gregory VII}
+    - {date: 05-25, name: 'SAINT MARY MAGDALENE DE'' PAZZI, VIRGIN', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Mary Magdalene de’ Pazzi}
+    - {date: 05-26, name: 'SAINT PHILIP NERI, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint Philip Neri}
+    - {date: 05-27, name: 'SAINT AUGUSTINE OF CANTERBURY, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Augustine of Canterbury}
+    - {date: 05-29, name: 'SAINT PAUL VI, POPE', rank: optional-memorial, common: common-pastors, collect: common-pope, saint: Saint Paul VI}
+    - {date: 05-31, name: THE VISITATION OF THE BLESSED VIRGIN MARY, rank: feast, common: common-bvm, collect: visitation, first: 'Song 2:8-14; 8:6-7', short-readings: {morning-prayer: 'Joel 2:27-3:1a', terce: 'Jdt 14:7b', sext: 'Tob 12:6b', none: 'Wis 7:27-28', evening-prayer: '1 Pet 5:5b-7'}, morning-prayer: {ref: 'Luke 1:41-42'}, evening-prayer: {ref: 'Luke 1:48'}}
+    - {date: 06-01, name: 'SAINT JUSTIN, MARTYR', rank: obligatory-memorial, common: common-martyr, collect: common-martyr, saint: Saint Justin, second: {work: justin-apology-67, sections: '1', address: '67'}}
+    - {date: 06-02, name: 'SAINTS MARCELLINUS AND PETER, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saints Marcellinus and Peter}
+    - {date: 06-03, name: 'SAINTS CHARLES LWANGA AND COMPANIONS, MARTYRS', rank: obligatory-memorial, common: common-martyrs, collect: common-martyrs, saint: Saint Charles Lwanga and his Companions}
+    - {date: 06-05, name: 'SAINT BONIFACE, BISHOP AND MARTYR', rank: obligatory-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Boniface}
+    - {date: 06-06, name: 'SAINT NORBERT, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Norbert}
+    - {date: 06-09, name: 'SAINT EPHREM, DEACON AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Ephrem}
+    - {date: 06-11, name: 'SAINT BARNABAS, APOSTLE', rank: obligatory-memorial, common: common-apostles, collect: barnabas}
+    - {date: 06-13, arg: '69', rule: easter-offset, name: THE IMMACULATE HEART OF THE BLESSED VIRGIN MARY, rank: obligatory-memorial, common: common-bvm, collect: immaculate-heart}
+    - {date: 06-13, name: 'SAINT ANTHONY OF PADUA, PRIEST AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Anthony of Padua}
+    - {date: 06-19, name: 'SAINT ROMUALD, ABBOT', rank: optional-memorial, common: common-holy-men, collect: common-abbot, saint: Saint Romuald}
+    - {date: 06-21, name: 'SAINT ALOYSIUS GONZAGA, RELIGIOUS', rank: obligatory-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Aloysius Gonzaga}
+    - {date: 06-22, name: 'SAINT PAULINUS OF NOLA, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Paulinus of Nola}
+    - {date: 06-22, name: 'SAINTS JOHN FISHER, BISHOP, AND THOMAS MORE, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saints John Fisher and Thomas More}
+    - {date: 06-24, name: THE NATIVITY OF SAINT JOHN THE BAPTIST, rank: solemnity, common: common-holy-men, collect: birth-of-john-the-baptist, first: 'Jer 1:4-10, 17-19', short-readings: {morning-prayer: 'Mal 3:23-24', terce: 'Isa 49:1', sext: 'Isa 49:5-6', none: 'Isa 49:7b', evening-prayer: 'Acts 13:23-25'}, morning-prayer: {ref: 'Luke 1:68'}, evening-prayer: {ref: 'Luke 1:76'}, eve: {short-reading: 'Acts 13:23-25', evening-prayer: {ref: 'Luke 1:13'}}}
+    - {date: 06-27, name: 'SAINT CYRIL OF ALEXANDRIA, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Cyril of Alexandria}
+    - {date: 06-28, name: 'SAINT IRENAEUS, BISHOP, MARTYR AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Irenaeus, second: {work: irenaeus-4-20, sections: 4-5, address: '4, 20, 4-5'}}
+    - {date: 06-29, name: 'SAINTS PETER AND PAUL, APOSTLES', rank: solemnity, common: common-apostles, collect: peter-and-paul, first: 'Gal 1:15-2:10', second: {work: leo-sermon-82, sections: 1; 6-7, address: '82, 1. 6-7'}, short-readings: {morning-prayer: '1 Pet 4:13-14', terce: 'Acts 15:7b-9', sext: 'Gal 1:15-16a', none: '2 Cor 4:13-14', evening-prayer: '1 Cor 15:3-5, 8a'}, morning-prayer: {ref: 'Matt 16:16-17'}, evening-prayer: {ref: '2 Tim 4:7-8'}, eve: {short-reading: 'Rom 1:1-2, 7', evening-prayer: {ref: 'Matt 16:18'}}}
+    - {date: 06-30, name: THE FIRST MARTYRS OF THE HOLY ROMAN CHURCH, rank: optional-memorial, common: common-martyr, collect: common-martyr, saint: The First Martyrs of the Holy Roman Church, second: {work: 1 Clem, ref: "5:1-7:4", address: "5, 1-7, 4"}}
+    - {date: 07-03, name: 'SAINT THOMAS, APOSTLE', rank: feast, common: common-apostles, collect: thomas, first: '1 Cor 4:1-16', second: {work: augustine-john-121, sections: '5', address: '121, 5'}, short-readings: {morning-prayer: 'Eph 2:19-22', terce: '2 Cor 5:19b-20', sext: 'Acts 5:12a, 14', none: 'Acts 5:41-42', evening-prayer: 'Eph 3:11-13'}, morning-prayer: {ref: 'John 20:28'}, evening-prayer: {ref: 'John 20:29'}}
+    - {date: 07-04, name: SAINT ELIZABETH OF PORTUGAL, rank: optional-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Elizabeth of Portugal}
+    - {date: 07-05, name: 'SAINT ANTHONY ZACCARIA, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Anthony Zaccaria}
+    - {date: 07-06, name: 'SAINT MARIA GORETTI, VIRGIN AND MARTYR', rank: optional-memorial, common: common-virgin-martyr, collect: common-martyr, saint: Saint Maria Goretti}
+    - {date: 07-09, name: 'SAINT AUGUSTINE ZHAO RONG, PRIEST, AND COMPANIONS, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saint Augustine Zhao Rong and his Companions}
+    - {date: 07-11, name: 'SAINT BENEDICT, ABBOT', rank: obligatory-memorial, common: common-holy-men, collect: common-abbot, saint: Saint Benedict}
+    - {date: 07-13, name: SAINT HENRY, rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Henry}
+    - {date: 07-14, name: 'SAINT CAMILLUS DE LELLIS, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Camillus de Lellis}
+    - {date: 07-15, name: 'SAINT BONAVENTURE, BISHOP AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Bonaventure}
+    - {date: 07-16, name: OUR LADY OF MOUNT CARMEL, rank: optional-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 07-20, name: 'SAINT APOLLINARIS, BISHOP AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Apollinaris}
+    - {date: 07-21, name: 'SAINT LAWRENCE OF BRINDISI, PRIEST AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Lawrence of Brindisi}
+    - {date: 07-22, name: SAINT MARY MAGDALENE, rank: feast, common: common-holy-women, collect: mary-magdalene, first: 'Song 3:1-4a', second: {work: augustine-john-121, sections: '1', address: '121, 1'}, short-readings: {morning-prayer: 'Rom 12:1-2', terce: 'Gal 6:7b-8', sext: '1 Cor 9:26-27a', none: 'Phil 4:8, 9b', evening-prayer: 'Rom 8:28-30'}, morning-prayer: {ref: 'John 20:16'}, evening-prayer: {ref: 'John 20:18'}}
+    - {date: 07-23, name: 'SAINT BRIDGET, RELIGIOUS', rank: optional-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Bridget}
+    - {date: 07-24, name: 'SAINT SHARBEL MAKHLŪF, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Sharbel Makhlūf}
+    - {date: 07-25, name: 'SAINT JAMES, APOSTLE', rank: feast, common: common-apostles, collect: james, first: '1 Cor 4:1-16', short-readings: {morning-prayer: 'Eph 2:19-22', terce: '2 Cor 5:19b-20', sext: 'Acts 5:12a, 14', none: 'Acts 5:41-42', evening-prayer: 'Eph 4:11-13'}, morning-prayer: {ref: 'Matt 20:22'}, evening-prayer: {ref: 'Matt 20:23'}}
+    - {date: 07-26, name: 'SAINTS JOACHIM AND ANNE, PARENTS OF THE BLESSED VIRGIN MARY', rank: obligatory-memorial, common: common-holy-men, collect: common-saints, saint: Saints Joachim and Anne}
+    - {date: 07-29, name: 'SAINTS MARTHA, MARY AND LAZARUS', rank: obligatory-memorial, common: common-holy-men, collect: common-saints, saint: 'Saints Martha, Mary and Lazarus'}
+    - {date: 07-30, name: 'SAINT PETER CHRYSOLOGUS, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Peter Chrysologus}
+    - {date: 07-31, name: 'SAINT IGNATIUS OF LOYOLA, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint Ignatius of Loyola}
+    - {date: 08-01, name: 'SAINT ALPHONSUS MARY LIGUORI, BISHOP AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Alphonsus Mary Liguori}
+    - {date: 08-02, name: 'SAINT EUSEBIUS OF VERCELLI, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Eusebius of Vercelli}
+    - {date: 08-02, name: 'SAINT PETER JULIAN EYMARD, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Peter Julian Eymard}
+    - {date: 08-04, name: 'SAINT JOHN MARY VIANNEY, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint John Mary Vianney}
+    - {date: 08-05, name: THE DEDICATION OF THE BASILICA OF SAINT MARY MAJOR, rank: optional-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 08-06, name: THE TRANSFIGURATION OF THE LORD, rank: feast, common: common-holy-men, collect: transfiguration, season: transfiguration, first: '2 Cor 3:7-4:6', second: {work: leo-sermon-51, sections: 3-4; 8, address: '51, 3-4. 8'}, hymns: {office-of-readings: quicumque-christum-quaeritis, morning-prayer: lux-alma-jesu-mentium, evening-prayer: quicumque-christum-quaeritis}, short-readings: {morning-prayer: 'Rev 21:10, 23', terce: 'Exod 19:9a', sext: 'Exod 33:9, 11a', none: '2 Cor 3:18', evening-prayer: 'Rom 8:16-17'}, morning-prayer: {ref: 'Matt 17:2'}, evening-prayer: {ref: 'Matt 17:5'}}
+    - {date: 08-07, name: 'SAINT SIXTUS II, POPE, AND COMPANIONS, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saint Sixtus II and his Companions}
+    - {date: 08-07, name: 'SAINT CAJETAN, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Cajetan}
+    - {date: 08-08, name: 'SAINT DOMINIC, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint Dominic}
+    - {date: 08-09, name: 'SAINT TERESA BENEDICTA OF THE CROSS (EDITH STEIN), VIRGIN AND MARTYR', rank: optional-memorial, common: common-virgin-martyr, collect: common-martyr, saint: Saint Teresa Benedicta of the Cross}
+    - {date: 08-10, name: 'SAINT LAWRENCE, DEACON AND MARTYR', rank: feast, common: common-martyr, collect: lawrence, first: 'Acts 6:1-6; 8:1b, 4-8', second: {work: leo-sermon-85, sections: 2-4, address: '85, 2-4'}, short-readings: {morning-prayer: '2 Cor 1:3-5', terce: '1 Pet 5:10-11', sext: 'Jas 1:12', none: 'Wis 3:1-2a, 3b', evening-prayer: '1 Pet 4:13-14'}, morning-prayer: {ref: 'John 12:26'}, evening-prayer: {ref: 'John 12:24'}}
+    - {date: 08-11, name: 'SAINT CLARE, VIRGIN', rank: obligatory-memorial, common: common-virgins, collect: common-virgin, saint: Saint Clare}
+    - {date: 08-12, name: 'SAINT JANE FRANCES DE CHANTAL, RELIGIOUS', rank: optional-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Jane Frances de Chantal}
+    - {date: 08-13, name: 'SAINTS PONTIAN, POPE, AND HIPPOLYTUS, PRIEST, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saints Pontian and Hippolytus}
+    - {date: 08-14, name: 'SAINT MAXIMILIAN MARY KOLBE, PRIEST AND MARTYR', rank: obligatory-memorial, common: common-martyr, collect: common-martyr, saint: Saint Maximilian Mary Kolbe}
+    - {date: 08-15, name: THE ASSUMPTION OF THE BLESSED VIRGIN MARY, rank: solemnity, common: common-bvm, collect: assumption, first: 'Eph 1:16-2:10', short-readings: {morning-prayer: 'Isa 61:10', terce: 'Jdt 13:17b, 18a', sext: 'Rev 12:1', none: '2 Cor 5:1', evening-prayer: '1 Cor 15:22-23'}, morning-prayer: {ref: 'Rev 12:1'}, evening-prayer: {ref: 'Luke 1:49'}, eve: {short-reading: 'Rom 8:30', evening-prayer: {ref: 'Luke 1:48'}}}
+    - {date: 08-16, name: SAINT STEPHEN OF HUNGARY, rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Stephen of Hungary}
+    - {date: 08-19, name: 'SAINT JOHN EUDES, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint John Eudes}
+    - {date: 08-20, name: 'SAINT BERNARD, ABBOT AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Bernard, second: {work: bernard-song-61, sections: 3-5, address: '61, 3-5', trim: [['And where, in truth, is there a firm', since Thou Thyself hast become my Righteousness.]]}}
+    - {date: 08-21, name: 'SAINT PIUS X, POPE', rank: obligatory-memorial, common: common-pastors, collect: common-pope, saint: Saint Pius X}
+    - {date: 08-22, name: THE QUEENSHIP OF THE BLESSED VIRGIN MARY, rank: obligatory-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 08-23, name: 'SAINT ROSE OF LIMA, VIRGIN', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Rose of Lima}
+    - {date: 08-24, name: 'SAINT BARTHOLOMEW, APOSTLE', rank: feast, common: common-apostles, collect: bartholomew, first: '1 Cor 4:1-16', second: {work: chrysostom-1-corinthians-4, sections: 7-8, address: '4, 7-8'}, short-readings: {morning-prayer: 'Eph 2:19-22', terce: '2 Cor 5:19b-20', sext: 'Acts 5:12a, 14', none: 'Acts 5:41-42', evening-prayer: 'Eph 4:11-13'}, morning-prayer: {ref: 'John 1:47'}, evening-prayer: {ref: 'John 1:49'}}
+    - {date: 08-25, name: SAINT LOUIS, rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Louis}
+    - {date: 08-25, name: 'SAINT JOSEPH OF CALASANZ, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Joseph of Calasanz}
+    - {date: 08-27, name: SAINT MONICA, rank: obligatory-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Monica, second: {work: augustine-confessions-9, sections: 24-25, address: '9, 24-25'}}
+    - {date: 08-28, name: 'SAINT AUGUSTINE, BISHOP AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Augustine, second: {work: augustine-confessions-10, sections: 37-40, address: '10, 26, 37-29, 40'}}
+    - {date: 08-29, name: THE PASSION OF SAINT JOHN THE BAPTIST, rank: obligatory-memorial, common: common-martyr, collect: passion-of-john-the-baptist}
+    - {date: 09-03, name: 'SAINT GREGORY THE GREAT, POPE AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Gregory the Great, second: {work: gregory-pastoral-2-4, sections: '1', address: '2, 4', trim: [[The ruler should be discreet in keeping silence, He himself at once makes eloquent.]]}}
+    - {date: 09-05, name: 'SAINT TERESA OF CALCUTTA, VIRGIN', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Teresa of Calcutta}
+    - {date: 09-08, name: THE NATIVITY OF THE BLESSED VIRGIN MARY, rank: feast, common: common-bvm, collect: nativity-of-mary, first: 'Gen 3:9-20', second: {work: irenaeus-5-19, sections: '1', address: '5, 19, 1'}, short-readings: {morning-prayer: 'Isa 11:1-3a', terce: 'Song 6:10', sext: 'Jdt 13:18', none: 'Rev 21:3', evening-prayer: 'Rom 9:4-5'}, morning-prayer: {ref: 'Matt 1:1'}, evening-prayer: {ref: 'Matt 1:16'}}
+    - {date: 09-09, name: 'SAINT PETER CLAVER, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Peter Claver}
+    - {date: 09-12, name: THE MOST HOLY NAME OF MARY, rank: optional-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 09-13, name: 'SAINT JOHN CHRYSOSTOM, BISHOP AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint John Chrysostom}
+    - {date: 09-14, name: THE EXALTATION OF THE HOLY CROSS, rank: feast, common: common-martyr, collect: exaltation-of-the-cross, season: passion, first: ['Gal 2:19-3:7', 'Gal 3:13-14', 'Gal 6:14-16'], second: {work: cyril-lecture-13, sections: 1-3, address: '13, 1-3'}, short-readings: {morning-prayer: 'Heb 2:9-10', terce: 'Heb 5:7-9', sext: 'Eph 1:7-8', none: '1 Pet 1:18-19', evening-prayer: '1 Cor 1:23-24'}, morning-prayer: {ref: 'Gal 6:14'}, evening-prayer: {ref: 'John 12:32'}}
+    - {date: 09-15, name: OUR LADY OF SORROWS, rank: obligatory-memorial, common: common-bvm, collect: common-bvm, short-readings: {morning-prayer: 'Col 1:24-25', terce: 'Zeph 3:14', sext: 'Zech 9:9a', none: 'Jdt 13:18', evening-prayer: '2 Tim 2:10-12a'}, morning-prayer: {ref: 'Luke 2:35'}, evening-prayer: {ref: 'John 19:25'}}
+    - {date: 09-16, name: 'SAINTS CORNELIUS, POPE, AND CYPRIAN, BISHOP, MARTYRS', rank: obligatory-memorial, common: common-martyrs, collect: common-martyrs, saint: Saints Cornelius and Cyprian, second: {work: cyprian-mortality, sections: '18, 24, 26', address: 18. 24. 26}}
+    - {date: 09-17, name: 'SAINT HILDEGARD OF BINGEN, ABBESS AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Hildegard of Bingen}
+    - {date: 09-17, name: 'SAINT ROBERT BELLARMINE, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Robert Bellarmine}
+    - {date: 09-19, name: 'SAINT JANUARIUS, BISHOP AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Januarius}
+    - {date: 09-20, name: 'SAINTS ANDREW KIM TAE-GON, PRIEST, PAUL CHONG HA-SANG, AND COMPANIONS, MARTYRS', rank: obligatory-memorial, common: common-martyrs, collect: common-martyrs, saint: 'Saints Andrew Kim Tae-gon, Paul Chong Ha-sang and their Companions'}
+    - {date: 09-21, name: 'SAINT MATTHEW, APOSTLE AND EVANGELIST', rank: feast, common: common-apostles, collect: matthew, first: 'Eph 4:1-16', short-readings: {morning-prayer: 'Eph 2:19-22', terce: '2 Cor 5:19b-20', sext: 'Acts 5:12a, 14', none: 'Acts 5:41-42', evening-prayer: 'Eph 4:11-13'}, morning-prayer: {ref: 'Matt 9:9'}, evening-prayer: {ref: 'Matt 9:13'}}
+    - {date: 09-23, name: 'SAINT PIUS OF PIETRELCINA, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint Pius of Pietrelcina}
+    - {date: 09-26, name: 'SAINTS COSMAS AND DAMIAN, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saints Cosmas and Damian}
+    - {date: 09-27, name: 'SAINT VINCENT DE PAUL, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint Vincent de Paul}
+    - {date: 09-28, name: 'SAINT WENCESLAUS, MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr, saint: Saint Wenceslaus}
+    - {date: 09-28, name: 'SAINT LAWRENCE RUIZ AND COMPANIONS, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saint Lawrence Ruiz and his Companions}
+    - {date: 09-29, name: 'SAINTS MICHAEL, GABRIEL AND RAPHAEL, ARCHANGELS', rank: feast, common: common-angels, collect: archangels, first: 'Rev 12:1-17a', hymns: {office-of-readings: te-splendor-et-virtus-patris, morning-prayer: christe-sanctorum-decus-angelorum, evening-prayer: te-splendor-et-virtus-patris}, short-readings: {morning-prayer: 'Gen 28:12-13a', terce: 'Dan 12:1', sext: 'Dan 9:22-23', none: 'Tob 12:15, 18, 20', evening-prayer: 'Rev 1:4b-5'}, morning-prayer: {ref: 'Rev 8:3'}, evening-prayer: {ref: 'Dan 7:10'}}
+    - {date: 09-30, name: 'SAINT JEROME, PRIEST AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Jerome}
+    - {date: 10-01, name: 'SAINT THÉRÈSE OF THE CHILD JESUS, VIRGIN AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-virgins, collect: common-virgin, saint: Saint Thérèse of the Child Jesus}
+    - {date: 10-02, name: THE HOLY GUARDIAN ANGELS, rank: obligatory-memorial, common: common-angels, collect: guardian-angels}
+    - {date: 10-04, name: SAINT FRANCIS OF ASSISI, rank: obligatory-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Francis of Assisi}
+    - {date: 10-05, name: 'SAINT FAUSTINA KOWALSKA, VIRGIN', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Faustina Kowalska}
+    - {date: 10-06, name: 'SAINT BRUNO, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Bruno}
+    - {date: 10-07, name: OUR LADY OF THE ROSARY, rank: obligatory-memorial, common: common-bvm, collect: rosary}
+    - {date: 10-09, name: 'SAINT DENIS, BISHOP, AND COMPANIONS, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: Saint Denis and his Companions}
+    - {date: 10-09, name: 'SAINT JOHN LEONARDI, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint John Leonardi}
+    - {date: 10-09, name: 'SAINT JOHN HENRY NEWMAN, PRIEST AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint John Henry Newman}
+    - {date: 10-11, name: 'SAINT JOHN XXIII, POPE', rank: optional-memorial, common: common-pastors, collect: common-pope, saint: Saint John XXIII}
+    - {date: 10-14, name: 'SAINT CALLISTUS I, POPE AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-pope, saint: Saint Callistus I}
+    - {date: 10-15, name: 'SAINT TERESA OF JESUS, VIRGIN AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-virgins, collect: common-virgin, saint: Saint Teresa of Jesus, second: {work: teresa-way-30, sections: 1; 3; 4, address: '30, 1-5', trim: [null, [null, strive to please Him Who can give it to us.], null]}}
+    - {date: 10-16, name: 'SAINT HEDWIG, RELIGIOUS', rank: optional-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Hedwig}
+    - {date: 10-16, name: 'SAINT MARGARET MARY ALACOQUE, VIRGIN', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Margaret Mary Alacoque}
+    - {date: 10-17, name: 'SAINT IGNATIUS OF ANTIOCH, BISHOP AND MARTYR', rank: obligatory-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Ignatius of Antioch, second: {work: IgnRom, ref: "4:1-2; 6:1-8:3", address: "4, 1-2; 6, 1-8, 3"}}
+    - {date: 10-18, name: 'SAINT LUKE, EVANGELIST', rank: feast, common: common-apostles, collect: luke, first: 'Acts 9:27-31; 11:19-26', short-readings: {morning-prayer: '1 Cor 15:1-2a, 3-4', terce: 'Rom 1:16-17', sext: '1 Thess 2:2b-4', none: '2 Tim 1:8b-9', evening-prayer: 'Col 1:3-6a'}, morning-prayer: {ref: 'Luke 1:3-4'}, evening-prayer: {ref: 'Luke 10:1'}}
+    - {date: 10-19, name: 'SAINTS JOHN DE BRÉBEUF AND ISAAC JOGUES, PRIESTS, AND COMPANIONS, MARTYRS', rank: optional-memorial, common: common-martyrs, collect: common-martyrs, saint: 'Saints John de Brébeuf, Isaac Jogues and their Companions'}
+    - {date: 10-19, name: 'SAINT PAUL OF THE CROSS, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint Paul of the Cross}
+    - {date: 10-22, name: 'SAINT JOHN PAUL II, POPE', rank: optional-memorial, common: common-pastors, collect: common-pope, saint: Saint John Paul II}
+    - {date: 10-23, name: 'SAINT JOHN OF CAPISTRANO, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint John of Capistrano}
+    - {date: 10-24, name: 'SAINT ANTHONY MARY CLARET, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Anthony Mary Claret}
+    - {date: 10-28, name: 'SAINTS SIMON AND JUDE, APOSTLES', rank: feast, common: common-apostles, collect: simon-and-jude, first: '1 Cor 4:1-16', morning-prayer: {ref: 'John 14:22-23'}, evening-prayer: {ref: 'John 15:20'}}
+    - {date: 11-01, name: ALL SAINTS, rank: solemnity, common: common-holy-men, collect: all-saints, season: all-saints, first: 'Rev 5:1-14', second: {work: augustine-city-22-30, sections: '1', address: '22, 30', trim: [[null, no more than he has.]]}, short-readings: {morning-prayer: 'Eph 1:17-18', terce: 'Isa 65:18-19', sext: '1 Pet 1:15-16', none: 'Rev 21:10-11a; 22:3b-4', evening-prayer: '2 Cor 6:16b; 7:1'}, morning-prayer: {ref: 'Rev 7:9'}, evening-prayer: {ref: 'Matt 5:3'}, eve: {short-reading: 'Heb 12:22-24', evening-prayer: {ref: 'Rev 7:12'}}}
+    - {date: 11-02, name: THE COMMEMORATION OF ALL THE FAITHFUL DEPARTED, rank: obligatory-memorial, common: common-dead, collect: all-souls, full: true, rule: not-impeded, first: '1 Cor 15:12-34', second: {work: ambrose-satyrus-2, sections: 44-47, address: '2, 44-47'}}
+    - {date: 11-03, name: 'SAINT MARTIN DE PORRES, RELIGIOUS', rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Martin de Porres}
+    - {date: 11-04, name: 'SAINT CHARLES BORROMEO, BISHOP', rank: obligatory-memorial, common: common-pastors, collect: common-bishop, saint: Saint Charles Borromeo}
+    - {date: 11-09, name: THE DEDICATION OF THE LATERAN BASILICA, rank: feast, common: common-dedication, collect: dedication-anniversary}
+    - {date: 11-10, name: 'SAINT LEO THE GREAT, POPE AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Leo the Great, second: {work: leo-sermon-3, sections: 2-3, address: '3, 2-3'}}
+    - {date: 11-11, name: 'SAINT MARTIN OF TOURS, BISHOP', rank: obligatory-memorial, common: common-pastors, collect: common-bishop, saint: Saint Martin of Tours, second: {work: sulpicius-martin, sections: '1', address: '3', trim: [[Having then delayed some time, is about to receive me.]]}}
+    - {date: 11-12, name: 'SAINT JOSAPHAT, BISHOP AND MARTYR', rank: obligatory-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Josaphat}
+    - {date: 11-15, name: 'SAINT ALBERT THE GREAT, BISHOP AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Albert the Great}
+    - {date: 11-16, name: SAINT MARGARET OF SCOTLAND, rank: optional-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Margaret of Scotland}
+    - {date: 11-16, name: 'SAINT GERTRUDE, VIRGIN', rank: optional-memorial, common: common-virgins, collect: common-virgin, saint: Saint Gertrude}
+    - {date: 11-17, name: 'SAINT ELIZABETH OF HUNGARY, RELIGIOUS', rank: obligatory-memorial, common: common-holy-women, collect: common-virgin, saint: Saint Elizabeth of Hungary}
+    - {date: 11-18, name: 'THE DEDICATION OF THE BASILICAS OF SAINTS PETER AND PAUL, APOSTLES', rank: optional-memorial, common: common-apostles, collect: peter-and-paul, second: {work: leo-sermon-82, sections: 1; 6-7, address: '82, 1. 6-7'}}
+    - {date: 11-21, name: THE PRESENTATION OF THE BLESSED VIRGIN MARY, rank: obligatory-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 11-22, name: 'SAINT CECILIA, VIRGIN AND MARTYR', rank: obligatory-memorial, common: common-virgin-martyr, collect: common-martyr, saint: Saint Cecilia}
+    - {date: 11-23, name: 'SAINT CLEMENT I, POPE AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-pope, saint: Saint Clement I, second: {work: 1 Clem, ref: "35-36", address: "35-36"}}
+    - {date: 11-23, name: 'SAINT COLUMBAN, ABBOT', rank: optional-memorial, common: common-holy-men, collect: common-abbot, saint: Saint Columban}
+    - {date: 11-24, name: 'SAINT ANDREW DŨNG-LẠC, PRIEST, AND COMPANIONS, MARTYRS', rank: obligatory-memorial, common: common-martyrs, collect: common-martyrs, saint: Saint Andrew Dung-Lac and his Companions}
+    - {date: 11-25, name: 'SAINT CATHERINE OF ALEXANDRIA, VIRGIN AND MARTYR', rank: optional-memorial, common: common-virgin-martyr, collect: common-martyr, saint: Saint Catherine of Alexandria}
+    - {date: 11-30, name: 'SAINT ANDREW, APOSTLE', rank: feast, common: common-apostles, collect: andrew, first: '1 Cor 1:18-2:5', short-readings: {morning-prayer: 'Eph 2:19-22', terce: '2 Cor 5:19b-20', sext: 'Acts 5:12a, 14', none: 'Acts 5:41-42', evening-prayer: 'Eph 4:11-13'}, morning-prayer: {ref: 'Matt 4:18-19'}, evening-prayer: {ref: 'John 1:40'}}
+    - {date: 12-03, name: 'SAINT FRANCIS XAVIER, PRIEST', rank: obligatory-memorial, common: common-priests, collect: common-confessor, saint: Saint Francis Xavier}
+    - {date: 12-04, name: 'SAINT JOHN DAMASCENE, PRIEST AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint John Damascene}
+    - {date: 12-06, name: 'SAINT NICHOLAS, BISHOP', rank: optional-memorial, common: common-pastors, collect: common-bishop, saint: Saint Nicholas}
+    - {date: 12-07, name: 'SAINT AMBROSE, BISHOP AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint Ambrose}
+    - {date: 12-08, name: THE IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY, rank: solemnity, common: common-bvm, collect: immaculate-conception, first: 'Rom 5:12-21', second: {work: irenaeus-5-19, sections: '1', address: '5, 19, 1'}, short-readings: {morning-prayer: 'Isa 43:1', terce: 'Eph 1:4', sext: 'Eph 1:11-12', none: 'Eph 5:25-27', evening-prayer: 'Rom 5:20-21'}, morning-prayer: {ref: 'Gen 3:15'}, evening-prayer: {ref: 'Luke 1:28'}, eve: {short-reading: 'Rom 8:29-30', evening-prayer: {ref: 'Luke 1:30'}}}
+    - {date: 12-09, name: SAINT JUAN DIEGO CUAUHTLATOATZIN, rank: optional-memorial, common: common-holy-men, collect: common-confessor, saint: Saint Juan Diego Cuauhtlatoatzin}
+    - {date: 12-10, name: OUR LADY OF LORETO, rank: optional-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 12-11, name: 'SAINT DAMASUS I, POPE', rank: optional-memorial, common: common-pastors, collect: common-pope, saint: Saint Damasus I}
+    - {date: 12-12, name: OUR LADY OF GUADALUPE, rank: optional-memorial, common: common-bvm, collect: common-bvm}
+    - {date: 12-13, name: 'SAINT LUCY, VIRGIN AND MARTYR', rank: obligatory-memorial, common: common-virgin-martyr, collect: common-martyr, saint: Saint Lucy}
+    - {date: 12-14, name: 'SAINT JOHN OF THE CROSS, PRIEST AND DOCTOR OF THE CHURCH', rank: obligatory-memorial, common: common-doctors, collect: common-doctor, saint: Saint John of the Cross, second: {work: john-cross-canticle-39, sections: 2; 3-8, address: A 38 (B 39), trim: [[the soul united with God and transformed in Him, null], ['This, in my opinion, is what St. Paul', deaf to so clear a voice]]}}
+    - {date: 12-21, name: 'SAINT PETER CANISIUS, PRIEST AND DOCTOR OF THE CHURCH', rank: optional-memorial, common: common-doctors, collect: common-doctor, saint: Saint Peter Canisius}
+    - {date: 12-23, name: 'SAINT JOHN OF KANTY, PRIEST', rank: optional-memorial, common: common-priests, collect: common-confessor, saint: Saint John of Kanty}
+    - {date: 12-29, name: 'SAINT THOMAS BECKET, BISHOP AND MARTYR', rank: optional-memorial, common: common-martyr, collect: common-martyr-bishop, saint: Saint Thomas Becket}
+    - {date: 12-31, name: 'SAINT SYLVESTER I, POPE', rank: optional-memorial, common: common-pastors, collect: common-pope, saint: Saint Sylvester I}

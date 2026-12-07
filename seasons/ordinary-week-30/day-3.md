@@ -3,9 +3,11 @@ season-week: ordinary-week-30
 psalter-week: 2
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -87,3 +89,39 @@ Let us clothe ourselves in concord, being lowly-minded and temperate, holding ou
 It is therefore needful that we should be zealous unto well doing, for of Him are all things: since He forewarneth us saying, Behold, the Lord, and His reward is before His face, to recompense each man according to his work. He exhorteth us therefore to believe on Him with our whole heart, and to be not idle nor careless unto every good work. Let our boast and our confidence be in Him: let us submit ourselves to His will; let us mark the whole host of His angels, how they stand by and minister unto His will. For the scripture saith, Ten thousands of ten thousands stood by Him, and thousands of thousands ministered unto Him: and they cried aloud, Holy, holy, holy is the Lord of Sabaoth; all creation is full of His glory. Yea, and let us ourselves then, being gathered together in concord with intentness of heart, cry unto Him as from one mouth earnestly that we may be made partakers of His great and glorious promises. For He saith, Eye hath not seen and ear hath not heard, and it hath not entered into the heart of man what great things He hath prepared for them that patiently await Him.
 
 How blessed and marvelous are the gifts of God, dearly beloved!! Life in immortality, splendor in righteousness, truth in boldness, faith in confidence, temperance in sanctification! And all these things fall under our apprehension. What then, think ye, are the things preparing for them that patiently await Him? The Creator and Father of the ages, the All holy One Himself knoweth their number and their beauty. Let us therefore contend, that we may be found in the number of those that patiently await Him, to the end that we may be partakers of His promised gifts. But how shall this be, dearly beloved? If our mind be fixed through faith towards God; if we seek out those things which are well pleasing and acceptable unto Him; if we accomplish such things as beseem His faultless will, and follow the way of truth, casting off from ourselves all unrighteousness and iniquity, covetousness, strifes, malignities and deceits, whisperings and backbitings, hatred of God, pride and arrogance, vainglory and inhospitality.
+
+## big_reading_1.responsory
+{R.} See if there is any wicked way in me, {*} and lead me in the everlasting way.\
+{V.} Search me, God, and know my heart {*} and lead me in the everlasting way.
+
+## big_reading_2.responsory
+{R.} The LORD is gracious, merciful, {*} slow to anger, and of great loving kindness.\
+{V.} The LORD is good to all {*} slow to anger, and of great loving kindness.
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

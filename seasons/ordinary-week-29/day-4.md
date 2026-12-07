@@ -3,9 +3,11 @@ season-week: ordinary-week-29
 psalter-week: 1
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -55,3 +57,39 @@ Perhaps you may still ask why the apostle said, “We know not what to pray for 
 Accordingly, we know not what to pray for as we ought in regard to tribulations, which may do us good or harm; and yet, because they are hard and painful, and against the natural feelings of our weak nature, we pray, with a desire which is common to mankind, that they may be removed from us. But we ought to exercise such submission to the will of the Lord our God, that if He does not remove those vexations, we do not suppose ourselves to be neglected by Him, but rather, in patient endurance of evil, hope to be made partakers of greater good, for so His strength is perfected in our weakness.
 
 These things are written to prevent any one from thinking too highly of himself if he has received an answer when he was urgently asking anything which it would be more advantageous for him not to receive, or to prevent him from being cast down and despairing of the divine compassion towards himself if he be not heard, when, perchance, he is asking something by the obtaining of which he might be more grievously afflicted, or might be by the corrupting influences of prosperity wholly destroyed. In regard to such things, therefore, we know not what to pray for as we ought. Accordingly, if anything is ordered in a way contrary to our prayer, we ought, patiently bearing the disappointment, and in everything giving thanks to God, to entertain no doubt whatever that it was right that the will of God and not our will should be done. For of this the Mediator has given us an example, inasmuch as, after He had said, “Father, if it be possible, let this cup pass from me,” transforming the human will which was in Him through His incarnation, He immediately added, “Nevertheless, O Father, not as I will but as Thou wilt.” Wherefore, not without reason are many made righteous by the obedience of One.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

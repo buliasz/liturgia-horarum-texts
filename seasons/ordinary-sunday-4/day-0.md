@@ -3,9 +3,11 @@ season-week: ordinary-sunday-4
 psalter-week: 4
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -41,3 +43,39 @@ For He suffered all these things for our sakes that we might be saved; and He su
 For I know and believe that He was in the flesh even after the resurrection; and when He came to Peter and his company, He said to them, Lay hold and handle me, and see that I am not a demon without a body. And straightway they touched Him, and they believed, being joined unto His flesh and His blood. Wherefore also they despised death, nay they were found superior to death. And after His resurrection He both ate with them and drank with them as one in the flesh, though spiritually He was united with the Father.
 
 But these things I warn you, dearly beloved, knowing that ye yourselves are so minded.
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

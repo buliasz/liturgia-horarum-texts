@@ -3,9 +3,11 @@ season-week: ordinary-week-23
 psalter-week: 3
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +41,39 @@ From a sermon on the Beatitudes by Saint Leo the Great, pope
 “Blessed are the pure in heart, for they shall see God.” Great is the happiness, beloved, of him for whom so great a reward is prepared. What, then, is it to have the heart pure, but to strive after those virtues which are mentioned above? And how great the blessedness of seeing God, what mind can conceive, what tongue declare? And yet this shall ensue when man’s nature is transformed, so that no longer “in a mirror,” nor “in a riddle,” but “face to face ” it sees the very Godhead “as He is,” which no man could see; and through the unspeakable joy of eternal contemplation obtains that “which eye has not seen, nor ear heard, neither has entered into the heart of man.” Rightly is this blessedness promised to purity of heart. For the brightness of the true light will not be able to be seen by the unclean sight: and that which will be happiness to minds that are bright and clean, will be a punishment to those that are stained. Therefore, let the mists of earth’s vanities be shunned, and your inward eyes purged from all the filth of wickedness, that the sight may be free to feed on this great manifestation of God. For to the attainment of this we understand what follows to lead.
 
 “Blessed are the peace-makers, for they shall be called the sons of God.” This blessedness, beloved, belongs not to any and every kind of agreement and harmony, but to that of which the Apostle speaks: “have peace towards God;” and of which the Prophet David speaks: “Much peace have they that love Thy law, and they have no cause of offences.” This peace even the closest ties of friendship and the exactest likeness of mind do not really gain, if they do not agree with God’s will. Similarity of bad desires, leagues in crimes, associations of vice, cannot merit this peace. The love of the world does not consort with the love of God, nor doth he enter the alliance of the sons of God who will not separate himself from the children of this generation. Whereas they who are in mind always with God, “giving diligence to keep the unity of the Spirit in the bond of peace,” never dissent from the eternal law, uttering that prayer of faith, “Thy will be done as in heaven so on earth.” These are “the peacemakers,” these are thoroughly of one mind, and fully harmonious, and are to be called sons “of God and joint-heirs with Christ,” because this shall be the record of the love of God and the love of our neighbour, that we shall suffer no calamities, be in fear of no offence, but all the strife of trial ended, rest in God’s most perfect peace, through our Lord, Who, with the Father and the Holy Spirit, liveth and reigneth for ever and ever. Amen.
+
+## big_reading_1.responsory
+{R.} The LORD’s law is perfect, restoring the soul. {*} The LORD’s covenant is sure, making wise the simple.\
+{V.} The LORD’s precepts are right, rejoicing the heart {*} The LORD’s covenant is sure, making wise the simple.
+
+## big_reading_2.responsory
+{R.} God, you are my God. {*} My soul thirsts for you.\
+{V.} I will earnestly seek you {*} My soul thirsts for you.
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

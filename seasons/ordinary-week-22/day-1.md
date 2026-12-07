@@ -3,9 +3,11 @@ season-week: ordinary-week-22
 psalter-week: 2
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - imitation-of-christ-benham
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -41,3 +43,39 @@ And I said, “Blessed is the man whom Thou teachest, O Lord, and instructest hi
 Be thou ashamed therefore, slothful and discontented servant, for they are found readier unto perdition than thou unto life. They rejoice more heartily in vanity than thou in the truth. Sometimes, indeed, they are disappointed of their hope, but my promise faileth no man, nor sendeth away empty him who trusteth in Me. What I have promised I will give; what I have said I will fulfil; if only a man remain faithful in My love unto the end. Therefore am I the rewarder of all good men, and a strong approver of all who are godly.
 
 “Write My words in thy heart and consider them diligently, for they shall be very needful to thee in time of temptation. What thou understandest not when thou readest, thou shalt know in the time of thy visitation. I am wont to visit Mine elect in twofold manner, even by temptation and by comfort, and I teach them two lessons day by day, the one in chiding their faults, the other in exhorting them to grow in grace. He who hath My words and rejecteth them, hath one who shall judge him at the last day.”
+
+## big_reading_1.responsory
+{R.} I delight to do your will, my God. {*} Yes, your law is within my heart.\
+{V.} I have proclaimed glad news of righteousness in the great assembly {*} Yes, your law is within my heart.
+
+## big_reading_2.responsory
+{R.} Sing to the LORD a new song! {*} Sing to the LORD, all the earth.\
+{V.} Proclaim his salvation from day to day! {*} Sing to the LORD, all the earth.
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

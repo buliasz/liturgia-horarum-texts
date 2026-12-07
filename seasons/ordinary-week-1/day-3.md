@@ -3,9 +3,11 @@ season-week: ordinary-week-1
 psalter-week: 1
 weekday: 3
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -85,3 +87,39 @@ And for this purpose did the Father reveal the Son, that through His instrumenta
 For by means of the creation itself, the Word reveals God the Creator; and by means of the world does He declare the Lord the Maker of the world; and by means of the formation of man the Artificer who formed him; and by the Son that Father who begat the Son: and these things do indeed address all men in the same manner, but all do not in the same way believe them. But by the law and the prophets did the Word preach both Himself and the Father alike to all; and all the people heard Him alike, but all did not alike believe. And through the Word Himself who had been made visible and palpable, was the Father shown forth, although all did not equally believe in Him; but all saw the Father in the Son: for the Father is the invisible of the Son, but the Son the visible of the Father.
 
 But the Son, administering all things for the Father, works from the beginning even to the end, and without Him no man can attain the knowledge of God. For the Son is the knowledge of the Father; but the knowledge of the Son is in the Father, and has been revealed through the Son; and this was the reason why the Lord declared: “No man knoweth the Son, but the Father; nor the Father, save the Son, and those to whomsoever the Son shall reveal Him.” For “shall reveal” was said not with reference to the future alone, as if then only the Word had begun to manifest the Father when He was born of Mary, but it applies indifferently throughout all time. For the Son, being present with His own handiwork from the beginning, reveals the Father to all; to whom He wills, and when He wills, and as the Father wills. Wherefore, then, in all things, and through all things, there is one God, the Father, and one Word, and one Son, and one Spirit, and one salvation to all who believe in Him.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

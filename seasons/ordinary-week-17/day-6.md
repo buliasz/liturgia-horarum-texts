@@ -3,9 +3,11 @@ season-week: ordinary-week-17
 psalter-week: 1
 weekday: 6
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -47,3 +49,39 @@ Seeing that the church which is in Antioch of Syria hath peace, as it hath been 
 Since I have not been able to write to all the churches, by reason of my sailing suddenly from Troas to Neapolis, as the Divine will enjoineth, thou shalt write to the churches in front, as one possessing the mind of God, to the intent that they also may do this same thing—let those who are able send messengers, and the rest letters by the persons who are sent by thee, that ye may be glorified by an ever memorable deed—for this is worthy of thee.
 
 I bid you farewell always in our God Jesus Christ, in whom abide ye in the unity and supervision of God. I salute Alce, a name very dear to me. Fare ye well in the Lord.
+
+## big_reading_1.responsory
+{R.} Teach me, LORD, the way of your statutes. {*} I will keep them to the end.\
+{V.} Give me understanding, and I will keep your law {*} I will keep them to the end.
+
+## big_reading_2.responsory
+{R.} To proclaim your loving kindness in the morning, {*} and your faithfulness every night.\
+{V.} It is a good thing to give thanks to the LORD {*} and your faithfulness every night.
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

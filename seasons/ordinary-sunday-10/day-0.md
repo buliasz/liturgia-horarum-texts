@@ -3,9 +3,11 @@ season-week: ordinary-sunday-10
 psalter-week: 2
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -64,3 +66,39 @@ Ignatius, who is also Theophorus, unto her that hath found mercy in the bountifu
 Forasmuch as in answer to my prayer to God it hath been granted me to see your godly countenances, so that I have obtained even more than I asked; for wearing bonds in Christ Jesus I hope to salute you, if it be the Divine will that I should be counted worthy to reach unto the end; for the beginning verily is well ordered, if so be I shall attain unto the goal, that I may receive mine inheritance without hindrance. For I dread your very love, lest it do me an injury; for it is easy for you to do what ye will, but for me it is difficult to attain unto God, unless ye shall spare me.
 
 For I would not have you to be men-pleasers but to please God, as indeed ye do please Him. For neither shall I myself ever find an opportunity such as this to attain unto God, nor can ye, if ye be silent, win the credit of any nobler work. For, if ye be silent and leave me alone, I am a word of God; but if ye desire my flesh, then shall I be again a mere cry. Nay grant me nothing more than that I be poured out a libation to God, while there is still an altar ready; that forming yourselves into a chorus in love ye may sing to the Father in Jesus Christ, for that God hath vouchsafed that the bishop from Syria should be found in the West, having summoned him from the East. It is good to set from the world unto God, that I may rise unto Him.
+
+## big_reading_1.responsory
+{R.} Trust in the LORD, and do good. {*} Dwell in the land, and enjoy safe pasture.\
+{V.} Commit your way to the LORD {*} Dwell in the land, and enjoy safe pasture.
+
+## big_reading_2.responsory
+{R.} Oh come, let’s sing to the LORD. {*} Let’s shout aloud to the rock of our salvation!\
+{V.} Let’s come before his presence with thanksgiving {*} Let’s shout aloud to the rock of our salvation!
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

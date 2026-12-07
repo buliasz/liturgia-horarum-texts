@@ -3,9 +3,11 @@ season-week: ordinary-week-28
 psalter-week: 4
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -45,3 +47,39 @@ Thence also He says here, if thou turn thy attention to it, “No man cometh to 
 Thou holdest out a green twig to a sheep, and thou drawest it. Nuts are shown to a child, and he is attracted; he is drawn by what he runs to, drawn by loving it, drawn without hurt to the body, drawn by a cord of the heart. If, then, these things, which among earthly delights and pleasures are shown to them that love them, draw them, since it is true that “every man is drawn by his own pleasure,” does not Christ, revealed by the Father, draw? For what does the soul more strongly desire than the truth? For what ought it to have a greedy appetite, with which to wish that there may be within a healthy palate for judging the things that are true, unless it be to eat and drink wisdom, righteousness, truth, eternity?
 
 But where will this be? There better, there more truly, there more fully. For here we can more easily hunger than be satisfied, especially if we have good hope: for “Blessed,” saith He, “are they that hunger and thirst after righteousness,” that is here; “for they shall be filled,” that is there. Therefore when He had said, “No man cometh unto me except the Father that sent me draw him,” what did He subjoin? “And I will raise him up in the last day.” I render unto him what he loves, what he hopes for: he will see what, not as yet by seeing, he has believed; he shall eat that which he hungers after; he shall be filled with that which he thirsts after. Where? In the resurrection of the dead; for “I will raise him up on the last day.”
+
+## big_reading_1.responsory
+{R.} One thing I have asked of the LORD, that I will seek after: {*} that I may dwell in the LORD’s house all the days of my life.\
+{V.} To see the LORD’s beauty {*} that I may dwell in the LORD’s house all the days of my life.
+
+## big_reading_2.responsory
+{R.} God is our refuge and strength, {*} a very present help in trouble.\
+{V.} Therefore we won’t be afraid, though the earth changes {*} a very present help in trouble.
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

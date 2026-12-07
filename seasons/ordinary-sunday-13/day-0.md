@@ -3,8 +3,11 @@ season-week: ordinary-sunday-13
 psalter-week: 1
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -53,3 +56,54 @@ Then Saul fell immediately his full length on the earth, and was terrified, beca
 The woman came to Saul and saw that he was very troubled, and said to him, “Behold, your servant has listened to your voice, and I have put my life in my hand, and have listened to your words which you spoke to me. Now therefore, please listen also to the voice of your servant, and let me set a morsel of bread before you. Eat, that you may have strength when you go on your way.”
 
 But he refused, and said, “I will not eat.” But his servants, together with the woman, constrained him; and he listened to their voice. So he arose from the earth and sat on the bed. The woman had a fattened calf in the house. She hurried and killed it; and she took flour and kneaded it, and baked unleavened bread of it. She brought it before Saul and before his servants, and they ate. Then they rose up and went away that night.
+
+## big_reading_2.title
+From a sermon on the fast of Pentecost by Saint Leo the Great, pope
+
+## big_reading_2.address
+78, 1-4
+
+## big_reading_2.text
+To-day’s festival, dearly-beloved, hallowed by the descent of the Holy Ghost, is followed, as you know by a solemn fast, which being a salutary institution for the healing of soul and body, we must keep with devout observance. For when the Apostles had been filled with the promised power, and the Spirit of Truth had entered their hearts, we doubt not that among the other mysteries of heavenly doctrine this discipline of spiritual self-restraint was first thought of at the prompting of the Paraclete in order that minds sanctified by fasting might be fitter for the chrism to be bestowed on them. The disciples of Christ had the protection of the Almighty aid, and the chiefs of the infant Church were guarded by the whole Godhead of the Father and the Son through the presence of the Holy Ghost. But against the threatened attacks of persecutors, against the terrifying shouts of the ungodly, they could not fight with bodily strength or pampered flesh, since that which delights the outer does most harm to the inner man, and the more one’s fleshly substance is kept in subjection, the more purified is the reasoning soul.
+
+And so those teachers, who have instructed all the Church’s sons by their examples and their traditions, began the rudiments of the Christian warfare with holy fasts, that, having to fight against spiritual wickednesses, they might take the armour of abstinence, wherewith to slay the incentives to vice. For invisible foes and incorporeal enemies will have no strength against us, if we be not entangled in any lusts of the flesh. The desire to hurt us is indeed ever active in the tempter, but he will be disarmed and powerless, if he find no vantage ground within us from which to attack us. But who, encompassed with this frail flesh, and placed in this body of death, even one who has made much decided progress, can be so sure of his safety now, as to believe himself free from the peril of all allurements? Although Divine Grace gives daily victory to His saints, yet He does not remove the occasion for fighting, because this very fact is part of our Protector’s Mercy, Who has always designed that something should remain for our ever-changing nature to win, lest it should boast itself on the ending of the battle.
+
+Therefore, after the days of holy gladness, which we have devoted to the honour of the Lord rising from the dead and then ascending into heaven, and after receiving the gift of the Holy Ghost, a fast is ordained as a wholesome and needful practice, so that, if perchance through neglect or disorder even amid the joys of the festival any undue licence has broken out, it may be corrected by the remedy of strict abstinence, which must be the more scrupulously carried out in order that what was on this day Divinely bestowed on the Church may abide in us. For being made the Temple of the Holy Ghost, and watered with a greater supply than ever of the Divine Stream, we ought not to be conquered by any lusts nor held in possession by any vices in order that the habitation of Divine power may be stained with no pollution.
+
+And this assuredly it is possible for all to obtain, God helping and guiding us, if by the purification of fasting and by merciful liberality, we take pains to be set free from the filth of sins, and to be rich in the fruits of love. For whatever is spent in feeding the poor, in healing the sick, in ransoming prisoners, or in any other deeds of piety, is not lessened but increased, nor will that ever be lost in the sight of God which the loving-kindness of the faithful has expended, seeing that whatever a man gives in relief, he lays up for his own reward. For “blessed are the merciful, since God shall have mercy on them;” nor wilt shortcomings be remembered, where the presence of true religion has been attested. On Wednesday and Friday, therefore, let us fast, and on Saturday let us keep vigil in the presence of the most blessed Apostle, Peter, by whose prayers we surely trust to be set free both from spiritual foes and bodily enemies; through our Lord Jesus Christ, who with the Father and the Holy Ghost, lives and reigns for ever and ever. Amen.
+
+## big_reading_1.responsory
+{R.} Your word is a lamp to my feet, {*} and a light for my path.\
+{V.} I have sworn, and have confirmed it {*} and a light for my path.
+
+## big_reading_2.responsory
+{R.} The LORD is my light and my salvation. {*} Whom shall I fear?\
+{V.} The LORD is the strength of my life {*} Whom shall I fear?
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

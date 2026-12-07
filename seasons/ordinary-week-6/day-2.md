@@ -3,9 +3,11 @@ season-week: ordinary-week-6
 psalter-week: 2
 weekday: 2
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -96,3 +98,39 @@ Now the Only-begotten and very Wisdom of God is Creator and Framer of all things
 After that in the wisdom of God (in the mode we have explained above), the world by wisdom knew not God, it pleased God by the foolishness of the preaching to save them that believe. For no longer, as in the former times, God has willed to be known by an image and shadow of wisdom, that namely which is in the creatures, but He has made the true Wisdom Itself to take flesh, and to become man, and to undergo the death of the cross; that by the faith in Him, henceforth all that believe may obtain salvation. However, it is the same Wisdom of God, which through Its own Image in the creatures (whence also It is said to be created), first manifested Itself, and through Itself Its own Father; and afterwards, being Itself the Word, has become flesh, as John says, and after abolishing death and saving our race, still more revealed Himself and through Him His own Father, saying, Grant unto them that they may know Thee the only true God, and Jesus Christ whom Thou hast sent.
 
 Hence the whole earth is filled with the knowledge of Him; for the knowledge of Father through Son and of Son from Father is one and the same, and the Father delights in Him, and in the same joy the Son rejoices in the Father, saying, I was by Him, daily His delight, rejoicing always before Him.
+
+## big_reading_1.responsory
+{R.} Teach me your way, LORD. {*} I will walk in your truth.\
+{V.} Make my heart undivided to fear your name {*} I will walk in your truth.
+
+## big_reading_2.responsory
+{R.} My help comes from the LORD, {*} who made heaven and earth.\
+{V.} I will lift up my eyes to the hills {*} who made heaven and earth.
+
+## prayer
+Grant, we pray, almighty God, that, always pondering what is reasonable, we may carry out in word and deed the things that are pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Grant, we pray, almighty God, that, always pondering what is reasonable, we may carry out in word and deed the things that are pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Grant, we pray, almighty God, that, always pondering what is reasonable, we may carry out in word and deed the things that are pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Grant, we pray, almighty God, that, always pondering what is reasonable, we may carry out in word and deed the things that are pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Grant, we pray, almighty God, that, always pondering what is reasonable, we may carry out in word and deed the things that are pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Grant, we pray, almighty God, that, always pondering what is reasonable, we may carry out in word and deed the things that are pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

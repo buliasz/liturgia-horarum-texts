@@ -3,9 +3,11 @@ season-week: ordinary-week-13
 psalter-week: 1
 weekday: 6
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -47,3 +49,39 @@ The present is the season of confession: confess what thou hast done in word or 
 Cleanse thy vessel, that thou mayest receive grace more abundantly. For though remission of sins is given equally to all, the communion of the Holy Ghost is bestowed in proportion to each man’s faith. If thou hast laboured little, thou receivest little; but if thou hast wrought much, the reward is great. Thou art running for thyself, see to thine own interest.
 
 If thou hast aught against any man, forgive it: thou comest here to receive forgiveness of sins, and thou also must forgive him that hath sinned against thee.
+
+## big_reading_1.responsory
+{R.} Teach me, LORD, the way of your statutes. {*} I will keep them to the end.\
+{V.} Give me understanding, and I will keep your law {*} I will keep them to the end.
+
+## big_reading_2.responsory
+{R.} To proclaim your loving kindness in the morning, {*} and your faithfulness every night.\
+{V.} It is a good thing to give thanks to the LORD {*} and your faithfulness every night.
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

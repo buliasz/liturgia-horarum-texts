@@ -3,8 +3,11 @@ season-week: ordinary-week-5
 psalter-week: 1
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - imitation-of-christ-benham
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -30,3 +33,58 @@ Break out and shout, you who don’t travail.\
 For the desolate women have more children than her who has a husband.”
 
 Now we, brothers, as Isaac was, are children of promise. But as then, he who was born according to the flesh persecuted him who was born according to the Spirit, so also it is now. However, what does the Scripture say? “Throw out the servant and her son, for the son of the servant will not inherit with the son of the free woman.” So then, brothers, we are not children of a servant, but of the free woman.
+
+## big_reading_2.title
+From the Imitation of Christ
+
+## big_reading_2.address
+1, 21
+
+## big_reading_2.text
+If thou wilt make any progress keep thyself in the fear of God, and long not to be too free, but restrain all thy senses under discipline and give not thyself up to senseless mirth. Give thyself to compunction of heart and thou shalt find devotion. Compunction openeth the way for many good things, which dissoluteness is wont quickly to lose. It is wonderful that any man can ever rejoice heartily in this life who considereth and weigheth his banishment, and the manifold dangers which beset his soul.
+
+Through lightness of heart and neglect of our shortcomings we feel not the sorrows of our soul, but often vainly laugh when we have good cause to weep. There is no true liberty nor real joy, save in the fear of God with a good conscience. Happy is he who can cast away every cause of distraction and bring himself to the one purpose of holy compunction. Happy is he who putteth away from him whatsoever may stain or burden his conscience. Strive manfully; custom is overcome by custom. If thou knowest how to let men alone, they will gladly let thee alone to do thine own works.
+
+Busy not thyself with the affairs of others, nor entangle thyself with the business of great men. Keep always thine eye upon thyself first of all, and give advice to thyself specially before all thy dearest friends. If thou hast not the favour of men, be not thereby cast down, but let thy concern be that thou holdest not thyself so well and circumspectly, as becometh a servant of God and a devout monk. It is often better and safer for a man not to have many comforts in this life, especially those which concern the flesh. But that we lack divine comforts or feel them rarely is to our own blame, because we seek not compunction of heart, nor utterly cast away those comforts which are vain and worldly.
+
+Know thyself to be unworthy of divine consolation, and worthy rather of much tribulation. When a man hath perfect compunction, then all the world is burdensome and bitter to him. A good man will find sufficient cause for mourning and weeping; for whether he considereth himself, or pondereth concerning his neighbour, he knoweth that no man liveth here without tribulation, and the more thoroughly he considereth himself, the more thoroughly he grieveth. Grounds for just grief and inward compunction there are in our sins and vices, wherein we lie so entangled that we are but seldom able to contemplate heavenly things.
+
+If thou thoughtest upon thy death more often than how long thy life should be, thou wouldest doubtless strive more earnestly to improve. And if thou didst seriously consider the future pains of hell, I believe thou wouldest willingly endure toil or pain and fear not discipline. But because these things reach not the heart, and we still love pleasant things, therefore we remain cold and miserably indifferent.
+
+Oftentimes it is from poverty of spirit that the wretched body is so easily led to complain. Pray therefore humbly unto the Lord that He will give thee the spirit of compunction and say in the language of the prophet, Feed me, O Lord, with bread of tears, and give me plenteousness of tears to drink.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

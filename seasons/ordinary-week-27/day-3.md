@@ -3,9 +3,11 @@ season-week: ordinary-week-27
 psalter-week: 3
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -41,3 +43,39 @@ Shun ye therefore those vile offshoots that gender a deadly fruit, whereof if a 
 I salute you from Smyrna, together with the churches of God that are present with me; men who refreshed me in all ways both in flesh and in spirit. My bonds exhort you, which for Jesus Christ’s sake I bear about, entreating that I may attain unto God; abide ye in your concord and in prayer one with another. For it becometh you severally, and more especially the presbyters, to cheer the soul of your bishop unto the honor of the Father and to the honor of Jesus Christ and of the Apostles. I pray that ye may hearken unto me in love, lest I be for a testimony against you by having so written. And pray ye also for me who have need of your love in the mercy of God, that I may be vouchsafed the lot which I am eager to attain, to the end that I be not found reprobate.
 
 The love of the Smyrnaens and Ephesians saluteth you. Remember in your prayers the church which is in Syria; whereof also I am not worthy to be called a member, being the very last of them. Fare ye well in Jesus Christ, submitting yourselves to the bishop as to the commandment, and likewise also to the presbytery; and each of you severally love one another with undivided heart. My spirit is offered up for you, not only now, but also when I shall attain unto God. For I am still in peril; but the Father is faithful in Jesus Christ to fulfill my petition and yours. May we be found unblamable in Him.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -1,0 +1,104 @@
+# Propers of the four-week psalter: what each hour says besides its psalms, hymn and reading.
+# tools/generate_psalter.py (with tools/propers.py) adds them to psalter/week-<n>/day-<d>.md.
+#
+# The biblical texts are quoted from the World English Bible (Catholic) by reference (liturgical psalm
+# numbering, as in psalter/plan.yaml); `lines` chooses lines of the selected verses (1 = the first line).
+# The choice of the verses was made for this repository. The antiphon of each psalm is not listed: it is
+# the first line of the psalm (or of its part), as in the ferial antiphons of the older Roman breviary.
+#
+# Weekday: 0 Sunday … 6 Saturday; in evening-prayer 6 is Evening Prayer I of the Sunday and 0 Evening
+# Prayer II. The texts are the same in the four weeks.
+
+# Antiphons of psalms and canticles that are not their first line (by the reference of psalter/plan.yaml).
+antiphons:
+  Ps 116:10-19: {ref: Ps 116:10}
+
+# The antiphon of the invitatory.
+invitatory:
+  0: {ref: Ps 95:1, lines: "1-2"}
+  1: {ref: Ps 100:2, lines: "1-2"}
+  2: {ref: Ps 96:1, lines: "1-2"}
+  3: {ref: Ps 95:6-7, lines: "1-3"}
+  4: {ref: Ps 66:1-2, lines: "1-2"}
+  5: {ref: Ps 100:3, lines: "1-2"}
+  6: {ref: Ps 117:1, lines: "1-2"}
+
+# The antiphons of the Canticle of Zechariah and of the Canticle of Mary: lines of the canticle itself.
+canticle-antiphons:
+  morning-prayer:
+    0: {ref: Luke 1:68, lines: "1-2"}
+    1: {ref: Luke 1:72, lines: "1-2"}
+    2: {ref: Luke 1:74, lines: "1-2"}
+    3: {ref: Luke 1:75}
+    4: {ref: Luke 1:78, lines: "1-2"}
+    5: {ref: Luke 1:79, lines: "1-2"}
+    6: {ref: Luke 1:71}
+  evening-prayer:
+    6: {ref: Luke 1:49, lines: "1-2"}
+    0: {ref: Luke 1:46-47, lines: "2-3"}
+    1: {ref: Luke 1:50}
+    2: {ref: Luke 1:51, lines: "1-2"}
+    3: {ref: Luke 1:52, lines: "1-2"}
+    4: {ref: Luke 1:53, lines: "1-2"}
+    5: {ref: Luke 1:54}
+
+# Short responsories: lines a, b, c give "a * b", the verse c, and b.
+responsories:
+  morning-prayer:
+    0: {ref: Ps 145:1-2}
+    1: {ref: Ps 143:8}
+    2: {ref: Ps 92:2-3}
+    3: {ref: Ps 25:4-5}
+    4: {ref: Ps 27:1}
+    5: {ref: Ps 51:12-13}
+    6: {ref: Ps 100:2-3, lines: [1, 2, 3]}
+  evening-prayer:
+    6: {ref: Ps 113:3-4}
+    0: {ref: Ps 104:24}
+    1: {ref: Ps 86:11}
+    2: {ref: Ps 46:2-3}
+    3: {ref: Ps 121:1-2}
+    4: {ref: Ps 23:1-2}
+    5: {ref: Ps 130:1-2}
+
+# Verses (a verse and its response) of the Office of Readings and of the daytime hours.
+verses:
+  office-of-readings:
+    0: {ref: Ps 119:105}
+    1: {ref: Ps 119:18}
+    2: {ref: Ps 119:130}
+    3: {ref: Ps 19:8}
+    4: {ref: Ps 119:97}
+    5: {ref: Ps 119:33}
+    6: {ref: Ps 85:9, lines: "1-2"}
+  terce:
+    0: {ref: Ps 118:24}
+    1: {ref: Ps 51:12}
+    2: {ref: Ps 139:23}
+    3: {ref: Ps 51:12}
+    4: {ref: Ps 139:23}
+    5: {ref: Ps 51:12}
+    6: {ref: Ps 139:23}
+  sext:
+    0: {ref: Ps 19:2}
+    1: {ref: Ps 34:9}
+    2: {ref: Ps 62:2}
+    3: {ref: Ps 34:9}
+    4: {ref: Ps 62:2}
+    5: {ref: Ps 34:9}
+    6: {ref: Ps 62:2}
+  none:
+    0: {ref: Ps 81:2}
+    1: {ref: Ps 31:6}
+    2: {ref: Ps 40:9}
+    3: {ref: Ps 31:6}
+    4: {ref: Ps 40:9}
+    5: {ref: Ps 31:6}
+    6: {ref: Ps 40:9}
+
+# Intercessions (psalter/intercessions.yaml) of each day.
+intercessions:
+  morning-prayer: {0: sunday-morning, 1: monday-morning, 2: tuesday-morning, 3: wednesday-morning,
+                   4: thursday-morning, 5: friday-morning, 6: saturday-morning}
+  evening-prayer: {6: saturday-evening, 0: sunday-evening, 1: monday-evening, 2: tuesday-evening,
+                   3: wednesday-evening, 4: thursday-evening, 5: friday-evening}

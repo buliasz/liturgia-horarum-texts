@@ -3,8 +3,11 @@ season-week: ordinary-week-12
 psalter-week: 4
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
+  - imitation-of-christ-benham
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -33,3 +36,52 @@ David said, “There is none like that. Give it to me.”
 David therefore departed from there and escaped to Adullam’s cave. When his brothers and all his father’s house heard it, they went down there to him. Everyone who was in distress, everyone who was in debt, and everyone who was discontented gathered themselves to him; and he became captain over them. There were with him about four hundred men. David went from there to Mizpeh of Moab; and he said to the king of Moab, “Please let my father and my mother come out to you, until I know what God will do for me.” He brought them before the king of Moab; and they lived with him all the time that David was in the stronghold. The prophet Gad said to David, “Don’t stay in the stronghold. Depart, and go into the land of Judah.”
 
 Then David departed, and came into the forest of Hereth.
+
+## big_reading_2.title
+From the Imitation of Christ
+
+## big_reading_2.address
+3, 8
+
+## big_reading_2.text
+I will speak unto my Lord who am but dust and ashes. If I count myself more, behold Thou standest against me, and my iniquities bear true testimony, and I cannot gainsay it. But if I abase myself, and bring myself to nought, and shrink from all self-esteem, and grind myself to dust, which I am, Thy grace will be favourable unto me, and Thy light will be near unto my heart; and all self-esteem, how little soever it be, shall be swallowed up in the depths of my nothingness, and shall perish for ever. There Thou showest to me myself, what I am, what I was, and whither I have come: so foolish was I and ignorant. If I am left to myself, behold I am nothing, I am all weakness; but if suddenly Thou look upon me, immediately I am made strong, and filled with new joy. And it is great marvel that I am so suddenly lifted up, and so graciously embraced by Thee, since I am always being carried to the deep by my own weight.
+
+This is the doing of Thy love which freely goeth before me and succoureth me in so many necessities, which guardeth me also in great dangers and snatcheth me, as I may truly say, from innumerable evils. For verily, by loving myself amiss, I lost myself, and by seeking and sincerely loving Thee alone, I found both myself and Thee, and through love I have brought myself to yet deeper nothingness: because Thou, O most sweet Lord, dealest with me beyond all merit, and above all which I dare ask or think.
+
+Blessed be Thou, O my God, because though I be unworthy of all Thy benefits, Thy bountiful and infinite goodness never ceaseth to do good even to ingrates and to those who are turned far from Thee. Turn Thou us unto Thyself, that we may be grateful, humble, and godly, for Thou art our salvation, our courage, and our strength.
+
+## big_reading_1.responsory
+{R.} One thing I have asked of the LORD, that I will seek after: {*} that I may dwell in the LORD’s house all the days of my life.\
+{V.} To see the LORD’s beauty {*} that I may dwell in the LORD’s house all the days of my life.
+
+## big_reading_2.responsory
+{R.} God is our refuge and strength, {*} a very present help in trouble.\
+{V.} Therefore we won’t be afraid, though the earth changes {*} a very present help in trouble.
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

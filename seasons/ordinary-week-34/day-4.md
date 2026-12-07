@@ -3,9 +3,11 @@ season-week: ordinary-week-34
 psalter-week: 2
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -45,3 +47,39 @@ On this account then He neither commanded to be merely a simple and single-heart
 However, let us not be troubled; nay, for these things have come to pass, and have had an accomplishment, and have been shown in very deed, and men became wise as serpents, and harmless as doves; not being of another nature, but of the same with us.
 
 Let not then any one account His injunctions impracticable. For He beyond all others knows the nature of things; He knows that fierceness is not quenched by fierceness, but by gentleness.
+
+## big_reading_1.responsory
+{R.} One thing I have asked of the LORD, that I will seek after: {*} that I may dwell in the LORD’s house all the days of my life.\
+{V.} To see the LORD’s beauty {*} that I may dwell in the LORD’s house all the days of my life.
+
+## big_reading_2.responsory
+{R.} God is our refuge and strength, {*} a very present help in trouble.\
+{V.} Therefore we won’t be afraid, though the earth changes {*} a very present help in trouble.
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

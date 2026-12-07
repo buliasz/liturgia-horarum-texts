@@ -3,9 +3,11 @@ season-week: ordinary-week-15
 psalter-week: 3
 weekday: 2
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -59,3 +61,39 @@ You must not trust, then, wholly to your bodily eyes; that which is not seen is 
 Lastly, let the lessons lately gone through from the Kings teach you. Naaman was a Syrian, and suffered from leprosy, nor could he be cleansed by any. Then a maiden from among the captives said that there was a prophet in Israel, who could cleanse him from the defilement of the leprosy. And it is said that, having taken silver and gold, he went to the king of Israel. And he, when he heard the cause of his coming, rent his clothes, saying, that occasion was rather being sought against him, since things were asked of him which pertained not to the power of kings. Elisha, however, sent word to the king, that he should send the Syrian to him, that he might know there was a God in Israel. And when he had come, he bade him dip himself seven times in the river Jordan.
 
 The reason why you were told before not to believe only what you saw was that you might not say perchance, This is that great mystery “which eye hath not seen, nor ear heard, neither has it entered into the heart of man.” I see water, which I have been used to see every day. Is that water to cleanse me now in which I have so often bathed without ever being cleansed? By this you may recognize that water does not cleanse without the Spirit.
+
+## big_reading_1.responsory
+{R.} But his delight is in the LORD’s law. {*} On his law he meditates day and night.\
+{V.} Blessed is the man who doesn’t walk in the counsel of the wicked {*} On his law he meditates day and night.
+
+## big_reading_2.responsory
+{R.} My soul longs, and even faints for the courts of the LORD. {*} My heart and my flesh cry out for the living God.\
+{V.} How lovely are your dwellings {*} My heart and my flesh cry out for the living God.
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

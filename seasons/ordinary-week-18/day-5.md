@@ -3,9 +3,11 @@ season-week: ordinary-week-18
 psalter-week: 2
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - john-cross-canticle-lewis
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -89,3 +91,39 @@ We are not to suppose from this that our Lord prayed that the saints might becom
 St. Peter speaks of this as follows: “Grace to you and peace be accomplished in the knowledge of God, and Christ Jesus our Lord; as all things of His divine power, which pertain to life and godliness, are given us by the knowledge of Him Who has called us by His own proper glory and virtue, by Whom He has given us most great and precious promises: that by these you may be made partakers of the divine nature.” Thus far St. Peter, who clearly teaches that the soul will be a partaker of God Himself, and will do, together with Him, the work of the Most Holy Trinity, because of the substantial union between the soul and God. And though this union is perfect only in the life to come, yet even in this, in the state of perfection, which the soul is said now to have attained, some anticipation of its sweetness is given it, in the way I am speaking of, though in a manner wholly ineffable.
 
 O souls created for this and called to this, what are you doing? What are your occupations? Your aim is meanness, and your enjoyments misery. Oh, wretched blindness of the children of Adam, blind to so great a light, and deaf to so clear a voice.
+
+## big_reading_1.responsory
+{R.} Know that the LORD, he is God. {*} It is he who has made us, and we are his.\
+{V.} We are his people, and the sheep of his pasture {*} It is he who has made us, and we are his.
+
+## big_reading_2.responsory
+{R.} In you, LORD, I take refuge. {*} Let me never be disappointed.\
+{V.} Deliver me in your righteousness {*} Let me never be disappointed.
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

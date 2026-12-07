@@ -3,9 +3,11 @@ season-week: ordinary-week-9
 psalter-week: 1
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - library-of-the-fathers-moralia
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -103,3 +105,39 @@ Whence also this dawn is well pointed out as still only in progress, when it is 
 The dawn was busily engaged in reaching its place, when David was saying, My soul thirsteth for the living God; when shall I come and appear before the face of God?
 
 The dawn was hastening to arrive at this place, which it had known, when Paul was saying that he had a desire to be dissolved, and to be with Christ. And again, To me to live is Christ, and to die is gain.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

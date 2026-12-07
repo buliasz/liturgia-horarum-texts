@@ -3,9 +3,11 @@ season-week: ordinary-sunday-17
 psalter-week: 1
 weekday: 0
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -35,3 +37,39 @@ Again he raiseth the discourse about love, mitigating the harshness of his rebuk
 “For I have said before,” he adds, “that ye are in our hearts to die and live with you.” This is the greatest affection, when even though treated with contempt, he chooseth both to die and live with them. For neither are ye merely in our hearts, he says, but in such sort as I said. For it is possible both to love and to shun dangers, but we do not thus.
 
 “I am filled with comfort.” What comfort? That coming from you; because that ye, having been reformed, comforted me by your conduct. This is the test of one that loveth, both to complain of not being loved and to fear lest he should inflict pain by complaining immoderately. Therefore he says, “I am filled with comfort, I overflow with joy.” But these expressions, saith one, seem to contradict the former. They do not do so, however, but are even exceedingly in harmony with them. For these procure for the former a favorable reception; and the praise which they convey makes the benefit of those rebukes more genuine, by quietly abstracting what was painful in them. Wherefore he uses these expressions, but with great genuineness and earnestness. For he did not say, I am filled with joy; but, “I abound;” or rather, not “abound” either, but “superabound;” in this way also again showing his yearning, that even though he be so loved as to rejoice and exult, he does not yet think himself loved as he ought to be loved, nor to have received full payment; so insatiable was he out of his exceeding love of them. For the joy it brings to be loved in any degree by those one passionately loves, is great by reason of our loving them exceedingly. So that this again was a proof of his affection. And of the comfort indeed, he saith, “I am filled;” I have received what was owing to me; but of the joy, “I superabound;” that is, I was desponding about you; but ye have sufficiently excused yourselves and supplied comfort: for ye have not only removed the ground of my sorrow, but have even increased joy. Then showing its greatness, he not only declares it by saying, “I superabound in joy,” but also by adding, “in all our affliction.” For so great was the delight arising to us on your account that it was not even dimmed by so great tribulation, but through the excess of its own greatness it overcame the sorrows that had hold of us, and suffered us not to feel the sense of them.
+
+## big_reading_1.responsory
+{R.} Your word is a lamp to my feet, {*} and a light for my path.\
+{V.} I have sworn, and have confirmed it {*} and a light for my path.
+
+## big_reading_2.responsory
+{R.} The LORD is my light and my salvation. {*} Whom shall I fear?\
+{V.} The LORD is the strength of my life {*} Whom shall I fear?
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

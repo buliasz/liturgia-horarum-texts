@@ -3,9 +3,11 @@ season-week: ordinary-week-17
 psalter-week: 1
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -39,3 +41,39 @@ If thou lovest good scholars, this is not thankworthy in thee. Rather bring the 
 Let not those that seem to be plausible and yet teach strange doctrine dismay thee. Stand thou firm, as an anvil when it is smitten. It is the part of a great athlete to receive blows and be victorious. But especially must we for God’s sake endure all things, that He also may endure us. Be thou more diligent than thou art. Mark the seasons. Await Him that is above every season, the Eternal, the Invisible, who became visible for our sake, the Impalpable, the Impassible, who suffered for our sake, who endured in all ways for our sake.
 
 Let not widows be neglected. After the Lord be thou their protector. Let nothing be done without thy consent; neither do thou anything without the consent of God, as indeed thou doest not. Be steadfast. Let meetings be held more frequently. Seek out all men by name. Despise not slaves, whether men or women. Yet let not these again be puffed up, but let them serve the more faithfully to the glory of God, that they may obtain a better freedom from God. Let them not desire to be set free at the public cost, lest they be found slaves of lust.
+
+## big_reading_1.responsory
+{R.} Blessed are those whose ways are blameless, {*} who walk according to the LORD’s law.\
+{V.} Who seek him with their whole heart {*} who walk according to the LORD’s law.
+
+## big_reading_2.responsory
+{R.} The LORD is near to all those who call on him, {*} to all who call on him in truth.\
+{V.} He will fulfill the desire of those who fear him {*} to all who call on him in truth.
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

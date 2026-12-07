@@ -34,11 +34,15 @@ import sys
 import yaml
 
 import patristic
+import propers
+import seasons as season_files
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES = ["world-english-bible-catholic", "catholic-resources-psalter"]
 READING_SOURCES = ["catholic-resources-short-readings"]
 HYMN_SOURCES = ["liber-hymnarius-index"]
+# The intercessions written for this repository and the prayer of Night Prayer (ordinary/texts).
+PROPER_SOURCES = ["written-for-this-repository", "traditional-english-prayers"]
 SEASON_SOURCES = ["world-english-bible-catholic", "catholic-resources-office-of-readings"]
 FATHERS_SOURCES = ["lightfoot-apostolic-fathers"]
 
@@ -56,6 +60,7 @@ FATHERS_TITLES = {
     "PolPhil": "the letter to the Philippians by Saint Polycarp, bishop and martyr",
     "Did": "the Teaching of the Twelve Apostles",
     "Barn": "the letter attributed to Barnabas",
+    "Diogn": "the letter to Diognetus",
 }
 # Where the verses start (indices of the paragraphs) in the chapters set as lines.
 FATHERS_VERSES = {("Did", 9): [0, 1, 7, 13, 19], ("Did", 10): [0, 1, 8, 13, 16, 23, 28]}
@@ -134,6 +139,9 @@ BOOKS = {
     "1 John": "1JN", "Rev": "REV", "2 Sam": "2SA", "2 Kgs": "2KI", "2 Chr": "2CH", "Josh": "JOS",
     "Judg": "JDG", "1 Macc": "1MA", "2 Macc": "2MA", "Eccl": "ECC", "Hos": "HOS", "Joel": "JOL",
     "Zech": "ZEC", "Mal": "MAL", "Hag": "HAG", "Zeph": "ZEP", "Lam": "LAM", "1 Tim": "1TI", "Jude": "JUD",
+    "Gen": "GEN", "Num": "NUM", "Ruth": "RUT", "Ezra": "EZR", "Neh": "NEH", "Jonah": "JON", "Nah": "NAM",
+    "Obad": "OBA", "Matt": "MAT", "Mark": "MRK", "Luke": "LUK", "John": "JHN", "Acts": "ACT", "Titus": "TIT",
+    "Phlm": "PHM", "2 John": "2JN", "3 John": "3JN",
 }
 
 # Books of one chapter, referred to by verse numbers only (Jude 3).
@@ -161,10 +169,25 @@ BOOK_TITLES = {
     "2 Thess": "the second letter of Saint Paul to the Thessalonians",
     "1 Tim": "the first letter of Saint Paul to Timothy", "2 Pet": "the second letter of Saint Peter",
     "Jude": "the letter of Saint Jude",
+    "Gen": "the book of Genesis", "Exod": "the book of Exodus", "Lev": "the book of Leviticus",
+    "Num": "the book of Numbers", "Ruth": "the book of Ruth", "Ezra": "the book of Ezra",
+    "Neh": "the book of Nehemiah", "Tob": "the book of Tobit", "Jdt": "the book of Judith",
+    "Song": "the Song of Songs", "Jonah": "the book of the prophet Jonah", "Nah": "the book of the prophet Nahum",
+    "Obad": "the book of the prophet Obadiah", "Rom": "the letter of Saint Paul to the Romans",
+    "1 Cor": "the first letter of Saint Paul to the Corinthians", "Eph": "the letter of Saint Paul to the Ephesians",
+    "Col": "the letter of Saint Paul to the Colossians", "2 Tim": "the second letter of Saint Paul to Timothy",
+    "Titus": "the letter of Saint Paul to Titus", "Phlm": "the letter of Saint Paul to Philemon",
+    "Heb": "the letter to the Hebrews", "Jas": "the letter of Saint James",
+    "1 Pet": "the first letter of Saint Peter", "1 John": "the first letter of Saint John",
+    "2 John": "the second letter of Saint John", "3 John": "the third letter of Saint John",
+    "Acts": "the Acts of the Apostles", "Rev": "the book of Revelation",
+    "Matt": "the holy gospel according to Matthew", "Mark": "the holy gospel according to Mark",
+    "Luke": "the holy gospel according to Luke", "John": "the holy gospel according to John",
 }
 
 # Verses that the Hebrew Bible (and the liturgical references) numbers differently from WEBC, as
 # "English = Hebrew" ranges; from the English versification of Paratext/SIL (eng.vrs, see TITLE_VERSES).
+# Daniel 4 is numbered as in the Vulgate and the liturgical books (4:1-3 of WEBC are 3:98-100 there).
 HEBREW_VERSES = """
 GEN 31:55 = GEN 32:1; GEN 32:1-32 = GEN 32:2-33; EXO 8:1-4 = EXO 7:26-29; EXO 8:5-32 = EXO 8:1-28;
 EXO 22:1 = EXO 21:37; EXO 22:2-31 = EXO 22:1-30; LEV 6:1-7 = LEV 5:20-26; LEV 6:8-30 = LEV 6:1-23;
@@ -184,7 +207,7 @@ HOS 1:10-11 = HOS 2:1-2; HOS 2:1-23 = HOS 2:3-25; HOS 11:12 = HOS 12:1; HOS 12:1
 HOS 13:16 = HOS 14:1; HOS 14:1-9 = HOS 14:2-10; JOL 2:28-32 = JOL 3:1-5; JOL 3:1-21 = JOL 4:1-21;
 JON 1:17 = JON 2:1; JON 2:1-10 = JON 2:2-11; MIC 5:1 = MIC 4:14; MIC 5:2-15 = MIC 5:1-14;
 NAM 1:15 = NAM 2:1; NAM 2:1-13 = NAM 2:2-14; ZEC 1:18-21 = ZEC 2:1-4; ZEC 2:1-13 = ZEC 2:5-17;
-MAL 4:1-6 = MAL 3:19-24
+MAL 4:1-6 = MAL 3:19-24; DAG 4:1-3 = DAG 3:98-100; DAG 4:4-37 = DAG 4:1-34
 """
 
 
@@ -707,6 +730,39 @@ def fathers_reading(entry, chapters):
     return cut(entry, paragraphs)
 
 
+def office_of_readings(entry, second, works, chapters, texts_dir, books, usfm_dir, log):
+    """The fields of the readings of the Office of Readings and their sources: the biblical reading
+    `entry` (a reference or a list of them) and the second reading `second` (seasons/fathers.yaml: a
+    chapter of the Apostolic Fathers, or a work of `works`), if any."""
+    entries = entry if isinstance(entry, list) else [entry]
+    refs, titles, paragraphs = [], [], []
+    for e in entries:
+        chunks = []
+        book, ref, segs = select(e, books, usfm_dir, log, reading=True, chunks=chunks)
+        refs.append(ref)
+        titles.append(BOOK_TITLES[book])
+        paragraphs.append(long_reading_text(segs, chunks))
+    title = titles[0]
+    if len(titles) == 2:
+        m1, m2 = (re.fullmatch(r"the (\w+) book of (.+)", t) for t in titles)
+        title = f"the {m1.group(1)} and {m2.group(1)} books of {m1.group(2)}"
+    fields = [f"## big_reading_1.title\nFrom {title}", f"## big_reading_1.address\n{'; '.join(refs)}",
+              "## big_reading_1.text\n" + "\n\n".join(paragraphs)]
+    source = SEASON_SOURCES
+    if second and second.get("work") in FATHERS_TITLES:
+        source = SEASON_SOURCES + FATHERS_SOURCES
+        fields += [f"## big_reading_2.title\nFrom {FATHERS_TITLES[second['work']]}",
+                   f"## big_reading_2.address\n{second.get('address', second['ref'])}",
+                   "## big_reading_2.text\n" + fathers_reading(second, chapters)]
+    elif second:
+        work = works[second.get("parts", [second])[0]["work"]]
+        source = SEASON_SOURCES + [work["source"]]
+        fields += [f"## big_reading_2.title\nFrom {work['title']}",
+                   f"## big_reading_2.address\n{second['address']}",
+                   "## big_reading_2.text\n" + works_reading(second, works, texts_dir)]
+    return fields, source
+
+
 def capitalize(text):
     i = next(i for i, ch in enumerate(text) if ch.isalpha())
     return text[:i] + text[i].upper() + text[i + 1:]
@@ -781,15 +837,49 @@ def psalm_fields(n, name, text):
     return [f"## psalm_{n}.psalm_name\n{name}", f"## psalm_{n}.psalm_text\n{text}"]
 
 
+def compline_prayer():
+    """The prayer of Night Prayer (Visita, quaesumus) of ordinary/texts/compline-solemnity-prayer.md."""
+    text = open(os.path.join(ROOT, "ordinary/texts/compline-solemnity-prayer.md"), encoding="utf-8").read()
+    body = re.search(r"```surowy\n(.*?)\n```", text, re.S).group(1)
+    return re.sub(r"</?div[^>]*>", "", body.split("\n")[-1]).strip()
+
+
 def build(usfm_dir, texts_dir):
     plan = yaml.safe_load(open(os.path.join(ROOT, "psalter/plan.yaml"), encoding="utf-8"))
     books, log, files = {}, [], {}
+
+    proper_plan = yaml.safe_load(open(os.path.join(ROOT, "psalter/propers.yaml"), encoding="utf-8"))
 
     def psalms(entries):
         out = []
         for i, entry in enumerate(entries, 1):
             book, ref, segs = select(entry, books, usfm_dir, log)
+            override = proper_plan.get("antiphons", {}).get(ref)
+            antiphon = propers.quote(*chosen(override)) if override else propers.psalm_antiphon(segs)
+            out.append(f"## psalm_{i}.opening_antiphon\n{antiphon}")
             out.extend(psalm_fields(i, psalm_name(book, ref), verse_text(segs)))
+            out.append(f"## psalm_{i}.closing_antiphon\n{antiphon}")
+        return out
+
+    def chosen(entry):
+        e, lines = propers.entry_ref(entry)
+        return select(e, books, usfm_dir, log)[2], lines
+
+    prayers_of_intercession = yaml.safe_load(open(os.path.join(ROOT, "psalter/intercessions.yaml"), encoding="utf-8"))
+    night_prayer_prayer = compline_prayer()
+
+    def day_propers(weekday):
+        """{hour: [fields]} of the psalter propers of a weekday."""
+        out = {"invitatory": [f"## antiphon\n{propers.quote(*chosen(proper_plan['invitatory'][weekday]))}"]}
+        for hour in ("morning-prayer", "evening-prayer"):
+            ant = propers.quote(*chosen(proper_plan["canticle-antiphons"][hour][weekday]))
+            out[hour] = [f"## responsory\n{propers.responsory(*chosen(proper_plan['responsories'][hour][weekday]))}",
+                         f"## opening_canticle_antiphon\n{ant}", f"## closing_canticle_antiphon\n{ant}",
+                         "## intercessions\n" + propers.intercessions(
+                             prayers_of_intercession[proper_plan["intercessions"][hour][weekday]])]
+        for hour in ("office-of-readings", "terce", "sext", "none"):
+            out[hour] = [f"## verset\n{propers.verse(*chosen(proper_plan['verses'][hour][weekday]))}"]
+        out["night-prayer"] = [f"## prayer\n{night_prayer_prayer}"]
         return out
 
     def reading(entry):
@@ -822,17 +912,17 @@ def build(usfm_dir, texts_dir):
                     sections[hour] = psalms(entries)
             for hour, entry in plan["readings"][week][weekday].items():
                 sections[hour] = sections.get(hour, []) + reading(entry)
-            sections["night-prayer"] = night[int(weekday)]
+            sections["night-prayer"] = list(night[int(weekday)])
+            for hour, fields in day_propers(int(weekday)).items():
+                sections[hour] = sections.get(hour, []) + fields
             day_hymns = hymns(int(week), int(weekday))
             for hour, hymn in day_hymns.items():
                 sections[hour] = [f"## hymn\n{hymn_texts[hymn]['text'].rstrip()}"] + sections.get(hour, [])
             hymn_sources = sorted({hymn_texts[h]["source"] for h in day_hymns.values()})
-            source = SOURCES + READING_SOURCES + HYMN_SOURCES + hymn_sources
+            source = SOURCES + READING_SOURCES + HYMN_SOURCES + hymn_sources + PROPER_SOURCES
             body = [front_matter([("psalter-week", week), ("weekday", weekday), ("source", source)])]
-            # The invitatory has no psalter text of its own (its psalms are in ordinary/psalms), but
-            # the heading gives the day its Invitatory.
-            body.append("# invitatory")
-            for hour in HOUR_FIELDS:
+            # The invitatory psalms are in ordinary/psalms; the psalter gives the antiphon.
+            for hour in ["invitatory"] + HOUR_FIELDS:
                 if hour in sections:
                     body.append(f"# {hour}")
                     body.extend(sections[hour])
@@ -841,37 +931,16 @@ def build(usfm_dir, texts_dir):
     seasons = yaml.safe_load(open(os.path.join(ROOT, "seasons/plan.yaml"), encoding="utf-8"))
     fathers_plan = yaml.safe_load(open(os.path.join(ROOT, "seasons/fathers.yaml"), encoding="utf-8"))
     fathers, works = fathers_plan["office-of-readings"], fathers_plan.get("works", {})
+    # seasons/ordinary.yaml: the passages read where the index has no open translation
+    ordinary_plan = yaml.safe_load(open(os.path.join(ROOT, "seasons/ordinary.yaml"), encoding="utf-8"))
+    works = dict(works, **ordinary_plan.get("works", {}))
+    substitutes = ordinary_plan["ordinary"]["second-readings"]
     chapters = load_fathers(os.path.join(texts_dir, "fathers.txt"))
     for week, days in seasons["office-of-readings"].items():
         for weekday, entry in days.items():
-            entries = entry if isinstance(entry, list) else [entry]
-            refs, titles, paragraphs = [], [], []
-            for e in entries:
-                chunks = []
-                book, ref, segs = select(e, books, usfm_dir, log, reading=True, chunks=chunks)
-                refs.append(ref)
-                titles.append(BOOK_TITLES[book])
-                paragraphs.append(long_reading_text(segs, chunks))
-            title = titles[0]
-            if len(titles) == 2:
-                m1, m2 = (re.fullmatch(r"the (\w+) book of (.+)", t) for t in titles)
-                title = f"the {m1.group(1)} and {m2.group(1)} books of {m1.group(2)}"
             kind = "sunday" if weekday == 0 else "week"
-            fields = [f"## big_reading_1.title\nFrom {title}", f"## big_reading_1.address\n{'; '.join(refs)}",
-                      "## big_reading_1.text\n" + "\n\n".join(paragraphs)]
-            source = SEASON_SOURCES
-            second = fathers.get(week, {}).get(weekday)
-            if second and second.get("work") in FATHERS_TITLES:
-                source = SEASON_SOURCES + FATHERS_SOURCES
-                fields += [f"## big_reading_2.title\nFrom {FATHERS_TITLES[second['work']]}",
-                           f"## big_reading_2.address\n{second['ref']}",
-                           "## big_reading_2.text\n" + fathers_reading(second, chapters)]
-            elif second:
-                work = works[second.get("parts", [second])[0]["work"]]
-                source = SEASON_SOURCES + [work["source"]]
-                fields += [f"## big_reading_2.title\nFrom {work['title']}",
-                           f"## big_reading_2.address\n{second['address']}",
-                           "## big_reading_2.text\n" + works_reading(second, works, texts_dir)]
+            second = fathers.get(week, {}).get(weekday) or substitutes.get(week, {}).get(weekday)
+            fields, source = office_of_readings(entry, second, works, chapters, texts_dir, books, usfm_dir, log)
             meta = [("season-week", f"ordinary-{kind}-{week}"), ("psalter-week", (week - 1) % 4 + 1),
                     ("weekday", weekday), ("source", source)]
             files[f"seasons/ordinary-{kind}-{week}/day-{weekday}.md"] = "\n\n".join(
@@ -895,6 +964,7 @@ def build(usfm_dir, texts_dir):
             meta = [("role", "complementary"), ("position", position), ("name", psalm_name(book, ref)),
                     ("summary", '""'), ("verset", '""'), ("verset-address", '""'), ("source", SOURCES)]
             files[f"ordinary/psalms/complementary/psalm-{number}.md"] = front_matter(meta) + "\n\n" + verse_text(segs) + "\n"
+    season_files.build(sys.modules[__name__], ROOT, books, usfm_dir, texts_dir, log, files)
     return files, log
 
 

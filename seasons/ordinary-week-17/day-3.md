@@ -3,9 +3,11 @@ season-week: ordinary-week-17
 psalter-week: 1
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -37,3 +39,39 @@ It is called Catholic then because it extends over all the world, from one end o
 And it is rightly named (Ecclesia) because it calls forth and assembles together all men; according as the Lord says in Leviticus, And make an assembly for all the congregation at the door of the tabernacle of witness. And it is to be noted, that the word assemble, is used for the first time in the Scriptures here, at the time when the Lord puts Aaron into the High-priesthood. And in Deuteronomy also the Lord says to Moses, Assemble the people unto Me, and let them hear My words, that they may learn to fear Me. And he again mentions the name of the Church, when he says concerning the Tables, And on them were written all the words which the Lord spake with you in the mount out of the midst of the fire in the day of the Assembly; as if he had said more plainly, in the day in which ye were called and gathered together by God. The Psalmist also says, I will give thanks unto Thee, O Lord, in the great Congregation; I will praise Thee among much people.
 
 Of old the Psalmist sang, Bless ye God in the congregations, even the Lord, (ye that are) from the fountains of Israel. But after the Jews for the plots which they made against the Saviour were cast away from His grace, the Saviour built out of the Gentiles a second Holy Church, the Church of us Christians, concerning which he said to Peter, And upon this rock I will build My Church, and the gates of hell shall not prevail against it. And David prophesying of both these, said plainly of the first which was rejected, I have hated the Congregation of evil doers; but of the second which is built up he says in the same Psalm, Lord, I have loved the beauty of Thine house; and immediately afterwards, In the Congregations will I bless thee, O Lord. For now that the one Church in Judæa is cast off, the Churches of Christ are increased over all the world; and of them it is said in the Psalms, Sing unto the Lord a new song, His praise in the Congregation of Saints. Agreeably to which the prophet also said to the Jews, I have no pleasure in you, saith the Lord Almighty; and immediately afterwards, For from the rising of the sun even unto the going down of the same, My name is glorified among the Gentiles. Concerning this Holy Catholic Church Paul writes to Timothy, That thou mayest know how thou oughtest to behave thyself in the House of God, which is the Church of the Living God, the pillar and ground of the truth.
+
+## big_reading_1.responsory
+{R.} Show me your ways, LORD. {*} Teach me your paths.\
+{V.} Guide me in your truth, and teach me {*} Teach me your paths.
+
+## big_reading_2.responsory
+{R.} I will bless the LORD at all times. {*} His praise will always be in my mouth.\
+{V.} Oh magnify the LORD with me {*} His praise will always be in my mouth.
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

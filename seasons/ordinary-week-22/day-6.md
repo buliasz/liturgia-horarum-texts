@@ -3,9 +3,11 @@ season-week: ordinary-week-22
 psalter-week: 2
 weekday: 6
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -89,3 +91,39 @@ From a sermon on the Beatitudes by Saint Leo the Great, pope
 After the assertion of this most happy humility, the Lord hath added, saying, “Blessed are they which mourn, for they shall be comforted.” This mourning, beloved, to which eternal comforting is promised, is not the same as the affliction of this world: nor do those laments which are poured out in the sorrowings of the whole human race make any one blessed. The reason for holy groanings, the cause of blessed tears, is very different. Religious grief mourns sin either that of others’ or one’s own: nor does it mourn for that which is wrought by God’s justice, but it laments over that which is committed by man’s iniquity, where he that does wrong is more to be deplored than he who suffers it, because the unjust man’s wrongdoing plunges him into punishment, but the just man’s endurance leads him on to glory.
 
 Next the Lord says: “blessed are the meek, for they shall possess the earth by inheritance.” To the meek and gentle, to the humble and modest, and to those who are prepared to endure all injuries, the earth is promised for their possession. And this is not to be reckoned a small or cheap inheritance, as if it were distinct from our heavenly dwelling, since it is no other than these who are understood to enter the kingdom of heaven. The earth, then, which is promised to the meek, and is to be given to the gentle in possession, is the flesh of the saints, which in reward for their humility will be changed in a happy resurrection, and clothed with the glory of immortality, in nothing now to act contrary to the spirit, and to be in complete unity and agreement with the will of the soul. For then the outer man will be the peaceful and unblemished possession of the inner man: then the mind, engrossed in beholding God, will be hampered by no obstacles of human weakness nor will it any more have to be said “The body which is corrupted, weigheth upon the soul, and its earthly house presseth down the sense which thinketh many things:” for the earth will not struggle against its tenant, and will not venture on any insubordination against the rule of its governor. For the meek shall possess it in perpetual peace, and nothing shall be taken from their rights, “when this corruptible shall have put on incorruption, and this mortal shall have put on immortality:” that their danger may turn into reward, and what was a burden become an honour.
+
+## big_reading_1.responsory
+{R.} Happy is he who has the God of Jacob for his help, {*} whose hope is in the LORD, his God.\
+{V.} Who made heaven and earth {*} whose hope is in the LORD, his God.
+
+## big_reading_2.responsory
+{R.} The LORD is my rock, my fortress, and my deliverer; {*} my God, my rock, in whom I take refuge.\
+{V.} My shield, and the horn of my salvation, my high tower {*} my God, my rock, in whom I take refuge.
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

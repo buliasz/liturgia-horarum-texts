@@ -3,9 +3,11 @@ season-week: ordinary-week-1
 psalter-week: 1
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -88,3 +90,39 @@ Who then is this, save the Father of Christ, most holy and above all created exi
 Seeing then all created nature, as far as its own laws were concerned, to be fleeting and subject to dissolution, lest it should come to this and lest the Universe should be broken up again into nothingness, for this cause He made all things by His own eternal Word, and gave substantive existence to Creation, and moreover did not leave it to be tossed in a tempest in the course of its own nature, lest it should run the risk of once more dropping out of existence; but, because He is good He guides and settles the whole Creation by His own Word, Who is Himself also God, that by the governance and providence and ordering action of the Word, Creation may have light, and be enabled to abide alway securely. For it partakes of the Word Who derives true existence from the Father, and is helped by Him so as to exist, lest that should come to it which would have come but for the maintenance of it by the Word,—namely, dissolution,—“for He is the Image of the invisible God, the first-born of all Creation, for through Him and in Him all things consist, things visible and things invisible, and He is the Head of the Church,” as the ministers of truth teach in their holy writings.
 
 The holy Word of the Father, then, almighty and all-perfect, uniting with the universe and having everywhere unfolded His own powers, and having illumined all, both things seen and things invisible, holds them together and binds them to Himself, having left nothing void of His own power, but on the contrary quickening and sustaining all things everywhere, each severally and all collectively.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

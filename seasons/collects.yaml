@@ -1,0 +1,683 @@
+# Prayers (collects) and antiphons of the seasons, translated from the Latin for this repository
+# (CC BY-SA 4.0; sources.yaml: translations-from-the-latin). The Latin is that of the Roman Missal and
+# the Roman Breviary before 1962 (public domain), as transcribed by the Divinum Officium project; `latin`
+# names its file there (missa/Latin/…, horas/Latin/…). The translations are made directly from the Latin;
+# they do not copy or adapt any official translation.
+#
+# As in the older Roman breviary, the collect of the Sunday is said on the weekdays of its week; the
+# prayer is the same at every hour. `ending` adds the conclusion of `endings`.
+
+endings:
+  per-dominum: "Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen."
+  per-eumdem: "Through the same Jesus Christ, your Son, our Lord, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen."
+  qui-tecum: "Who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen."
+  qui-vivis: "Who live and reign with God the Father in the unity of the Holy Spirit, God, for ever and ever. Amen."
+
+collects:
+  advent-1:
+    latin: missa/Latin/Tempora/Adv1-0.txt
+    text: "Stir up your power, O Lord, we pray, and come, that by your protection we may be rescued from the dangers that threaten us because of our sins, and by your deliverance be saved."
+    ending: qui-vivis
+  advent-2:
+    latin: missa/Latin/Tempora/Adv2-0.txt
+    text: "Stir up our hearts, O Lord, to prepare the ways of your only-begotten Son, that through his coming we may be found worthy to serve you with purified minds."
+    ending: qui-tecum
+  advent-3:
+    latin: missa/Latin/Tempora/Adv3-0.txt
+    text: "Incline your ear to our prayers, O Lord, we pray, and enlighten the darkness of our minds by the grace of your visitation."
+    ending: qui-vivis
+  advent-3-wednesday:
+    latin: missa/Latin/Tempora/Adv3-3.txt
+    text: "Grant, we pray, almighty God, that the coming feast of our redemption may bring us help in this present life and bestow on us the rewards of everlasting happiness."
+    ending: per-dominum
+  advent-3-friday:
+    latin: missa/Latin/Tempora/Adv3-5.txt
+    text: "Stir up your power, O Lord, we pray, and come, that those who trust in your goodness may be swiftly set free from every adversity."
+    ending: qui-vivis
+  advent-3-saturday:
+    latin: missa/Latin/Tempora/Adv3-6.txt
+    text: "O God, who see that we are afflicted through our own wickedness, mercifully grant that we may be consoled by your visitation."
+    ending: qui-vivis
+  advent-4:
+    latin: missa/Latin/Tempora/Adv4-0.txt
+    text: "Stir up your power, O Lord, we pray, and come, and help us with your great might, that by the help of your grace the mercy of your forgiveness may hasten what our sins delay."
+    ending: qui-vivis
+  christmas-eve:
+    latin: missa/Latin/Sancti/12-24.txt
+    text: "O God, who gladden us year by year as we await our redemption, grant that we who joyfully welcome your only-begotten Son as our Redeemer may also behold him without fear when he comes as our Judge, our Lord Jesus Christ, your Son,"
+    ending: qui-tecum
+  christmas-night:
+    latin: missa/Latin/Sancti/12-25m1.txt
+    text: "O God, who made this most holy night shine with the brightness of the true light, grant, we pray, that we who have known the mysteries of his light on earth may also enjoy his happiness in heaven."
+    ending: qui-tecum
+  christmas-dawn:
+    latin: missa/Latin/Sancti/12-25m2.txt
+    text: "Grant us, we pray, almighty God, that we who are bathed in the new light of your Word made flesh may show forth in our deeds what by faith shines in our minds."
+    ending: per-eumdem
+  christmas-day:
+    latin: missa/Latin/Sancti/12-25m3.txt
+    text: "Grant, we pray, almighty God, that the new birth in the flesh of your only-begotten Son may set us free, whom the old slavery holds under the yoke of sin."
+    ending: per-eumdem
+  stephen:
+    latin: missa/Latin/Sancti/12-26.txt
+    text: "Grant us, O Lord, we pray, to imitate what we honour, that we may learn to love even our enemies; for we keep the heavenly birthday of him who knew how to pray even for his persecutors to our Lord Jesus Christ, your Son,"
+    ending: qui-tecum
+  john-apostle:
+    latin: missa/Latin/Sancti/12-27.txt
+    text: "In your kindness, O Lord, enlighten your Church, that, taught by the teaching of blessed John, your Apostle and Evangelist, she may come to the gifts that last for ever."
+    ending: per-dominum
+  holy-innocents:
+    latin: missa/Latin/Sancti/12-28.txt
+    text: "O God, whose praise the Innocent Martyrs proclaimed on this day not by speaking but by dying, put to death in us all the evil of our sins, that our life may proclaim also by its conduct the faith which our tongue professes."
+    ending: per-dominum
+  christmas-sunday:
+    latin: missa/Latin/Tempora/Nat1-0.txt
+    text: "Almighty, everlasting God, direct our actions according to your good pleasure, that in the name of your beloved Son we may be found worthy to abound in good works."
+    ending: qui-tecum
+  holy-family:
+    latin: missa/Latin/Tempora/Epi1-0.txt
+    text: "Lord Jesus Christ, who, being subject to Mary and Joseph, made home life holy with virtues beyond all telling, grant that with the help of them both we may be taught by the example of your Holy Family and come to share its company for ever."
+    ending: qui-vivis
+  mary-mother-of-god:
+    latin: missa/Latin/Sancti/01-01.txt
+    text: "O God, who by the fruitful virginity of blessed Mary gave to the human race the rewards of eternal salvation, grant, we pray, that we may know the help of her prayers for us, through whom we were found worthy to receive the author of life, our Lord Jesus Christ, your Son,"
+    ending: qui-tecum
+  holy-name:
+    latin: missa/Latin/Tempora/Nat2-0.txt
+    text: "O God, who appointed your only-begotten Son to be the Saviour of the human race and commanded that he be called Jesus, mercifully grant that we who honour his holy name on earth may also rejoice in the sight of him in heaven."
+    ending: per-eumdem
+  epiphany:
+    latin: missa/Latin/Sancti/01-06.txt
+    text: "O God, who on this day revealed your only-begotten Son to the nations by the guidance of a star, mercifully grant that we who already know you by faith may be led on to behold the beauty of your majesty."
+    ending: per-eumdem
+  after-epiphany:
+    latin: missa/Latin/Tempora/Epi1-0a.txt
+    text: "In your heavenly kindness, O Lord, we pray, receive the prayers of your people who call upon you, that they may see what they ought to do and have the strength to do what they have seen."
+    ending: per-dominum
+  baptism-of-the-lord:
+    latin: missa/Latin/Sancti/01-13.txt
+    text: "O God, whose only-begotten Son appeared in the substance of our flesh, grant, we pray, that we who have known him outwardly like ourselves may be found worthy to be renewed inwardly through him."
+    ending: qui-tecum
+  ash-wednesday:
+    latin: missa/Latin/Tempora/Quadp3-3.txt
+    text: "Grant, O Lord, to your faithful that they may begin the venerable solemnity of the fast with fitting devotion and carry it through with untroubled faithfulness."
+    ending: per-dominum
+  ash-thursday:
+    latin: missa/Latin/Tempora/Quadp3-4.txt
+    text: "O God, who are offended by sin and appeased by repentance, look with favour on the prayers of your people who entreat you, and turn away the scourges of your anger, which we deserve for our sins."
+    ending: per-dominum
+  ash-friday:
+    latin: missa/Latin/Tempora/Quadp3-5.txt
+    text: "Follow with your kindly favour, O Lord, we pray, the fast we have begun, that the observance we keep in the body we may also practise with sincere minds."
+    ending: per-dominum
+  ash-saturday:
+    latin: missa/Latin/Tempora/Quadp3-6.txt
+    text: "Be near to our supplications, O Lord, and grant that we may keep with devout service this solemn fast, which was wholesomely appointed for the healing of souls and bodies."
+    ending: per-dominum
+  lent-1:
+    latin: missa/Latin/Tempora/Quad1-0.txt
+    text: "O God, who purify your Church by the yearly observance of Lent, grant to your household that what it strives to obtain from you by abstaining it may carry out by good works."
+    ending: per-dominum
+  lent-1-monday:
+    latin: missa/Latin/Tempora/Quad1-1.txt
+    text: "Turn us, O God our Saviour, and, that the Lenten fast may profit us, instruct our minds with heavenly teaching."
+    ending: per-dominum
+  lent-1-tuesday:
+    latin: missa/Latin/Tempora/Quad1-2.txt
+    text: "Look upon your household, O Lord, and grant that our mind, which chastens itself by mortifying the flesh, may shine before you with longing for you."
+    ending: per-dominum
+  lent-1-wednesday:
+    latin: missa/Latin/Tempora/Quad1-3.txt
+    text: "Mercifully hear our prayers, O Lord, we pray, and stretch out the right hand of your majesty against all that opposes us."
+    ending: per-dominum
+  lent-1-thursday:
+    latin: missa/Latin/Tempora/Quad1-4.txt
+    text: "Look kindly, O Lord, we pray, on the devotion of your people, that those who are chastened in body by abstinence may be refreshed in mind by the fruit of good works."
+    ending: per-dominum
+  lent-1-friday:
+    latin: missa/Latin/Tempora/Quad1-5.txt
+    text: "Be merciful to your people, O Lord, and in your pity refresh with your kindly help those whom you make devoted to you."
+    ending: per-dominum
+  lent-1-saturday:
+    latin: missa/Latin/Tempora/Quad1-6.txt
+    text: "Look with favour on your people, O Lord, we pray, and in your mercy turn away from them the scourges of your anger."
+    ending: per-dominum
+  lent-2:
+    latin: missa/Latin/Tempora/Quad2-0.txt
+    text: "O God, who see that we are without any strength of our own, guard us within and without, that we may be defended in body from all adversity and cleansed in mind from evil thoughts."
+    ending: per-dominum
+  lent-2-monday:
+    latin: missa/Latin/Tempora/Quad2-1.txt
+    text: "Grant, we pray, almighty God, that your household, which afflicts the flesh by abstaining from food, may by following justice fast from sin."
+    ending: per-dominum
+  lent-2-tuesday:
+    latin: missa/Latin/Tempora/Quad2-2.txt
+    text: "Perfect in us in your kindness, O Lord, we pray, the help of this holy observance, that what we have learned from you that we must do we may accomplish by your working."
+    ending: per-dominum
+  lent-2-wednesday:
+    latin: missa/Latin/Tempora/Quad2-3.txt
+    text: "Look with favour on your people, O Lord, we pray, and grant that those whom you bid abstain from the food of the flesh may also cease from harmful vices."
+    ending: per-dominum
+  lent-2-thursday:
+    latin: missa/Latin/Tempora/Quad2-4.txt
+    text: "Grant us, O Lord, we pray, the help of your grace, that, giving ourselves as we ought to fasting and prayer, we may be set free from the enemies of mind and body."
+    ending: per-dominum
+  lent-2-friday:
+    latin: missa/Latin/Tempora/Quad2-5.txt
+    text: "Grant, we pray, almighty God, that, cleansed by this holy fast, we may come with sincere minds to the holy feast that draws near."
+    ending: per-dominum
+  lent-2-saturday:
+    latin: missa/Latin/Tempora/Quad2-6.txt
+    text: "Grant, O Lord, we pray, a saving fruit to our fasts, that the chastening of the flesh which we have taken upon us may pass into the strengthening of our souls."
+    ending: per-dominum
+  lent-3:
+    latin: missa/Latin/Tempora/Quad3-0.txt
+    text: "Look, we pray, almighty God, upon the desires of the lowly, and stretch out the right hand of your majesty to defend us."
+    ending: per-dominum
+  lent-3-monday:
+    latin: missa/Latin/Tempora/Quad3-1.txt
+    text: "Pour your grace into our hearts in your kindness, O Lord, we pray, that, as we abstain from the food of the flesh, so we may also hold back our senses from harmful excess."
+    ending: per-dominum
+  lent-3-tuesday:
+    latin: missa/Latin/Tempora/Quad3-2.txt
+    text: "Hear us, almighty and merciful God, and in your kindness grant us the gifts of saving self-control."
+    ending: per-dominum
+  lent-3-wednesday:
+    latin: missa/Latin/Tempora/Quad3-3.txt
+    text: "Grant us, O Lord, we pray, that, taught by saving fasts and abstaining also from harmful vices, we may the more easily obtain your forgiveness."
+    ending: per-dominum
+  lent-3-friday:
+    latin: missa/Latin/Tempora/Quad3-5.txt
+    text: "Follow our fasts with your kindly favour, O Lord, we pray, that, as we abstain from food in the body, so we may fast from vices in the mind."
+    ending: per-dominum
+  lent-4:
+    latin: missa/Latin/Tempora/Quad4-0.txt
+    text: "Grant, we pray, almighty God, that we who are justly afflicted for our deeds may breathe again through the consolation of your grace."
+    ending: per-dominum
+  lent-4-monday:
+    latin: missa/Latin/Tempora/Quad4-1.txt
+    text: "Grant, we pray, almighty God, that, keeping these holy observances with yearly devotion, we may please you both in body and in mind."
+    ending: per-dominum
+  lent-4-tuesday:
+    latin: missa/Latin/Tempora/Quad4-2.txt
+    text: "May the fasts of this holy observance, O Lord, we pray, bring us growth in holy living and the constant help of your mercy."
+    ending: per-dominum
+  lent-4-wednesday:
+    latin: missa/Latin/Tempora/Quad4-3.txt
+    text: "O God, who give to the just the reward of their merits and to sinners pardon through fasting, have mercy on those who entreat you, that the confession of our guilt may obtain the forgiveness of our sins."
+    ending: per-dominum
+  lent-4-thursday:
+    latin: missa/Latin/Tempora/Quad4-4.txt
+    text: "Grant, we pray, almighty God, that those whom the fasts they have vowed chasten may be gladdened also by holy devotion, so that, with earthly affections subdued, we may the more easily lay hold of heavenly things."
+    ending: per-dominum
+  lent-4-friday:
+    latin: missa/Latin/Tempora/Quad4-5.txt
+    text: "O God, who renew the world by sacraments beyond all telling, grant, we pray, that your Church may advance by your eternal ordinances and not be left without help in the things of time."
+    ending: per-dominum
+  lent-4-saturday:
+    latin: missa/Latin/Tempora/Quad4-6.txt
+    text: "Through your grace, O Lord, we pray, may the devotion of our hearts bear fruit; for the fasts we have undertaken will profit us only if they are pleasing to your goodness."
+    ending: per-dominum
+  lent-5:
+    latin: missa/Latin/Tempora/Quad5-0.txt
+    text: "Look mercifully, we pray, almighty God, on your household, that by your bounty it may be governed in body and by your keeping be guarded in mind."
+    ending: per-dominum
+  lent-5-monday:
+    latin: missa/Latin/Tempora/Quad5-1.txt
+    text: "Sanctify our fasts, O Lord, we pray, and in your mercy grant us the pardon of all our sins."
+    ending: per-dominum
+  lent-5-tuesday:
+    latin: missa/Latin/Tempora/Quad5-2.txt
+    text: "May our fasts be acceptable to you, O Lord, we pray, that by atoning for our sins they may make us worthy of your grace and lead us to the remedies that last for ever."
+    ending: per-dominum
+  lent-5-wednesday:
+    latin: missa/Latin/Tempora/Quad5-3.txt
+    text: "O God, who have hallowed this fast, in your mercy enlighten the hearts of your faithful, and to those to whom you give a love of devotion lend a kind and gracious ear when they pray."
+    ending: per-dominum
+  lent-5-thursday:
+    latin: missa/Latin/Tempora/Quad5-4.txt
+    text: "Grant, we pray, almighty God, that the dignity of human nature, wounded by excess, may be restored by the earnest practice of healing restraint."
+    ending: per-dominum
+  lent-5-saturday:
+    latin: missa/Latin/Tempora/Quad5-6.txt
+    text: "May the people dedicated to you, O Lord, we pray, grow in the love of holy devotion, that, taught by sacred rites, they may be enriched with greater gifts as they become more pleasing to your majesty."
+    ending: per-dominum
+  palm-sunday:
+    latin: missa/Latin/Tempora/Quad6-0.txt
+    text: "Almighty, everlasting God, who willed that our Saviour should take flesh and undergo the cross, to give the human race an example of humility to follow, mercifully grant that we may be found worthy both to learn the lessons of his patience and to share in his resurrection."
+    ending: per-eumdem
+  holy-monday:
+    latin: missa/Latin/Tempora/Quad6-1.txt
+    text: "Grant, we pray, almighty God, that we who fail through our weakness amid so many adversities may breathe again through the passion of your only-begotten Son,"
+    ending: qui-tecum
+  holy-tuesday:
+    latin: missa/Latin/Tempora/Quad6-2.txt
+    text: "Almighty, everlasting God, grant us so to celebrate the mysteries of the Lord’s passion that we may be found worthy to receive pardon."
+    ending: per-eumdem
+  holy-wednesday:
+    latin: missa/Latin/Tempora/Quad6-3.txt
+    text: "Grant, we pray, almighty God, that we who are ceaselessly afflicted for our excesses may be set free through the passion of your only-begotten Son,"
+    ending: qui-tecum
+  holy-thursday:
+    latin: missa/Latin/Tempora/Quad6-4.txt
+    text: "O God, from whom Judas received the punishment of his guilt and the thief the reward of his confession, grant us the fruit of your mercy, that, as our Lord Jesus Christ in his passion gave to each of them the wages they had earned, so he may take from us the error of our old life and bestow on us the grace of his resurrection,"
+    ending: qui-tecum
+  paschal-triduum:
+    latin: horas/Latin/Tempora/Quad6-4.txt [Oratio Matutinum]
+    text: "Look, we pray, O Lord, upon this your household, for which our Lord Jesus Christ did not hesitate to be handed over into the hands of the wicked and to undergo the torment of the cross,"
+    ending: qui-tecum
+  easter-day:
+    latin: missa/Latin/Tempora/Pasc0-0.txt
+    text: "O God, who on this day through your only-begotten Son overcame death and opened to us the gate of eternity, as you go before our prayers with your inspiration, so also follow them with your help."
+    ending: per-eumdem
+  easter-monday:
+    latin: missa/Latin/Tempora/Pasc0-1.txt
+    text: "O God, who in the paschal solemnity have given remedies to the world, follow your people, we pray, with your heavenly gift, that they may be found worthy to attain perfect freedom and may advance to eternal life."
+    ending: per-dominum
+  easter-tuesday:
+    latin: missa/Latin/Tempora/Pasc0-2.txt
+    text: "O God, who ever increase your Church with new offspring, grant to your servants that they may hold fast in their lives to the sacrament they have received in faith."
+    ending: per-dominum
+  easter-wednesday:
+    latin: missa/Latin/Tempora/Pasc0-3.txt
+    text: "O God, who gladden us by the yearly solemnity of the Lord’s resurrection, mercifully grant that through the feasts we keep in time we may be found worthy to come to eternal joys."
+    ending: per-eumdem
+  easter-thursday:
+    latin: missa/Latin/Tempora/Pasc0-4.txt
+    text: "O God, who have gathered the diversity of the nations in the confession of your name, grant that those who are reborn in the font of baptism may be one in the faith of their minds and in the devotion of their deeds."
+    ending: per-dominum
+  easter-friday:
+    latin: missa/Latin/Tempora/Pasc0-5.txt
+    text: "Almighty, everlasting God, who have given the paschal sacrament as the covenant of human reconciliation, grant to our minds that what we celebrate in our profession we may imitate in our deeds."
+    ending: per-dominum
+  easter-saturday:
+    latin: missa/Latin/Tempora/Pasc0-6.txt
+    text: "Grant, we pray, almighty God, that we who have kept with reverence the paschal feasts may be found worthy through them to attain to eternal joys."
+    ending: per-dominum
+  easter-2:
+    latin: missa/Latin/Tempora/Pasc1-0.txt
+    text: "Grant, we pray, almighty God, that we who have completed the paschal feasts may, by your bounty, hold fast to them in our conduct and our life."
+    ending: per-dominum
+  easter-3:
+    latin: missa/Latin/Tempora/Pasc2-0.txt
+    text: "O God, who by the humility of your Son raised up a fallen world, grant to your faithful lasting gladness, that those whom you have snatched from the perils of everlasting death you may cause to enjoy eternal joys."
+    ending: per-eumdem
+  easter-4:
+    latin: missa/Latin/Tempora/Pasc3-0.txt
+    text: "O God, who show the light of your truth to those who go astray, that they may return to the way of justice, grant to all who are counted as Christians to reject whatever is contrary to that name and to follow what befits it."
+    ending: per-dominum
+  easter-5:
+    latin: missa/Latin/Tempora/Pasc4-0.txt
+    text: "O God, who make the minds of the faithful to be of one will, grant to your peoples to love what you command and to desire what you promise, that amid the changes of the world our hearts may be fixed where true joys are found."
+    ending: per-dominum
+  easter-6:
+    latin: missa/Latin/Tempora/Pasc5-0.txt
+    text: "O God, from whom all good things come, grant to those who call upon you that by your inspiration we may think what is right and by your guidance carry it out."
+    ending: per-dominum
+  ascension:
+    latin: missa/Latin/Tempora/Pasc5-4.txt
+    text: "Grant, we pray, almighty God, that we who believe that on this day your only-begotten Son, our Redeemer, ascended into heaven may ourselves also dwell in mind among heavenly things."
+    ending: per-eumdem
+  easter-7:
+    latin: missa/Latin/Tempora/Pasc6-0.txt
+    text: "Almighty, everlasting God, make us always to have a will devoted to you and to serve your majesty with a sincere heart."
+    ending: per-dominum
+  pentecost:
+    latin: missa/Latin/Tempora/Pasc7-0.txt
+    text: "O God, who on this day taught the hearts of the faithful by the light of the Holy Spirit, grant us in the same Spirit to relish what is right and ever to rejoice in his consolation."
+    ending: per-dominum
+  trinity:
+    latin: missa/Latin/Tempora/Pent01-0.txt
+    text: "Almighty, everlasting God, who have given to your servants, in the confession of the true faith, to acknowledge the glory of the eternal Trinity and to adore the Unity in the power of its majesty, grant, we pray, that by steadfastness in this same faith we may ever be defended from all adversity."
+    ending: per-dominum
+  corpus-christi:
+    latin: missa/Latin/Tempora/Pent01-4.txt
+    text: "O God, who in a wonderful sacrament have left us the memorial of your passion, grant, we pray, that we may so revere the sacred mysteries of your Body and Blood as always to know within us the fruit of your redemption."
+    ending: qui-vivis
+  sacred-heart:
+    latin: missa/Latin/Tempora/Pent02-5.txt
+    text: "O God, who in the Heart of your Son, wounded by our sins, mercifully deign to bestow on us the boundless treasures of your love, grant, we pray, that, as we render him the devout homage of our love, we may also offer him the service of a worthy reparation."
+    ending: per-eumdem
+  ordinary-2:
+    latin: missa/Latin/Tempora/Epi2-0.txt
+    text: "Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of your people and grant your peace in our times."
+    ending: per-dominum
+  ordinary-3:
+    latin: missa/Latin/Tempora/Epi3-0.txt
+    text: "Almighty, everlasting God, look with mercy on our weakness, and stretch out the right hand of your majesty to protect us."
+    ending: per-dominum
+  ordinary-4:
+    latin: missa/Latin/Tempora/Epi4-0.txt
+    text: "O God, who know that, set as we are amid so many dangers, we cannot stand by reason of our human frailty, grant us health of mind and body, that with your help we may overcome what we suffer for our sins."
+    ending: per-dominum
+  ordinary-5:
+    latin: missa/Latin/Tempora/Epi5-0.txt
+    text: "Keep your household, O Lord, we pray, in your unfailing kindness, that, leaning only on the hope of heavenly grace, it may always be defended by your protection."
+    ending: per-dominum
+  ordinary-6:
+    latin: missa/Latin/Tempora/Epi6-0.txt
+    text: "Grant, we pray, almighty God, that, always pondering what is reasonable, we may carry out in word and deed the things that are pleasing to you."
+    ending: per-dominum
+  ordinary-7:
+    latin: missa/Latin/Tempora/Quadp1-0.txt
+    text: "Mercifully hear the prayers of your people, O Lord, we pray, that we who are justly afflicted for our sins may be mercifully set free for the glory of your name."
+    ending: per-dominum
+  ordinary-8:
+    latin: missa/Latin/Tempora/Quadp2-0.txt
+    text: "O God, who see that we put no trust in anything we do, mercifully grant that we may be defended against all adversity by the protection of the Teacher of the nations."
+    ending: per-dominum
+  ordinary-9:
+    latin: missa/Latin/Tempora/Quadp3-0.txt
+    text: "Mercifully hear our prayers, O Lord, we pray, and, setting us free from the bonds of sin, guard us from all adversity."
+    ending: per-dominum
+  ordinary-10:
+    latin: missa/Latin/Tempora/Pent01-0a.txt
+    text: "O God, the strength of those who hope in you, mercifully hear our prayers, and, since without you mortal weakness can do nothing, grant us the help of your grace, that in keeping your commandments we may please you in will and in deed."
+    ending: per-dominum
+  ordinary-11:
+    latin: missa/Latin/Tempora/Pent02-0.txt
+    text: "Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love."
+    ending: per-dominum
+  ordinary-12:
+    latin: missa/Latin/Tempora/Pent03-0r.txt
+    text: "O God, protector of those who hope in you, without whom nothing is strong, nothing holy, multiply your mercy upon us, that, with you as our ruler and guide, we may so pass through the good things of time as not to lose those of eternity."
+    ending: per-dominum
+  ordinary-13:
+    latin: missa/Latin/Tempora/Pent04-0.txt
+    text: "Grant us, O Lord, we pray, that the course of the world may be peacefully ordered for us by your governance, and that your Church may rejoice in untroubled devotion."
+    ending: per-dominum
+  ordinary-14:
+    latin: missa/Latin/Tempora/Pent05-0.txt
+    text: "O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire."
+    ending: per-dominum
+  ordinary-15:
+    latin: missa/Latin/Tempora/Pent06-0.txt
+    text: "God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished."
+    ending: per-dominum
+  ordinary-16:
+    latin: missa/Latin/Tempora/Pent07-0.txt
+    text: "O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good."
+    ending: per-dominum
+  ordinary-17:
+    latin: missa/Latin/Tempora/Pent08-0.txt
+    text: "Bestow on us, we pray, O Lord, the spirit to think and to do always what is right, that we who cannot exist without you may be able to live according to you."
+    ending: per-dominum
+  ordinary-18:
+    latin: missa/Latin/Tempora/Pent09-0.txt
+    text: "Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you."
+    ending: per-dominum
+  ordinary-19:
+    latin: missa/Latin/Tempora/Pent10-0.txt
+    text: "O God, who show your almighty power above all by sparing and by having mercy, multiply your mercy upon us, that, as we run towards your promises, you may make us sharers in the good things of heaven."
+    ending: per-dominum
+  ordinary-20:
+    latin: missa/Latin/Tempora/Pent11-0.txt
+    text: "Almighty, everlasting God, who in the abundance of your kindness go beyond the merits and the desires of those who pray to you, pour out your mercy upon us, that you may forgive what our conscience fears and add what our prayer does not dare to ask."
+    ending: per-dominum
+  ordinary-21:
+    latin: missa/Latin/Tempora/Pent12-0.txt
+    text: "Almighty and merciful God, by whose gift your faithful serve you worthily and in a manner deserving of praise, grant, we pray, that we may run without stumbling towards your promises."
+    ending: per-dominum
+  ordinary-22:
+    latin: missa/Latin/Tempora/Pent13-0.txt
+    text: "Almighty, everlasting God, give us an increase of faith, hope and charity, and, that we may be found worthy to obtain what you promise, make us love what you command."
+    ending: per-dominum
+  ordinary-23:
+    latin: missa/Latin/Tempora/Pent14-0.txt
+    text: "Guard your Church, O Lord, we pray, with your unceasing mercy, and, since without you our mortal nature falls, may it always be drawn by your help from what is harmful and directed to what brings salvation."
+    ending: per-dominum
+  ordinary-24:
+    latin: missa/Latin/Tempora/Pent15-0.txt
+    text: "May your unceasing compassion, O Lord, cleanse and defend your Church, and, since without you she cannot remain safe, may she always be governed by your gift."
+    ending: per-dominum
+  ordinary-25:
+    latin: missa/Latin/Tempora/Pent16-0.txt
+    text: "May your grace, O Lord, we pray, always go before us and follow us, and make us ever intent on good works."
+    ending: per-dominum
+  ordinary-26:
+    latin: missa/Latin/Tempora/Pent17-0.txt
+    text: "Grant to your people, O Lord, we pray, to shun the defilements of the devil and to follow you, the only God, with a pure mind."
+    ending: per-dominum
+  ordinary-27:
+    latin: missa/Latin/Tempora/Pent18-0.txt
+    text: "May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you."
+    ending: per-dominum
+  ordinary-28:
+    latin: missa/Latin/Tempora/Pent19-0.txt
+    text: "Almighty and merciful God, in your kindness keep from us all that opposes us, that, made free alike in mind and body, we may carry out with free hearts the things that are yours."
+    ending: per-dominum
+  ordinary-29:
+    latin: missa/Latin/Tempora/Pent20-0.txt
+    text: "In your mercy, O Lord, we pray, grant to your faithful pardon and peace, that they may be cleansed from all their offences and serve you with untroubled minds."
+    ending: per-dominum
+  ordinary-30:
+    latin: missa/Latin/Tempora/Pent21-0.txt
+    text: "Keep your household, O Lord, we pray, in your unfailing kindness, that under your protection it may be free from all adversity and devoted to your name in good works."
+    ending: per-dominum
+  ordinary-31:
+    latin: missa/Latin/Tempora/Pent22-0.txt
+    text: "O God, our refuge and our strength, who are yourself the author of devotion, be near to the devout prayers of your Church, and grant that what we ask in faith we may effectively obtain."
+    ending: per-dominum
+  ordinary-32:
+    latin: missa/Latin/Tempora/Pent23-0.txt
+    text: "Absolve, we pray, O Lord, the offences of your peoples, that in your goodness we may be set free from the bonds of sin that we have contracted through our frailty."
+    ending: per-dominum
+  ordinary-33:
+    latin: missa/Latin/Tempora/Pent24-0.txt
+    text: "Stir up, we pray, O Lord, the wills of your faithful, that, more eagerly seeking the fruit of your divine work, they may receive more abundantly the healing gifts of your kindness."
+    ending: per-dominum
+  christ-the-king:
+    latin: missa/Latin/Sancti/10-DU.txt
+    text: "Almighty, everlasting God, who willed to restore all things in your beloved Son, the King of the universe, mercifully grant that all the families of the nations, torn apart by the wound of sin, may be brought under his most gentle rule,"
+    ending: qui-tecum
+
+  # The Common of Saints: {name} is the name of the saint (or saints) of the day.
+  common-martyr:
+    latin: "horas/Latin/Commune/C2a.txt [Oratio]"
+    text: "Grant, we pray, almighty God, that we who keep the heavenly birthday of {name} may be strengthened in the love of your name through the intercession of your Martyr."
+    ending: per-dominum
+  common-martyrs:
+    latin: "horas/Latin/Commune/C3a.txt [Oratio]"
+    text: "O God, who grant us to keep the heavenly birthday of your holy Martyrs, {name}, grant us to rejoice in their company in everlasting blessedness."
+    ending: per-dominum
+  common-martyr-bishop:
+    latin: "horas/Latin/Commune/C2.txt [Oratio]"
+    text: "Look upon our weakness, almighty God, and, since the weight of our own deeds bears us down, let the glorious intercession of {name}, your Martyr and Bishop, protect us."
+    ending: per-dominum
+  common-pope:
+    latin: "horas/Latin/Commune/C4b.txt [Oratio]"
+    text: "Look with favour on your flock, eternal Shepherd, and keep it in your constant protection through {name}, whom you made shepherd of the whole Church."
+    ending: per-dominum
+  common-bishop:
+    latin: "horas/Latin/Commune/C4.txt [Oratio]"
+    text: "Grant, we pray, almighty God, that the venerable feast of {name}, your Confessor and Bishop, may increase in us both devotion and salvation."
+    ending: per-dominum
+  common-doctor:
+    latin: "horas/Latin/Commune/C4a.txt [Oratio]"
+    text: "O God, who gave {name} to your people as a minister of eternal salvation, grant, we pray, that we may be worthy to have as an intercessor in heaven the one we had on earth as a teacher of life."
+    ending: per-dominum
+  common-confessor:
+    latin: "horas/Latin/Commune/C5.txt [Oratio]"
+    text: "O God, who gladden us by the yearly feast of {name}, your Confessor, mercifully grant that we may also imitate the deeds of the one whose heavenly birthday we keep."
+    ending: per-dominum
+  common-abbot:
+    latin: "horas/Latin/Commune/C5b.txt [Oratio]"
+    text: "May the intercession of {name}, the Abbot, commend us to you, O Lord, we pray, that what we cannot obtain by our own merits we may gain through that patronage."
+    ending: per-dominum
+  common-saints:
+    latin: "horas/Latin/Commune/C2a.txt [Oratio altera]"
+    text: "Grant, we pray, almighty God, that we who keep the feast of your Saints, {name}, may be helped before you by their prayers."
+    ending: per-dominum
+  common-virgin:
+    latin: "horas/Latin/Commune/C7a.txt [Oratio]"
+    text: "Hear us, O God our Saviour, that, as we rejoice in the feast of {name}, so we may be taught the love of a devout heart."
+    ending: per-dominum
+  common-bvm:
+    latin: "horas/Latin/Commune/C11.txt [Oratio]"
+    text: "Grant, we pray, O Lord God, that we your servants may enjoy lasting health of mind and body, and, by the glorious intercession of Blessed Mary ever Virgin, be set free from present sorrow and come to the enjoyment of everlasting gladness."
+    ending: per-dominum
+  common-dedication:
+    latin: "horas/Latin/Commune/C8.txt [Oratio in 2 loco]"
+    text: "O God, who invisibly contain all things, and yet for the salvation of mankind visibly show the signs of your power, make this temple bright with the power of your indwelling, and grant that all who gather here to pray, from whatever trouble they cry to you, may obtain the blessings of your consolation."
+    ending: per-dominum
+  # The Proper of Saints.
+  conversion-of-paul:
+    latin: "missa/Latin/Sancti/01-25.txt [Oratio Pauli]"
+    text: "O God, who taught the whole world by the preaching of blessed Paul the Apostle, grant, we pray, that we who today keep his Conversion may come to you by following his example."
+    ending: per-dominum
+  presentation-of-the-lord:
+    latin: missa/Latin/Sancti/02-02.txt
+    text: "Almighty, everlasting God, we humbly entreat your majesty that, as your only-begotten Son was this day presented in the temple in the substance of our flesh, so you may grant us to be presented to you with purified minds."
+    ending: per-eumdem
+  chair-of-peter:
+    latin: "missa/Latin/Sancti/02-22.txt [Oratio Petri]"
+    text: "O God, who, giving to blessed Peter your Apostle the keys of the kingdom of heaven, bestowed on him the power of binding and loosing, grant that by the help of his intercession we may be set free from the bonds of our sins."
+    ending: qui-vivis
+  matthias:
+    latin: missa/Latin/Sancti/02-24.txt
+    text: "O God, who joined blessed Matthias to the company of your Apostles, grant, we pray, that through his intercession we may always feel the tender mercy of your love toward us."
+    ending: per-dominum
+  joseph:
+    latin: missa/Latin/Sancti/03-19.txt
+    text: "May we be helped, O Lord, we pray, by the merits of the Spouse of your most holy Mother, that what our own strength cannot obtain may be given us by his intercession."
+    ending: qui-vivis
+  annunciation:
+    latin: missa/Latin/Sancti/03-25.txt
+    text: "O God, who willed that your Word should take flesh, at the message of an Angel, in the womb of the Blessed Virgin Mary, grant to us who pray to you that we, who believe her to be truly the Mother of God, may be helped by her intercession with you."
+    ending: per-eumdem
+  mark:
+    latin: missa/Latin/Sancti/04-25.txt
+    text: "O God, who raised up blessed Mark your Evangelist by the grace of preaching the Gospel, grant, we pray, that we may always profit by his teaching and be defended by his prayer."
+    ending: per-dominum
+  philip-and-james:
+    latin: missa/Latin/Sancti/05-01.txt
+    text: "O God, who gladden us by the yearly feast of your Apostles Philip and James, grant, we pray, that we may be taught by the example of those in whose merits we rejoice."
+    ending: per-dominum
+  barnabas:
+    latin: missa/Latin/Sancti/06-11.txt
+    text: "O God, who gladden us by the merits and intercession of your blessed Apostle Barnabas, mercifully grant that we who ask your benefits through him may obtain them by the gift of your grace."
+    ending: per-dominum
+  birth-of-john-the-baptist:
+    latin: missa/Latin/Sancti/06-24.txt
+    text: "O God, who have made this day honourable for us by the birth of blessed John, give your peoples the grace of spiritual joys, and direct the minds of all the faithful into the way of eternal salvation."
+    ending: per-dominum
+  peter-and-paul:
+    latin: missa/Latin/Sancti/06-29.txt
+    text: "O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, grant to your Church to follow in all things the teaching of those through whom she received the beginning of her faith."
+    ending: per-dominum
+  visitation:
+    latin: missa/Latin/Sancti/07-02.txt
+    text: "Bestow on your servants, O Lord, we pray, the gift of heavenly grace, that, for those to whom the Child-bearing of the Blessed Virgin was the beginning of salvation, the devout feast of her Visitation may bring an increase of peace."
+    ending: per-dominum
+  mary-magdalene:
+    latin: missa/Latin/Sancti/07-22.txt
+    text: "May we be helped, O Lord, we pray, by the prayers of blessed Mary Magdalene, at whose entreaty you raised from the dead her brother Lazarus, four days in the tomb."
+    ending: qui-vivis
+  james:
+    latin: missa/Latin/Sancti/07-25.txt
+    text: "Be, O Lord, the sanctifier and guardian of your people, that, defended by the protection of your Apostle James, they may please you in their manner of life and serve you with a quiet mind."
+    ending: per-dominum
+  transfiguration:
+    latin: missa/Latin/Sancti/08-06.txt
+    text: "O God, who in the glorious Transfiguration of your only-begotten Son confirmed the mysteries of faith by the witness of the fathers, and by the voice that came from the bright cloud wonderfully foreshowed our perfect adoption as your children, mercifully grant that you may make us co-heirs with the King of glory himself and sharers in his glory."
+    ending: per-eumdem
+  lawrence:
+    latin: missa/Latin/Sancti/08-10.txt
+    text: "Grant us, we pray, almighty God, to quench the flames of our vices, as you granted blessed Lawrence to overcome the fires of his torments."
+    ending: per-dominum
+  assumption:
+    latin: missa/Latin/Sancti/08-15.txt
+    text: "Almighty, everlasting God, who took up the Immaculate Virgin Mary, Mother of your Son, body and soul into heavenly glory, grant, we pray, that, always intent on the things above, we may be worthy to share in her glory."
+    ending: per-eumdem
+  bartholomew:
+    latin: missa/Latin/Sancti/08-24.txt
+    text: "Almighty, everlasting God, who have given us the holy and venerable joy of this day in the feast of your blessed Apostle Bartholomew, grant to your Church, we pray, both to love what he believed and to preach what he taught."
+    ending: per-dominum
+  passion-of-john-the-baptist:
+    latin: missa/Latin/Sancti/08-29.txt
+    text: "May the venerable feast of Saint John the Baptist, your Forerunner and Martyr, O Lord, we pray, bring us the effect of saving help."
+    ending: qui-vivis
+  nativity-of-mary:
+    latin: missa/Latin/Sancti/09-08.txt
+    text: "Bestow on your servants, O Lord, we pray, the gift of heavenly grace, that, for those to whom the Child-bearing of the Blessed Virgin was the beginning of salvation, the devout feast of her Nativity may bring an increase of peace."
+    ending: per-dominum
+  exaltation-of-the-cross:
+    latin: missa/Latin/Sancti/09-14.txt
+    text: "O God, who gladden us this day by the yearly feast of the Exaltation of the holy Cross, grant, we pray, that we who have known its mystery on earth may be worthy of the rewards of its redemption in heaven."
+    ending: per-eumdem
+  matthew:
+    latin: missa/Latin/Sancti/09-21.txt
+    text: "May we be helped, O Lord, by the prayers of your blessed Apostle and Evangelist Matthew, that what our own strength cannot obtain may be given us by his intercession."
+    ending: per-dominum
+  archangels:
+    latin: missa/Latin/Sancti/05-08.txt
+    text: "O God, who in a wonderful order dispose the ministries of Angels and of men, mercifully grant that our life on earth may be defended by those who always stand before you ministering in heaven."
+    ending: per-dominum
+  guardian-angels:
+    latin: missa/Latin/Sancti/10-02.txt
+    text: "O God, who in your unspeakable providence deign to send your holy Angels to guard us, grant to us who pray to you that we may always be defended by their protection and rejoice in their company for ever."
+    ending: per-dominum
+  luke:
+    latin: missa/Latin/Sancti/10-18.txt
+    text: "May your holy Evangelist Luke intercede for us, O Lord, we pray, who for the honour of your name bore continually in his body the dying of the Cross."
+    ending: per-dominum
+  simon-and-jude:
+    latin: missa/Latin/Sancti/10-28.txt
+    text: "O God, who by your blessed Apostles Simon and Jude granted us to come to the knowledge of your name, grant us to celebrate their everlasting glory by growing in grace, and to grow in grace by celebrating it."
+    ending: per-dominum
+  all-saints:
+    latin: missa/Latin/Sancti/11-01.txt
+    text: "Almighty, everlasting God, who have granted us to honour in one feast the merits of all your Saints, grant us, we pray, the abundance of your mercy for which we long, through the prayers of so many intercessors."
+    ending: per-dominum
+  all-souls:
+    latin: missa/Latin/Sancti/11-02m1.txt
+    text: "O God, the Creator and Redeemer of all the faithful, grant to the souls of your servants the remission of all their sins, that through our devout prayers they may obtain the pardon they have always desired."
+    ending: qui-vivis
+  dedication-anniversary:
+    latin: "horas/Latin/Commune/C8.txt [Oratio]"
+    text: "O God, who year by year renew for us the day of the consecration of this your holy temple, and bring us again safely to your sacred mysteries, hear the prayers of your people and grant that whoever enters this temple to ask for blessings may rejoice to have obtained them all."
+    ending: per-dominum
+  andrew:
+    latin: missa/Latin/Sancti/11-30.txt
+    text: "We humbly entreat your majesty, O Lord, that, as blessed Andrew the Apostle was a preacher and ruler of your Church, so he may be for us a constant intercessor with you."
+    ending: per-dominum
+  immaculate-conception:
+    latin: missa/Latin/Sancti/12-08.txt
+    text: "O God, who by the Immaculate Conception of the Virgin prepared a worthy dwelling for your Son, we pray that, as by the foreseen death of that same Son you preserved her from every stain, so you may grant us also, through her intercession, to come to you made clean."
+    ending: per-eumdem
+  thomas:
+    latin: missa/Latin/Sancti/12-21.txt
+    text: "Grant us, O Lord, we pray, to glory in the feast of your blessed Apostle Thomas, that we may always be helped by his patronage and follow his faith with fitting devotion."
+    ending: per-dominum
+  rosary:
+    latin: missa/Latin/Sancti/10-07.txt
+    text: "O God, whose only-begotten Son by his life, death and resurrection has won for us the rewards of eternal salvation, grant, we pray, that, recalling these mysteries in the most holy Rosary of the Blessed Virgin Mary, we may both imitate what they contain and obtain what they promise."
+    ending: per-eumdem
+  immaculate-heart:
+    latin: missa/Latin/Sancti/08-22.txt
+    text: "Almighty, everlasting God, who prepared in the Heart of the Blessed Virgin Mary a worthy dwelling for the Holy Spirit, mercifully grant that we, keeping with devout minds the feast of her immaculate Heart, may be able to live according to your heart."
+    ending: per-dominum
+
+# Antiphons of the Canticle of Mary from 17 to 23 December (the "O" antiphons).
+antiphons:
+  o-sapientia:
+    latin: "horas/Latin/Psalterium/Special/Major Special.txt [Adv Ant 17]"
+    text: "O Wisdom, who came forth from the mouth of the Most High, reaching from end to end and ordering all things mightily and sweetly: come and teach us the way of prudence."
+  o-adonai:
+    latin: "horas/Latin/Psalterium/Special/Major Special.txt [Adv Ant 18]"
+    text: "O Adonai, and Leader of the house of Israel, who appeared to Moses in the fire of the burning bush and gave him the law on Sinai: come and redeem us with outstretched arm."
+  o-radix:
+    latin: "horas/Latin/Psalterium/Special/Major Special.txt [Adv Ant 19]"
+    text: "O Root of Jesse, who stand as a sign for the peoples, before whom kings shall keep silence and whom the nations shall entreat: come and deliver us, and delay no longer."
+  o-clavis:
+    latin: "horas/Latin/Psalterium/Special/Major Special.txt [Adv Ant 20]"
+    text: "O Key of David and Sceptre of the house of Israel, who open and no one shuts, who shut and no one opens: come and lead out of the prison house the captive who sits in darkness and in the shadow of death."
+  o-oriens:
+    latin: "horas/Latin/Psalterium/Special/Major Special.txt [Adv Ant 21]"
+    text: "O Dayspring, brightness of the light eternal and Sun of justice: come and give light to those who sit in darkness and in the shadow of death."
+  o-rex-gentium:
+    latin: "horas/Latin/Psalterium/Special/Major Special.txt [Adv Ant 22]"
+    text: "O King of the nations and their Desire, the Cornerstone who makes both one: come and save man, whom you formed out of clay."
+  o-emmanuel:
+    latin: "horas/Latin/Psalterium/Special/Major Special.txt [Adv Ant 23]"
+    text: "O Emmanuel, our King and Lawgiver, the Expected of the nations and their Saviour: come and save us, O Lord our God."

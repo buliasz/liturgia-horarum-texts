@@ -3,9 +3,11 @@ season-week: ordinary-week-18
 psalter-week: 2
 weekday: 6
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -77,3 +79,39 @@ From all these it is evident that God did not seek sacrifices and holocausts fro
 Again, giving directions to His disciples to offer to God the first-fruits of His own, created things—not as if He stood in need of them, but that they might be themselves neither unfruitful nor ungrateful—He took that created thing, bread, and gave thanks, and said, “This is My body.” And the cup likewise, which is part of that creation to which we belong, He confessed to be His blood, and taught the new oblation of the new covenant; which the Church receiving from the apostles, offers to God throughout all the world, to Him who gives us as the means of subsistence the first-fruits of His own gifts in the New Testament, concerning which Malachi, among the twelve prophets, thus spoke beforehand: “I have no pleasure in you, saith the Lord Omnipotent, and I will not accept sacrifice at your hands. For from the rising of the sun, unto the going down of the same, My name is glorified among the Gentiles, and in every place incense is offered to My name, and a pure sacrifice; for great is My name among the Gentiles, saith the Lord Omnipotent;” —indicating in the plainest manner, by these words, that the former people the Jews shall indeed cease to make offerings to God, but that in every place sacrifice shall be offered to Him, and that a pure one; and His name is glorified among the Gentiles.
 
 But what other name is there which is glorified among the Gentiles than that of our Lord, by whom the Father is glorified, and man also? And because it is the name of His own Son, who was made man by Him, He calls it His own. Just as a king, if he himself paints a likeness of his son, is right in calling this likeness his own, for both these reasons, because it is the likeness of his son, and because it is his own production; so also does the Father confess the name of Jesus Christ, which is throughout all the world glorified in the Church, to be His own, both because it is that of His Son, and because He who thus describes it gave Him for the salvation of men. Since, therefore, the name of the Son belongs to the Father, and since in the omnipotent God the Church makes offerings through Jesus Christ, He says well on both these grounds, “And in every place incense is offered to My name, and a pure sacrifice.” Now John, in the Apocalypse, declares that the “incense” is “the prayers of the saints.”
+
+## big_reading_1.responsory
+{R.} Happy is he who has the God of Jacob for his help, {*} whose hope is in the LORD, his God.\
+{V.} Who made heaven and earth {*} whose hope is in the LORD, his God.
+
+## big_reading_2.responsory
+{R.} The LORD is my rock, my fortress, and my deliverer; {*} my God, my rock, in whom I take refuge.\
+{V.} My shield, and the horn of my salvation, my high tower {*} my God, my rock, in whom I take refuge.
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Let the ears of your mercy, O Lord, be open to the prayers of those who call upon you, and, that you may grant them what they desire, make them ask for what is pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

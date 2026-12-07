@@ -3,9 +3,11 @@ season-week: ordinary-week-16
 psalter-week: 4
 weekday: 1
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -41,3 +43,39 @@ Therefore as the Lord did nothing without the Father, being united with Him, eit
 Be not seduced by strange doctrines nor by antiquated fables, which are profitless. For if even unto this day we live after the manner of Judaism, we avow that we have not received grace: for the divine prophets lived after Christ Jesus. For this cause also they were persecuted, being inspired by His grace to the end that they which are disobedient might be fully persuaded that there is one God who manifested Himself through Jesus Christ His Son, who is His Word that proceeded from silence, who in all things was well-pleasing unto Him that sent Him.
 
 If then those who had walked in ancient practices attained unto newness of hope, no longer observing Sabbaths but fashioning their lives after the Lord’s day, on which our life also arose through Him and through His death which some men deny—a mystery whereby we attained unto belief, and for this cause we endure patiently, that we may be found disciples of Jesus Christ our only teacher—if this be so, how shall we be able to live apart from Him? seeing that even the prophets, being His disciples, were expecting Him as their teacher through the Spirit. And for this cause He whom they rightly awaited, when He came, raised them from the dead.
+
+## big_reading_1.responsory
+{R.} I delight to do your will, my God. {*} Yes, your law is within my heart.\
+{V.} I have proclaimed glad news of righteousness in the great assembly {*} Yes, your law is within my heart.
+
+## big_reading_2.responsory
+{R.} Sing to the LORD a new song! {*} Sing to the LORD, all the earth.\
+{V.} Proclaim his salvation from day to day! {*} Sing to the LORD, all the earth.
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, whose providence is never deceived in its ordering, we humbly entreat you to put away from us all that is harmful and to grant us all that will be for our good. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

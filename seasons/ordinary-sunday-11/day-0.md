@@ -3,9 +3,11 @@ season-week: ordinary-sunday-11
 psalter-week: 3
 weekday: 0
 source:
-  - world-english-bible-catholic
-  - catholic-resources-office-of-readings
   - ante-nicene-fathers
+  - catholic-resources-office-of-readings
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -33,3 +35,39 @@ But let our speech and petition when we pray be under discipline, observing quie
 And this Hannah in the first book of Kings, who was a type of the Church, maintains and observes, in that she prayed to God not with clamorous petition, but silently and modestly, within the very recesses of her heart. She spoke with hidden prayer, but with manifest faith. She spoke not with her voice, but with her heart, because she knew that thus God hears; and she effectually obtained what she sought, because she asked it with belief. Divine Scripture asserts this, when it says, “She spake in her heart, and her lips moved, and her voice was not heard; and God did hear her.” We read also in the Psalms, “Speak in your hearts, and in your beds, and be ye pierced.” The Holy Spirit, moreover, suggests these same things by Jeremiah, and teaches, saying, “But in the heart ought God to be adored by thee.”
 
 And let not the worshipper, beloved brethren, be ignorant in what manner the publican prayed with the Pharisee in the temple. Not with eyes lifted up boldly to heaven, nor with hands proudly raised; but beating his breast, and testifying to the sins shut up within, he implored the help of the divine mercy. And while the Pharisee was pleased with himself, this man who thus asked, the rather deserved to be sanctified, since he placed the hope of salvation not in the confidence of his innocence, because there is none who is innocent; but confessing his sinfulness he humbly prayed, and He who pardons the humble heard the petitioner. And these things the Lord records in His Gospel, saying, “Two men went up into the temple to pray; the one a Pharisee, and the other a publican. The Pharisee stood, and prayed thus with himself: God, I thank Thee that I am not as other men are, unjust, extortioners, adulterers, even as this publican. I fast twice in the week, I give tithes of all that I possess. But the publican stood afar off, and would not so much as lift up his eyes unto heaven, but smote upon his breast, saying, God, be merciful to me a sinner. I say unto you, this man went down to his house justified rather than the Pharisee: for every one that exalteth himself shall be abased; and whosoever humbleth himself shall be exalted.”
+
+## big_reading_1.responsory
+{R.} Your word is a lamp to my feet, {*} and a light for my path.\
+{V.} I have sworn, and have confirmed it {*} and a light for my path.
+
+## big_reading_2.responsory
+{R.} The LORD is my light and my salvation. {*} Whom shall I fear?\
+{V.} The LORD is the strength of my life {*} Whom shall I fear?
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+Make us, O Lord, to have at all times both fear and love of your holy name, for you never cease to guide those whom you establish in the steadfastness of your love. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

@@ -3,9 +3,11 @@ season-week: ordinary-week-14
 psalter-week: 2
 weekday: 3
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -106,3 +108,39 @@ if any man is not, let him repent.\
 Maran Atha. Amen.
 
 And on the Lord’s own day gather yourselves together and break bread and give thanks, first confessing your transgressions, that your sacrifice may be pure. And let no man, having his dispute with his fellow, join your assembly until they have been reconciled, that your sacrifice may not be defiled; for this sacrifice it is that was spoken of by the Lord; In every place and at every time offer me a pure sacrifice; for I am a great king, saith the Lord, and My name is wonderful among the nations.
+
+## big_reading_1.responsory
+{R.} See if there is any wicked way in me, {*} and lead me in the everlasting way.\
+{V.} Search me, God, and know my heart {*} and lead me in the everlasting way.
+
+## big_reading_2.responsory
+{R.} The LORD is gracious, merciful, {*} slow to anger, and of great loving kindness.\
+{V.} The LORD is good to all {*} slow to anger, and of great loving kindness.
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+O God, who have prepared for those who love you good things that no eye can see, pour into our hearts the warmth of your love, that, loving you in all things and above all things, we may attain your promises, which surpass every desire. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

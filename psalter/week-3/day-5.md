@@ -7,9 +7,14 @@ source:
   - catholic-resources-short-readings
   - liber-hymnarius-index
   - lyra-catholica-1849
+  - written-for-this-repository
+  - traditional-english-prayers
 ---
 
 # invitatory
+
+## antiphon
+Know that the LORD, he is God. It is he who has made us, and we are his.
 
 # office-of-readings
 
@@ -44,6 +49,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+Save me, God, for the waters have come up to my neck!
+
 ## psalm_1.psalm_name
 Psalm 69:2-13
 
@@ -75,6 +83,12 @@ When I made sackcloth my clothing,
 Those who sit in the gate talk about me.
   I am the song of the drunkards.
 
+## psalm_1.closing_antiphon
+Save me, God, for the waters have come up to my neck!
+
+## psalm_2.opening_antiphon
+But as for me, my prayer is to you, LORD, in an acceptable time.
+
 ## psalm_2.psalm_name
 Psalm 69:14-22
 
@@ -101,6 +115,12 @@ Reproach has broken my heart, and I am full of heaviness.
 They also gave me poison for my food.
   In my thirst, they gave me vinegar to drink.
 
+## psalm_2.closing_antiphon
+But as for me, my prayer is to you, LORD, in an acceptable time.
+
+## psalm_3.opening_antiphon
+But I am in pain and distress.
+
 ## psalm_3.psalm_name
 Psalm 69:30-37
 
@@ -121,6 +141,13 @@ For God will save Zion, and build the cities of Judah.
   They shall settle there, and own it.
 The children also of his servants shall inherit it.
   Those who love his name shall dwell therein.
+
+## psalm_3.closing_antiphon
+But I am in pain and distress.
+
+## verset
+<div>{V.} Teach me, LORD, the way of your statutes.\</div>
+<div>{R.} I will keep them to the end.\\</div>
 
 # morning-prayer
 
@@ -154,6 +181,9 @@ To God the Father glory be,
 And to his only Son;
 The same, O Holy Ghost! to Thee,
 While ceaseless ages run.
+
+## psalm_1.opening_antiphon
+Have mercy on me, God, according to your loving kindness.
 
 ## psalm_1.psalm_name
 Psalm 51
@@ -202,6 +232,12 @@ Then you will delight in the sacrifices of righteousness,
   in burnt offerings and in whole burnt offerings.
 Then they will offer bulls on your altar.
 
+## psalm_1.closing_antiphon
+Have mercy on me, God, according to your loving kindness.
+
+## psalm_2.opening_antiphon
+You shall say this word to them.
+
 ## psalm_2.psalm_name
 Canticle (Jer 14:17-21)
 
@@ -230,6 +266,12 @@ Do not abhor us, for your name’s sake.
   Do not disgrace the throne of your glory.
   Remember, and don’t break your covenant with us.
 
+## psalm_2.closing_antiphon
+You shall say this word to them.
+
+## psalm_3.opening_antiphon
+Shout for joy to the LORD, all you lands!
+
 ## psalm_3.psalm_name
 Psalm 100
 
@@ -247,11 +289,47 @@ For the LORD is good.
   His loving kindness endures forever,
   his faithfulness to all generations.
 
+## psalm_3.closing_antiphon
+Shout for joy to the LORD, all you lands!
+
 ## reading_address
 2 Cor 12:9b-10
 
 ## reading
 Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me. Therefore I take pleasure in weaknesses, in injuries, in necessities, in persecutions, and in distresses, for Christ’s sake. For when I am weak, then am I strong.
+
+## responsory
+{V.} Create in me a clean heart, O God. {*} Renew a right spirit within me.\
+{R.} Create in me a clean heart, O God. {/} Renew a right spirit within me.\
+{V.} Don’t throw me from your presence.\
+{R.} Renew a right spirit within me.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Create in me a clean heart, O God. {/} Renew a right spirit within me.
+
+## opening_canticle_antiphon
+To shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.
+
+## closing_canticle_antiphon
+To shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.
+
+## intercessions
+On this day of the passion of the Lord let us look upon Christ crucified and pray\
+//By your cross, save us, O Lord.//\\
+
+Lord Jesus, you were obedient to the Father unto death,\
+{**-**} make us obedient to his will today.\\
+
+You stretched out your arms on the cross,\
+{**-**} draw all people to yourself.\\
+
+You forgave those who crucified you,\
+{**-**} teach us to forgive those who have hurt us.\\
+
+You gave your mother to the beloved disciple,\
+{**-**} let us welcome her into our homes.\\
+
+You were pierced for our sins,\
+{**-**} give comfort to all who suffer in body or in mind.\\
 
 # terce
 
@@ -271,6 +349,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+My God, my God, why have you forsaken me?
+
 ## psalm_1.psalm_name
 Psalm 22:2-12
 
@@ -298,6 +379,12 @@ I was thrown on you from my mother’s womb.
   You are my God since my mother bore me.
 Don’t be far from me, for trouble is near.
   For there is no one to help.
+
+## psalm_1.closing_antiphon
+My God, my God, why have you forsaken me?
+
+## psalm_2.opening_antiphon
+Many bulls have surrounded me.
 
 ## psalm_2.psalm_name
 Psalm 22:13-23
@@ -332,6 +419,12 @@ Save me from the lion’s mouth!
 I will declare your name to my brothers.
   Among the assembly, I will praise you.
 
+## psalm_2.closing_antiphon
+Many bulls have surrounded me.
+
+## psalm_3.opening_antiphon
+You who fear the LORD, praise him!
+
 ## psalm_3.psalm_name
 Psalm 22:24-32
 
@@ -360,11 +453,18 @@ Posterity shall serve him.
 They shall come and shall declare his righteousness to a people that shall be born,
   for he has done it.
 
+## psalm_3.closing_antiphon
+You who fear the LORD, praise him!
+
 ## reading_address
 Rom 1:16b-17
 
 ## reading
 It is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek. For in it is revealed God’s righteousness from faith to faith. As it is written, “But the righteous shall live by faith.”
+
+## verset
+<div>{V.} Create in me a clean heart, O God.\</div>
+<div>{R.} Renew a right spirit within me.\\</div>
 
 # sext
 
@@ -384,6 +484,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+My God, my God, why have you forsaken me?
+
 ## psalm_1.psalm_name
 Psalm 22:2-12
 
@@ -411,6 +514,12 @@ I was thrown on you from my mother’s womb.
   You are my God since my mother bore me.
 Don’t be far from me, for trouble is near.
   For there is no one to help.
+
+## psalm_1.closing_antiphon
+My God, my God, why have you forsaken me?
+
+## psalm_2.opening_antiphon
+Many bulls have surrounded me.
 
 ## psalm_2.psalm_name
 Psalm 22:13-23
@@ -445,6 +554,12 @@ Save me from the lion’s mouth!
 I will declare your name to my brothers.
   Among the assembly, I will praise you.
 
+## psalm_2.closing_antiphon
+Many bulls have surrounded me.
+
+## psalm_3.opening_antiphon
+You who fear the LORD, praise him!
+
 ## psalm_3.psalm_name
 Psalm 22:24-32
 
@@ -473,11 +588,18 @@ Posterity shall serve him.
 They shall come and shall declare his righteousness to a people that shall be born,
   for he has done it.
 
+## psalm_3.closing_antiphon
+You who fear the LORD, praise him!
+
 ## reading_address
 Rom 3:21-22
 
 ## reading
 But now apart from the law, a righteousness of God has been revealed, being testified by the law and the prophets; even the righteousness of God through faith in Jesus Christ to all and on all those who believe. For there is no distinction.
+
+## verset
+<div>{V.} Oh taste and see that the LORD is good.\</div>
+<div>{R.} Blessed is the man who takes refuge in him.\\</div>
 
 # none
 
@@ -497,6 +619,9 @@ Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
+## psalm_1.opening_antiphon
+My God, my God, why have you forsaken me?
+
 ## psalm_1.psalm_name
 Psalm 22:2-12
 
@@ -524,6 +649,12 @@ I was thrown on you from my mother’s womb.
   You are my God since my mother bore me.
 Don’t be far from me, for trouble is near.
   For there is no one to help.
+
+## psalm_1.closing_antiphon
+My God, my God, why have you forsaken me?
+
+## psalm_2.opening_antiphon
+Many bulls have surrounded me.
 
 ## psalm_2.psalm_name
 Psalm 22:13-23
@@ -558,6 +689,12 @@ Save me from the lion’s mouth!
 I will declare your name to my brothers.
   Among the assembly, I will praise you.
 
+## psalm_2.closing_antiphon
+Many bulls have surrounded me.
+
+## psalm_3.opening_antiphon
+You who fear the LORD, praise him!
+
 ## psalm_3.psalm_name
 Psalm 22:24-32
 
@@ -586,11 +723,18 @@ Posterity shall serve him.
 They shall come and shall declare his righteousness to a people that shall be born,
   for he has done it.
 
+## psalm_3.closing_antiphon
+You who fear the LORD, praise him!
+
 ## reading_address
 Eph 2:8-9
 
 ## reading
 For by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.
+
+## verset
+<div>{V.} Into your hand I commend my spirit.\</div>
+<div>{R.} You redeem me, LORD, God of truth.\\</div>
 
 # evening-prayer
 
@@ -619,6 +763,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+Praise the LORD! Praise the LORD’s name!
 
 ## psalm_1.psalm_name
 Psalm 135:1-12
@@ -652,6 +799,12 @@ Sihon king of the Amorites,
 and gave their land for a heritage,
   a heritage to Israel, his people.
 
+## psalm_1.closing_antiphon
+Praise the LORD! Praise the LORD’s name!
+
+## psalm_2.opening_antiphon
+Your name, LORD, endures forever.
+
 ## psalm_2.psalm_name
 Psalm 135:13-21
 
@@ -677,6 +830,12 @@ Blessed be the LORD from Zion,
   who dwells in Jerusalem.
 Praise the LORD!
 
+## psalm_2.closing_antiphon
+Your name, LORD, endures forever.
+
+## psalm_3.opening_antiphon
+Great and marvelous are your works, Lord God, the Almighty!
+
 ## psalm_3.psalm_name
 Canticle (Rev 15:3-4)
 
@@ -690,11 +849,47 @@ For you only are holy.
   For all the nations will come and worship before you.
   For your righteous acts have been revealed.”
 
+## psalm_3.closing_antiphon
+Great and marvelous are your works, Lord God, the Almighty!
+
 ## reading_address
 Jas 1:2-4
 
 ## reading
 Count it all joy, my brothers, when you fall into various temptations, knowing that the testing of your faith produces endurance. Let endurance have its perfect work, that you may be perfect and complete, lacking in nothing.
+
+## responsory
+{V.} Out of the depths I have cried to you, LORD. {*} Lord, hear my voice.\
+{R.} Out of the depths I have cried to you, LORD. {/} Lord, hear my voice.\
+{V.} Let your ears be attentive to the voice of my petitions.\
+{R.} Lord, hear my voice.\
+{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
+{R.} Out of the depths I have cried to you, LORD. {/} Lord, hear my voice.
+
+## opening_canticle_antiphon
+He has given help to Israel, his servant, that he might remember mercy.
+
+## closing_canticle_antiphon
+He has given help to Israel, his servant, that he might remember mercy.
+
+## intercessions
+Let us pray to Christ, who died for us and rose again\
+//Lord, by your cross and resurrection, save us.//\\
+
+Lord Jesus, you bore our sins in your body on the cross,\
+{**-**} free us from the burden of our faults.\\
+
+You were laid in the tomb in the evening,\
+{**-**} give rest to those who are weary.\\
+
+You suffered with the persecuted of every age,\
+{**-**} strengthen Christians who suffer for your name.\\
+
+You made peace by the blood of your cross,\
+{**-**} end the wars and the hatreds of our time.\\
+
+You went down to the dead to bring them life,\
+{**-**} lead our departed into the glory of the Father.\\
 
 # night-prayer
 
@@ -713,6 +908,9 @@ Father of mercies! hear our cry;
 Hear us, O sole-begotten Son!
 Who, with the Holy Ghost most high,
 Reignest while endless ages run.
+
+## psalm_1.opening_antiphon
+LORD, the God of my salvation.
 
 ## psalm_1.psalm_name
 Psalm 88
@@ -759,8 +957,14 @@ They came around me like water all day long.
 You have put lover and friend far from me,
   and my friends into darkness.
 
+## psalm_1.closing_antiphon
+LORD, the God of my salvation.
+
 ## reading_address
 Jer 14:9a
 
 ## reading
 “Yet you, LORD, are in the middle of us, and we are called by your name. Don’t leave us.”
+
+## prayer
+Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.

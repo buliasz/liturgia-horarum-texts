@@ -3,9 +3,11 @@ season-week: ordinary-week-15
 psalter-week: 3
 weekday: 5
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - nicene-post-nicene-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -47,3 +49,39 @@ We have proved the sacraments of the Church to be the more ancient, now recogniz
 Now consider whether the bread of angels be more excellent or the Flesh of Christ, which is indeed the body of life. That manna came from heaven, this is above the heavens; that was of heaven, this is of the Lord of the heavens; that was liable to corruption, if kept a second day, this is far from all corruption, for whosoever shall taste it holily shall not be able to feel corruption. For them water flowed from the rock, for you Blood flowed from Christ; water satisfied them for a time, the Blood satiates you for eternity. The Jew drinks and thirsts again, you after drinking will be beyond the power of thirsting; that was in a shadow, this is in truth.
 
 If that which you so wonder at is but shadow, how great must that be whose very shadow you wonder at. See now what happened in the case of the fathers was shadow: “They drank, it is said, of that Rock that followed them, and that Rock was Christ. But with many of them God was not well pleased, for they were overthrown in the wilderness. Now these things were done in a figure concerning us.” You recognize now which are the more excellent, for light is better than shadow, truth than a figure, the Body of its Giver than the manna from heaven.
+
+## big_reading_1.responsory
+{R.} Blessed are those whose ways are blameless, {*} who walk according to the LORD’s law.\
+{V.} Who seek him with their whole heart {*} who walk according to the LORD’s law.
+
+## big_reading_2.responsory
+{R.} The LORD is near to all those who call on him, {*} to all who call on him in truth.\
+{V.} He will fulfill the desire of those who fear him {*} to all who call on him in truth.
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+God of might, to whom belongs all that is best, plant in our hearts the love of your name and grant us an increase of religion, that you may nourish what is good and by your loving care keep safe what you have nourished. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

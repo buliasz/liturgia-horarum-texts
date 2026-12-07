@@ -3,9 +3,11 @@ season-week: ordinary-week-27
 psalter-week: 3
 weekday: 4
 source:
-  - world-english-bible-catholic
   - catholic-resources-office-of-readings
   - lightfoot-apostolic-fathers
+  - translations-from-the-latin
+  - world-english-bible-catholic
+  - written-for-this-repository
 ---
 
 # office-of-readings
@@ -49,3 +51,39 @@ For as many as are of God and of Jesus Christ, they are with the bishop; and as 
 Be ye careful therefore to observe one eucharist (for there is one flesh of our Lord Jesus Christ and one cup unto union in His blood; there is one altar, as there is one bishop, together with the presbytery and the deacons my fellow-servants), that whatsoever ye do, ye may do it after God.
 
 My brethren, my heart overfloweth altogether in love towards you; and rejoicing above measure I watch over your safety; yet not I, but Jesus Christ, wearing whose bonds I am the more afraid, because I am not yet perfected. But your prayer will make me perfect unto God, that I may attain unto the inheritance wherein I have found mercy, taking refuge in the Gospel as the flesh of Jesus and in the Apostles as the presbytery of the Church.
+
+## big_reading_1.responsory
+{R.} For the LORD’s word is right. {*} All his work is done in faithfulness.\
+{V.} The earth is full of the loving kindness of the LORD {*} All his work is done in faithfulness.
+
+## big_reading_2.responsory
+{R.} My soul rests in God alone. {*} My salvation is from him.\
+{V.} He alone is my rock, my salvation, and my fortress {*} My salvation is from him.
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# morning-prayer
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# terce
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# sext
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# none
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
+
+# evening-prayer
+
+## prayer
+May the working of your mercy, O Lord, we pray, direct our hearts, for without you we cannot please you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
