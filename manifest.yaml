@@ -1,5 +1,5 @@
 package.id: open-en
-package.name: Liturgy of the Hours — open texts
+package.name: Breviary Prayer Book (open texts)
 package.language: en
 schema.version: "1"
 package.require-sources: "true"
