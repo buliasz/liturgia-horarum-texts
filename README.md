@@ -4,10 +4,10 @@ Openly licensed Catholic texts in English, arranged like the Liturgy of the Hour
 [Liturgia Horarum](https://github.com/buliasz/liturgia-horarum-app) app, in the source format
 (Markdown + YAML).
 
-**Not the official Liturgy of the Hours.** For licensing reasons these texts are not the official
-Liturgy of the Hours of the Church: they are a prayer book of Catholic texts arranged like the breviary
-— public-domain texts, free translations and texts written for this repository. They are also an example
-of how to prepare a repository of the official texts for the app. Conferences of bishops and religious
+**An example of a text repository.** This repository shows how to prepare a repository of the
+official texts for the app. **It is not the official breviary** (Liturgy of the Hours) of the Church, but
+it holds real Catholic texts under open licences, arranged like the breviary — public-domain texts, free
+translations and texts written for this repository. Conferences of bishops and religious
 organizations are welcome to extend this common repository, if the licence of their texts allows it, or to
 publish their texts in a private repository shared with the users by QR codes
 ([how to](https://github.com/buliasz/liturgia-horarum-app/blob/main/docs/TEXT_REPOSITORY.md)).
