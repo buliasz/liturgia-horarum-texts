@@ -3,10 +3,11 @@ date: "07-03"
 order: 1
 name: SAINT THOMAS, APOSTLE
 rank: feast
+commons:
+  - apostles
 source:
   - catholic-resources-office-of-readings
   - catholic-resources-short-readings
-  - lyra-catholica-1849
   - nicene-post-nicene-fathers
   - translations-from-the-latin
   - world-english-bible-catholic
@@ -16,35 +17,12 @@ source:
 # invitatory
 
 ## antiphon
-Their voice has gone out through all the earth, their words to the end of the world.
+@common apostles 1
 
 # office-of-readings
 
 ## hymn
-The Lord’s eternal gifts,
-Th’ Apostles’ mighty praise,
-Their victories, and high reward,
-Sing we in joyful lays.
-
-Lords of the Churches they;
-Triumphant Chiefs of war;
-Brave Soldiers of the Heavenly Court;
-True lights for evermore.
-
-Theirs was the Saints’ high Faith;
-And quenchless Hope’s pure glow;
-And perfect Charity, which laid
-The world’s fell tyrant low.
-
-In them the Father shone;
-In them the Son o’ercame;
-In them the Holy Spirit wrought,
-And fill’d their hearts with flame.
-
-To God, the Father, Son,
-And Spirit, glory be;
-As was, and is, and shall be so,
-Through all eternity.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 Blessed is the man who doesn’t walk in the counsel of the wicked.
@@ -176,35 +154,7 @@ Grant us, O Lord, we pray, to glory in the feast of your blessed Apostle Thomas,
 # morning-prayer
 
 ## hymn
-Now let the earth with joy resound,
-And highest Heav’n re-echo round;
-Nor Heav’n nor earth too high can raise
-The great Apostles’ glorious praise.
-
-O ye who, thron’d in glory dread,
-Shall judge the living and the dead!
-Lights of the world for evermore!
-To you the suppliant prayer we pour.
-
-Ye close the sacred gates on high;
-At your command apart they fly:
-Oh! loose us from the guilty chain
-We strive to break, and strive in vain.
-
-Sickness and health your voice obey;
-At your command they go or stay:
-Oh, then from sin our souls restore;
-Increase our virtues more and more.
-
-So when the world is at its end,
-And Christ to Judgment shall descend,
-May we be call’d those joys to see
-Prepar’d from all eternity.
-
-Praise to the Father, with the Son,
-And Holy Spirit, Three in One;
-As ever was in ages past,
-And shall be so while ages last.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 God, you are my God. I will earnestly seek you.
@@ -317,12 +267,7 @@ Eph 2:19-22
 So then you are no longer strangers and foreigners, but you are fellow citizens with the saints and of the household of God, being built on the foundation of the apostles and prophets, Christ Jesus himself being the chief cornerstone; in whom the whole building, fitted together, grows into a holy temple in the Lord; in whom you also are built together for a habitation of God in the Spirit.
 
 ## responsory
-{V.} Their voice has gone out through all the earth, {*} their words to the end of the world.\
-{R.} Their voice has gone out through all the earth, {/} their words to the end of the world.\
-{V.} Day after day they pour out speech.\
-{R.} Their words to the end of the world.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Their voice has gone out through all the earth, {/} their words to the end of the world.
+@common apostles 1
 
 ## opening_canticle_antiphon
 Thomas answered him, “My Lord and my God!”
@@ -331,23 +276,7 @@ Thomas answered him, “My Lord and my God!”
 Thomas answered him, “My Lord and my God!”
 
 ## intercessions
-Let us pray to Christ, who built his Church on the foundation of the apostles\
-//Lord, keep your Church in your truth.//\\
-
-You called the apostles to follow you,\
-{**-**} give us the grace to answer your call today.\\
-
-You sent them to make disciples of all nations,\
-{**-**} let your Gospel reach every people.\\
-
-You gave them power to forgive sins,\
-{**-**} let all who are burdened find your mercy.\\
-
-You prayed that their faith might not fail,\
-{**-**} strengthen those who doubt and those who are tempted.\\
-
-The apostles bore witness to your resurrection,\
-{**-**} make us witnesses of your life in our work.\\
+@common apostles 1
 
 ## prayer
 Grant us, O Lord, we pray, to glory in the feast of your blessed Apostle Thomas, that we may always be helped by his patronage and follow his faith with fitting devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
@@ -388,35 +317,7 @@ Grant us, O Lord, we pray, to glory in the feast of your blessed Apostle Thomas,
 # evening-prayer
 
 ## hymn
-Now let the earth with joy resound,
-And highest Heav’n re-echo round;
-Nor Heav’n nor earth too high can raise
-The great Apostles’ glorious praise.
-
-O ye who, thron’d in glory dread,
-Shall judge the living and the dead!
-Lights of the world for evermore!
-To you the suppliant prayer we pour.
-
-Ye close the sacred gates on high;
-At your command apart they fly:
-Oh! loose us from the guilty chain
-We strive to break, and strive in vain.
-
-Sickness and health your voice obey;
-At your command they go or stay:
-Oh, then from sin our souls restore;
-Increase our virtues more and more.
-
-So when the world is at its end,
-And Christ to Judgment shall descend,
-May we be call’d those joys to see
-Prepar’d from all eternity.
-
-Praise to the Father, with the Son,
-And Holy Spirit, Three in One;
-As ever was in ages past,
-And shall be so while ages last.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 The LORD says to my Lord, Sit at my right hand.
@@ -496,12 +397,7 @@ Eph 3:11-13
 According to the eternal purpose which he accomplished in Christ Jesus our Lord. In him we have boldness and access in confidence through our faith in him. Therefore I ask that you may not lose heart at my troubles for you, which are your glory.
 
 ## responsory
-{V.} Your sons will take the place of your fathers. {*} You shall make them princes in all the earth.\
-{R.} Your sons will take the place of your fathers. {/} You shall make them princes in all the earth.\
-{V.} With gladness and rejoicing they shall be led.\
-{R.} You shall make them princes in all the earth.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Your sons will take the place of your fathers. {/} You shall make them princes in all the earth.
+@common apostles 1
 
 ## opening_canticle_antiphon
 Jesus said to him, “Because you have seen me, you have believed. Blessed are those who have not seen and have believed.”
@@ -510,23 +406,7 @@ Jesus said to him, “Because you have seen me, you have believed. Blessed are t
 Jesus said to him, “Because you have seen me, you have believed. Blessed are those who have not seen and have believed.”
 
 ## intercessions
-Let us pray to God the Father, who has given us the faith of the apostles\
-//Lord, gather your people in one.//\\
-
-You made the apostles shepherds of your flock,\
-{**-**} bless our bishops and all who serve your people.\\
-
-You kept the apostles one in prayer and in the breaking of bread,\
-{**-**} heal the divisions among Christians.\\
-
-You gave them courage in persecution,\
-{**-**} strengthen those who suffer for the name of Jesus.\\
-
-You sent them out poor and trusting,\
-{**-**} make your Church free from the love of riches.\\
-
-You opened the gates of heaven to the apostles,\
-{**-**} open them also to our departed.\\
+@common apostles 1
 
 ## prayer
 Grant us, O Lord, we pray, to glory in the feast of your blessed Apostle Thomas, that we may always be helped by his patronage and follow his faith with fitting devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

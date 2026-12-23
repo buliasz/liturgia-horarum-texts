@@ -3,51 +3,18 @@ date: "08-14"
 order: 1
 name: THE ASSUMPTION OF THE BLESSED VIRGIN MARY
 rank: solemnity
+commons:
+  - mary
 source:
   - catholic-resources-short-readings
-  - lyra-catholica-1849
   - translations-from-the-latin
   - world-english-bible-catholic
-  - written-for-this-repository
 ---
 
 # evening-prayer
 
 ## hymn
-Gentle Star of ocean!
-Portal of the sky!
-Ever Virgin Mother
-Of the Lord most High!
-
-Oh! by Gabriel’s Ave,
-Utter’d long ago,
-Eva’s name reversing,
-Stablish peace below.
-
-Break the captive’s fetters;
-Light on blindness pour;
-All our ills expelling,
-Every bliss implore.
-
-Shew thyself a Mother;
-Offer Him our sighs,
-Who for us Incarnate
-Did not thee despise.
-
-Virgin of all Virgins!
-To thy shelter take us;
-Gentlest of the gentle!
-Chaste and gentle make us.
-
-Still as on we journey,
-Help our weak endeavour;
-Till with thee and Jesus
-We rejoice for ever.
-
-Through the highest Heaven,
-To the Almighty Three,
-Father, Son, and Spirit,
-One same glory be.
+@common mary 1
 
 ## psalm_1.opening_antiphon
 LORD, I have called on you. Come to me quickly!
@@ -141,37 +108,16 @@ Rom 8:30
 Whom he predestined, those he also called. Whom he called, those he also justified. Whom he justified, those he also glorified.
 
 ## responsory
-{V.} The princess inside is all glorious. {*} Her clothing is interwoven with gold.\
-{R.} The princess inside is all glorious. {/} Her clothing is interwoven with gold.\
-{V.} She shall be led to the king in embroidered work.\
-{R.} Her clothing is interwoven with gold.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} The princess inside is all glorious. {/} Her clothing is interwoven with gold.
+@common mary 1
 
 ## opening_canticle_antiphon
-For he has looked at the humble state of his servant. For behold, from now on, all generations will call me blessed.
+@common mary 1
 
 ## closing_canticle_antiphon
-For he has looked at the humble state of his servant. For behold, from now on, all generations will call me blessed.
+@common mary 1
 
 ## intercessions
-Let us give thanks to God the Father, who looked upon the lowliness of his handmaid, and say\
-//Father, show us your mercy.//\\
-
-You did great things for the Virgin Mary,\
-{**-**} do great things also in your Church.\\
-
-You cast down the mighty and lift up the lowly,\
-{**-**} raise up the poor and those who have no voice.\\
-
-You filled the hungry with good things,\
-{**-**} feed all who lack their daily bread.\\
-
-Mary waited with the apostles for the Holy Spirit,\
-{**-**} send your Spirit on all who pray together.\\
-
-You took Mary into your glory,\
-{**-**} bring our departed brothers and sisters into your presence.\\
+@common mary 1
 
 ## prayer
 Almighty, everlasting God, who took up the Immaculate Virgin Mary, Mother of your Son, body and soul into heavenly glory, grant, we pray, that, always intent on the things above, we may be worthy to share in her glory. Through the same Jesus Christ, your Son, our Lord, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

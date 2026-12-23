@@ -3,11 +3,12 @@ date: "06-24"
 order: 1
 name: THE NATIVITY OF SAINT JOHN THE BAPTIST
 rank: solemnity
+commons:
+  - holy-men
 source:
   - catholic-resources-office-of-readings
   - catholic-resources-short-readings
   - imitation-of-christ-benham
-  - lyra-catholica-1849
   - translations-from-the-latin
   - world-english-bible-catholic
   - written-for-this-repository
@@ -16,35 +17,12 @@ source:
 # invitatory
 
 ## antiphon
-The righteous shall flourish like the palm tree. He will grow like a cedar in Lebanon.
+@common holy-men 1
 
 # office-of-readings
 
 ## hymn
-The Confessor of Christ, from shore to shore
-Worshipp’d with solemn rite;
-This day went up with joy, his labours o’er,
-To his blest seat in light.
-
-Holy and innocent were all his ways;
-Sweet, temperate, unstain’d;
-His life was prayer,—his every breath was praise,
-While breath to him remain’d.
-
-Ofttimes his merits high in every land,
-In cures have been displayed;
-And still does health return at his command
-To many a frame decay’d.
-
-Therefore to him triumphant praise we pay,
-And yearly songs renew;
-Praying our glorious Saint for us to pray,
-All the long ages through.
-
-To God, of all the centre and the source,
-Be power and glory given;
-Who sways the mighty world through all its course,
-From the bright throne of Heaven.
+@common holy-men 1
 
 ## psalm_1.opening_antiphon
 Blessed is the man who doesn’t walk in the counsel of the wicked.
@@ -191,45 +169,7 @@ O God, who have made this day honourable for us by the birth of blessed John, gi
 # morning-prayer
 
 ## hymn
-Jesu! eternal Truth sublime!
-Through endless years the same!
-Thou crown of those, who through all time
-Confess thy holy Name:
-
-Thy suppliant people, through the prayer
-Of thy blest Saint, forgive;
-For his dear sake thy wrath forbear,
-And bid our spirits live.
-
-Again returns the sacred day,
-With heavenly glory bright,
-Which saw him go upon his way
-Into the realms of light.
-
-All objects of our vain desire,
-All earthly joys and gains,
-To him were but as filthy mire;
-And now with Thee he reigns.
-
-Thee, Jesu, his all-gracious Lord,
-Confessing to the last,
-He trod beneath him Satan’s fraud,
-And stood for ever fast.
-
-In holy deeds of faith and love,
-In fastings and in prayers,
-His days were spent; and now above
-Thy heavenly Feast he shares.
-
-Then, for his sake thy wrath lay by,
-And hear us while we pray;
-And pardon us, O Thou most high,
-On this his festal Day.
-
-All glory to the Father be;
-Praise to his only Son;
-Praise, holy Paraclete, to Thee;
-While endless ages run.
+@common holy-men 1
 
 ## psalm_1.opening_antiphon
 God, you are my God. I will earnestly seek you.
@@ -342,12 +282,7 @@ Mal 3:23-24
 “Behold, I will send you Elijah the prophet before the great and terrible day of the LORD comes. He will turn the hearts of the fathers to the children and the hearts of the children to their fathers, lest I come and strike the earth with a curse.”
 
 ## responsory
-{V.} The righteous shall flourish like the palm tree. {*} He will grow like a cedar in Lebanon.\
-{R.} The righteous shall flourish like the palm tree. {/} He will grow like a cedar in Lebanon.\
-{V.} They are planted in the LORD’s house.\
-{R.} He will grow like a cedar in Lebanon.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} The righteous shall flourish like the palm tree. {/} He will grow like a cedar in Lebanon.
+@common holy-men 1
 
 ## opening_canticle_antiphon
 Blessed be the Lord, the God of Israel, for he has visited and redeemed his people.
@@ -356,23 +291,7 @@ Blessed be the Lord, the God of Israel, for he has visited and redeemed his peop
 Blessed be the Lord, the God of Israel, for he has visited and redeemed his people.
 
 ## intercessions
-Let us praise Christ, the source of all holiness, and pray to him\
-//Lord, make us holy.//\\
-
-You called your saints to follow you in every way of life,\
-{**-**} let us serve you in our daily work.\\
-
-You gave them a love that seeks no reward,\
-{**-**} teach us to give without counting the cost.\\
-
-Your saints found you in the poor and the sick,\
-{**-**} open our eyes to see you in our neighbour.\\
-
-They were faithful in small things,\
-{**-**} let us be faithful in the duties of this day.\\
-
-They prayed without ceasing,\
-{**-**} teach us to pray.\\
+@common holy-men 1
 
 ## prayer
 O God, who have made this day honourable for us by the birth of blessed John, give your peoples the grace of spiritual joys, and direct the minds of all the faithful into the way of eternal salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
@@ -413,30 +332,7 @@ O God, who have made this day honourable for us by the birth of blessed John, gi
 # evening-prayer
 
 ## hymn
-The Confessor of Christ, from shore to shore
-Worshipp’d with solemn rite;
-This day went up with joy, his labours o’er,
-To his blest seat in light.
-
-Holy and innocent were all his ways;
-Sweet, temperate, unstain’d;
-His life was prayer,—his every breath was praise,
-While breath to him remain’d.
-
-Ofttimes his merits high in every land,
-In cures have been displayed;
-And still does health return at his command
-To many a frame decay’d.
-
-Therefore to him triumphant praise we pay,
-And yearly songs renew;
-Praying our glorious Saint for us to pray,
-All the long ages through.
-
-To God, of all the centre and the source,
-Be power and glory given;
-Who sways the mighty world through all its course,
-From the bright throne of Heaven.
+@common holy-men 1
 
 ## psalm_1.opening_antiphon
 The LORD says to my Lord, Sit at my right hand.
@@ -516,12 +412,7 @@ Acts 13:23-25
 From this man’s offspring, God has brought salvation to Israel according to his promise, before his coming, when John had first preached the baptism of repentance to Israel. As John was fulfilling his course, he said, ‘What do you suppose that I am? I am not he. But behold, one comes after me, the sandals of whose feet I am not worthy to untie.’
 
 ## responsory
-{V.} Blessed is the man who fears the LORD, {*} who delights greatly in his commandments.\
-{R.} Blessed is the man who fears the LORD, {/} who delights greatly in his commandments.\
-{V.} His righteousness endures forever.\
-{R.} Who delights greatly in his commandments.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Blessed is the man who fears the LORD, {/} who delights greatly in his commandments.
+@common holy-men 1
 
 ## opening_canticle_antiphon
 And you, child, will be called a prophet of the Most High; for you will go before the face of the Lord to prepare his ways.
@@ -530,23 +421,7 @@ And you, child, will be called a prophet of the Most High; for you will go befor
 And you, child, will be called a prophet of the Most High; for you will go before the face of the Lord to prepare his ways.
 
 ## intercessions
-Let us pray to God the Father, who is glorified in the assembly of his saints\
-//Father, hear our prayer.//\\
-
-You made your saints a light for their own time,\
-{**-**} raise up saints in our time also.\\
-
-You blessed the families of your saints,\
-{**-**} bless our homes and those we love.\\
-
-You gave them patience in trials,\
-{**-**} strengthen the sick and the lonely.\\
-
-You led them through the narrow gate,\
-{**-**} guide all who are searching for you.\\
-
-You gave your saints a share in your glory,\
-{**-**} give our departed a place among them.\\
+@common holy-men 1
 
 ## prayer
 O God, who have made this day honourable for us by the birth of blessed John, give your peoples the grace of spiritual joys, and direct the minds of all the faithful into the way of eternal salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

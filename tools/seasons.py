@@ -10,6 +10,9 @@ A season file is written for every psalter week and weekday its key has in the c
 Each file has the propers of the season (hymns, invitatory antiphon, readings, responsories, antiphons
 of the gospel canticles, intercessions, prayer); the psalms are those of the psalter, except in the
 solemnities and feasts (`psalmody: sunday`: the psalms of Sunday of week 1, and Minor Hours of Sunday).
+
+The Commons of the saints named in `commons` of seasons/saints.yaml are written to commons/, and a celebration
+refers to them (`@common <id> <number>`) wherever its text is the same.
 """
 import os
 import re
@@ -51,6 +54,15 @@ def hour_fields(text):
     return out
 
 
+def with_alleluia(text):
+    """An antiphon in Eastertide, exactly as the app writes it (withAlleluia in LiturgyService.kt; the word is
+    the label rubric.alleluia)."""
+    if "allelu" in text.lower():
+        return text
+    body, stop, tail = re.fullmatch(r"(.*?)([.!?;:,]?)(\s*)", text, re.S).groups()
+    return f"{body}, alleluia{'.' if stop in ('', ',', ';', ':') else stop}{tail}"
+
+
 class Builder:
     def __init__(self, g, root, books, usfm_dir, texts_dir, log, files):
         self.g, self.root, self.books, self.usfm_dir, self.texts_dir, self.log = g, root, books, usfm_dir, texts_dir, log
@@ -72,8 +84,19 @@ class Builder:
         self.seasons = {}
         self.alleluia = False
         self.saint = None  # the name said in a prayer of a Common ({name})
+        self.credits = {}  # field as written → the sources of its text
+        self.commons = {}  # Common of the plan → (its id, {hour: [fields]})
 
     # --- texts ---------------------------------------------------------------------------------------
+
+    def credited(self, sources, make):
+        """The fields `make(sources)` gives; their sources are also kept field by field (credits)."""
+        own = set()
+        fields = make(own)
+        for field in fields:
+            self.credits[field] = own
+        sources.update(own)
+        return fields
 
     def segments(self, entry):
         e, lines = propers.entry_ref(entry)
@@ -172,44 +195,103 @@ class Builder:
         self.alleluia = season.get("alleluia", False)
         hymns = dict(season["hymns"], **(hymns or {}))
         collects = collect if isinstance(collect, dict) else {"default": collect}
-        prayer = lambda hour: self.prayer(collects.get(hour, collects["default"]), sources)
+        credited = lambda make: self.credited(sources, make)
+        hymn = lambda hour: credited(lambda s: [f"## hymn\n{self.hymn(hymns[hour], s)}"])
+
+        def psalms(hour):
+            fields = [f"## {n}\n{v}" for n, v in self.sunday_psalms[hour]]
+            self.credits.update((field, {BIBLE}) for field in fields)
+            return fields
+
+        prayer = lambda hour: credited(lambda s: [f"## prayer\n{self.prayer(collects.get(hour, collects['default']), s)}"])
         if daytime:
-            out["invitatory"] = [f"## antiphon\n{self.antiphon(season['invitatory'], sources)}"]
-            oor = [f"## hymn\n{self.hymn(hymns['office-of-readings'], sources)}"]
+            out["invitatory"] = credited(lambda s: [f"## antiphon\n{self.antiphon(season['invitatory'], s)}"])
+            oor = hymn("office-of-readings")
             if psalmody:
-                oor += [f"## {n}\n{v}" for n, v in self.sunday_psalms["office-of-readings"]]
-            oor += self.readings(spec, sources)
-            oor += self.reading_responsories(season, spec, weekday or 0, sources)
-            oor.append(f"## prayer\n{prayer('office-of-readings')}")
+                oor += psalms("office-of-readings")
+            oor += credited(lambda s: self.readings(spec, s))
+            oor += credited(lambda s: self.reading_responsories(season, spec, weekday or 0, s))
+            oor += prayer("office-of-readings")
             out["office-of-readings"] = oor
-            mp = [f"## hymn\n{self.hymn(hymns['morning-prayer'], sources)}"]
+            mp = hymn("morning-prayer")
             if psalmody:
-                mp += [f"## {n}\n{v}" for n, v in self.sunday_psalms["morning-prayer"]]
-            mp += self.short_reading(readings["morning-prayer"], sources)
+                mp += psalms("morning-prayer")
+            mp += credited(lambda s: self.short_reading(readings["morning-prayer"], s))
             mp += self.propers("morning-prayer", season, spec.get("morning-prayer"), weekday, sources)
-            mp.append(f"## prayer\n{prayer('morning-prayer')}")
+            mp += prayer("morning-prayer")
             out["morning-prayer"] = mp
             for hour in ("terce", "sext", "none"):
-                out[hour] = self.short_reading(readings[hour], sources) + [f"## prayer\n{prayer(hour)}"]
+                out[hour] = credited(lambda s: self.short_reading(readings[hour], s)) + prayer(hour)
         if evening:
-            ep = [f"## hymn\n{self.hymn(hymns['evening-prayer'], sources)}"]
+            ep = hymn("evening-prayer")
             if psalmody:
-                ep += [f"## {n}\n{v}" for n, v in self.sunday_psalms["evening-prayer-1" if first_vespers else "evening-prayer"]]
-            ep += self.short_reading(evening["reading"], sources)
+                ep += psalms("evening-prayer-1" if first_vespers else "evening-prayer")
+            ep += credited(lambda s: self.short_reading(evening["reading"], s))
             ep += self.propers("evening-prayer", season, evening.get("antiphon"), weekday, sources)
-            ep.append(f"## prayer\n{self.prayer(evening.get('collect') or collects['default'], sources)}")
+            ep += credited(lambda s: [f"## prayer\n{self.prayer(evening.get('collect') or collects['default'], s)}"])
             out["evening-prayer"] = ep
         return out, sources
 
     def propers(self, hour, season, antiphon, weekday, sources):
-        sources.update([BIBLE, CHOSEN])
-        fields = [f"## responsory\n{propers.responsory(*self.segments(season['responsories'][hour]))}"]
-        if antiphon:
-            text = self.antiphon(antiphon, sources)
-            fields += [f"## opening_canticle_antiphon\n{text}", f"## closing_canticle_antiphon\n{text}"]
-        sets = season["intercessions"][hour]
-        fields.append("## intercessions\n" + propers.intercessions(self.intercessions[sets[(weekday or 0) % len(sets)]]))
-        return fields
+        def responsory(s):
+            s.update([BIBLE, CHOSEN])
+            return [f"## responsory\n{propers.responsory(*self.segments(season['responsories'][hour]))}"]
+
+        def canticle_antiphons(s):
+            text = self.antiphon(antiphon, s)
+            return [f"## opening_canticle_antiphon\n{text}", f"## closing_canticle_antiphon\n{text}"]
+
+        def intercessions(s):
+            s.add(CHOSEN)
+            sets = season["intercessions"][hour]
+            return ["## intercessions\n" + propers.intercessions(self.intercessions[sets[(weekday or 0) % len(sets)]])]
+
+        return self.credited(sources, responsory) + (self.credited(sources, canticle_antiphons) if antiphon else []) \
+            + self.credited(sources, intercessions)
+
+    # --- Commons of the saints -----------------------------------------------------------------------
+
+    def common_files(self, plan):
+        """commons/: the Commons of `commons` of the plan, in its order, with the parts a celebration may
+        take from a Common. In Eastertide they differ by the alleluia of the antiphons only."""
+        for order, (name, common) in enumerate(plan["saints"]["commons"].items(), 1):
+            season = self.season(plan, name)
+            readings = season["short-readings"]["feast"]
+            sources, hours = set(), {}
+            hymn = lambda hour: self.credited(sources, lambda s: [f"## hymn\n{self.hymn(season['hymns'][hour], s)}"])
+            hours["invitatory"] = self.credited(sources, lambda s: [f"## antiphon\n{self.antiphon(season['invitatory'], s)}"])
+            hours["office-of-readings"] = hymn("office-of-readings")
+            for hour in ("morning-prayer", "evening-prayer"):
+                hours[hour] = hymn(hour) + self.credited(sources, lambda s: self.short_reading(readings[hour], s)) \
+                    + self.propers(hour, season, season["antiphons"][hour], 0, sources)
+            self.commons[name] = common["id"], hours
+            path = f"commons/{order:02d}-{common['id']}"
+            self.write(f"{path}.md", [("common", common["id"]), ("name", common["name"]), ("order", order)], hours, sources)
+            easter, sources = {}, set()
+            for hour, fields in hours.items():
+                for field in fields:
+                    title, _, text = field.partition("\n")
+                    if title.endswith("antiphon"):
+                        easter.setdefault(hour, []).append(f"{title}\n{with_alleluia(text)}")
+                        sources |= self.credits[field]
+            self.write(f"{path}-easter.md", [("common", common["id"]), ("season", "easter")], easter, sources)
+
+    def refer(self, name, hours):
+        """The hours of a celebration with references in place of the texts that are the same in its Common `name`;
+        the id of the Common (None without a reference) and the sources of the texts that stay. The same text
+        of the year is also the same in Eastertide: the app adds the alleluia as with_alleluia does."""
+        common, texts = self.commons[name]
+        out, used, sources = {}, None, set()
+        for hour, fields in hours.items():
+            out[hour] = []
+            for field in fields:
+                if field in texts.get(hour, []):
+                    used = common
+                    field = f"{field.partition(chr(10))[0]}\n@common {common} 1"
+                else:
+                    sources |= self.credits[field]
+                out[hour].append(field)
+        return out, used, sources
 
     # --- files ---------------------------------------------------------------------------------------
 
@@ -286,6 +368,14 @@ class Builder:
             out["night-prayer"] = merge(psalter_day(1, k["night-prayer"][weekday])["night-prayer"], [])
         return out
 
+    def write_celebration(self, path, meta, hours, sources, c):
+        """The file of the celebration `c`, with references to its Common (`common`) if that is in commons/."""
+        if c.get("common") in self.commons:
+            hours, common, kept = self.refer(c["common"], hours)
+            if common:
+                meta, sources = meta + [("commons", [common])], kept
+        self.write(path, meta, hours, sources)
+
     def celebrations(self, plan):
         for c in plan.get("celebrations", []):
             season = self.season(plan, c["season"])
@@ -307,7 +397,7 @@ class Builder:
                 hours["office-of-readings"] = [f for f in hours["office-of-readings"]
                                                if not f.startswith("## big_reading_1.")]
             meta = [("date", f'"{c["date"]}"'), ("order", c.get("order", 1)), ("name", c["name"]), ("rank", rank or '""')]
-            self.write(f"sanctorale/{month:02d}/{c['date']}-{slug}.md", meta, hours, sources)
+            self.write_celebration(f"sanctorale/{month:02d}/{c['date']}-{slug}.md", meta, hours, sources, c)
             if c.get("rule"):
                 # replaces-feria is looked up by the name alone
                 rule = {"name": c["name"], "rule": c["rule"]} if c["rule"] == "replaces-feria" else \
@@ -328,7 +418,7 @@ class Builder:
                                           {"reading": eve["short-reading"], "antiphon": eve.get("evening-prayer"),
                                            "collect": None}, True, psalmody, c.get("hymns"))
                 meta = [("date", f'"{eve_date}"'), ("order", c.get("order", 1)), ("name", c["name"]), ("rank", rank)]
-                self.write(f"sanctorale/{d.month:02d}/{eve_date}-{slug}.md", meta, hours, sources)
+                self.write_celebration(f"sanctorale/{d.month:02d}/{eve_date}-{slug}.md", meta, hours, sources, c)
 
     def saints(self, plan):
         """The Proper of Saints (`saints` of seasons/saints.yaml): each celebration of `calendar` takes from
@@ -401,6 +491,9 @@ class Builder:
 
 def build(g, root, books, usfm_dir, texts_dir, log, files):
     b = Builder(g, root, books, usfm_dir, texts_dir, log, files)
+    saints = load(root, "seasons/saints.yaml")
+    b.seasons.update(saints["seasons"])
+    b.common_files(saints)  # before the celebrations, which refer to them
     for path in PLANS:
         plan = load(root, path)
         b.works.update(plan.get("works", {}))

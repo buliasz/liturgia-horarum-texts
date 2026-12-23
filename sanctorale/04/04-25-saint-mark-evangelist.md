@@ -3,11 +3,12 @@ date: "04-25"
 order: 1
 name: SAINT MARK, EVANGELIST
 rank: feast
+commons:
+  - apostles
 source:
   - catholic-resources-office-of-readings
   - catholic-resources-short-readings
   - lightfoot-apostolic-fathers
-  - lyra-catholica-1849
   - translations-from-the-latin
   - world-english-bible-catholic
   - written-for-this-repository
@@ -16,35 +17,12 @@ source:
 # invitatory
 
 ## antiphon
-Their voice has gone out through all the earth, their words to the end of the world.
+@common apostles 1
 
 # office-of-readings
 
 ## hymn
-The Lord’s eternal gifts,
-Th’ Apostles’ mighty praise,
-Their victories, and high reward,
-Sing we in joyful lays.
-
-Lords of the Churches they;
-Triumphant Chiefs of war;
-Brave Soldiers of the Heavenly Court;
-True lights for evermore.
-
-Theirs was the Saints’ high Faith;
-And quenchless Hope’s pure glow;
-And perfect Charity, which laid
-The world’s fell tyrant low.
-
-In them the Father shone;
-In them the Son o’ercame;
-In them the Holy Spirit wrought,
-And fill’d their hearts with flame.
-
-To God, the Father, Son,
-And Spirit, glory be;
-As was, and is, and shall be so,
-Through all eternity.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 Blessed is the man who doesn’t walk in the counsel of the wicked.
@@ -181,35 +159,7 @@ O God, who raised up blessed Mark your Evangelist by the grace of preaching the 
 # morning-prayer
 
 ## hymn
-Now let the earth with joy resound,
-And highest Heav’n re-echo round;
-Nor Heav’n nor earth too high can raise
-The great Apostles’ glorious praise.
-
-O ye who, thron’d in glory dread,
-Shall judge the living and the dead!
-Lights of the world for evermore!
-To you the suppliant prayer we pour.
-
-Ye close the sacred gates on high;
-At your command apart they fly:
-Oh! loose us from the guilty chain
-We strive to break, and strive in vain.
-
-Sickness and health your voice obey;
-At your command they go or stay:
-Oh, then from sin our souls restore;
-Increase our virtues more and more.
-
-So when the world is at its end,
-And Christ to Judgment shall descend,
-May we be call’d those joys to see
-Prepar’d from all eternity.
-
-Praise to the Father, with the Son,
-And Holy Spirit, Three in One;
-As ever was in ages past,
-And shall be so while ages last.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 God, you are my God. I will earnestly seek you.
@@ -322,12 +272,7 @@ Praise the LORD! Sing to the LORD a new song.
 Now I declare to you, brothers, the Good News which I preached to you, which also you received, in which you also stand, by which also you are saved, if you hold firmly the word which I preached to you—unless you believed in vain. For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures.
 
 ## responsory
-{V.} Their voice has gone out through all the earth, {*} their words to the end of the world.\
-{R.} Their voice has gone out through all the earth, {/} their words to the end of the world.\
-{V.} Day after day they pour out speech.\
-{R.} Their words to the end of the world.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Their voice has gone out through all the earth, {/} their words to the end of the world.
+@common apostles 1
 
 ## opening_canticle_antiphon
 He said to them, Go into all the world and preach the Good News to the whole creation.
@@ -336,23 +281,7 @@ He said to them, Go into all the world and preach the Good News to the whole cre
 He said to them, Go into all the world and preach the Good News to the whole creation.
 
 ## intercessions
-Let us pray to Christ, who built his Church on the foundation of the apostles\
-//Lord, keep your Church in your truth.//\\
-
-You called the apostles to follow you,\
-{**-**} give us the grace to answer your call today.\\
-
-You sent them to make disciples of all nations,\
-{**-**} let your Gospel reach every people.\\
-
-You gave them power to forgive sins,\
-{**-**} let all who are burdened find your mercy.\\
-
-You prayed that their faith might not fail,\
-{**-**} strengthen those who doubt and those who are tempted.\\
-
-The apostles bore witness to your resurrection,\
-{**-**} make us witnesses of your life in our work.\\
+@common apostles 1
 
 ## prayer
 O God, who raised up blessed Mark your Evangelist by the grace of preaching the Gospel, grant, we pray, that we may always profit by his teaching and be defended by his prayer. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
@@ -393,35 +322,7 @@ O God, who raised up blessed Mark your Evangelist by the grace of preaching the 
 # evening-prayer
 
 ## hymn
-Now let the earth with joy resound,
-And highest Heav’n re-echo round;
-Nor Heav’n nor earth too high can raise
-The great Apostles’ glorious praise.
-
-O ye who, thron’d in glory dread,
-Shall judge the living and the dead!
-Lights of the world for evermore!
-To you the suppliant prayer we pour.
-
-Ye close the sacred gates on high;
-At your command apart they fly:
-Oh! loose us from the guilty chain
-We strive to break, and strive in vain.
-
-Sickness and health your voice obey;
-At your command they go or stay:
-Oh, then from sin our souls restore;
-Increase our virtues more and more.
-
-So when the world is at its end,
-And Christ to Judgment shall descend,
-May we be call’d those joys to see
-Prepar’d from all eternity.
-
-Praise to the Father, with the Son,
-And Holy Spirit, Three in One;
-As ever was in ages past,
-And shall be so while ages last.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 The LORD says to my Lord, Sit at my right hand.
@@ -501,12 +402,7 @@ Col 1:3-6a
 We give thanks to God the Father of our Lord Jesus Christ, praying always for you, having heard of your faith in Christ Jesus and of the love which you have toward all the saints, because of the hope which is laid up for you in the heavens, of which you heard before in the word of the truth of the Good News which has come to you, even as it is in all the world and is bearing fruit and growing, as it does in you also, since the day you heard and knew the grace of God in truth.
 
 ## responsory
-{V.} Your sons will take the place of your fathers. {*} You shall make them princes in all the earth.\
-{R.} Your sons will take the place of your fathers. {/} You shall make them princes in all the earth.\
-{V.} With gladness and rejoicing they shall be led.\
-{R.} You shall make them princes in all the earth.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Your sons will take the place of your fathers. {/} You shall make them princes in all the earth.
+@common apostles 1
 
 ## opening_canticle_antiphon
 They went out and preached everywhere, the Lord working with them and confirming the word by the signs that followed. Amen.
@@ -515,23 +411,7 @@ They went out and preached everywhere, the Lord working with them and confirming
 They went out and preached everywhere, the Lord working with them and confirming the word by the signs that followed. Amen.
 
 ## intercessions
-Let us pray to God the Father, who has given us the faith of the apostles\
-//Lord, gather your people in one.//\\
-
-You made the apostles shepherds of your flock,\
-{**-**} bless our bishops and all who serve your people.\\
-
-You kept the apostles one in prayer and in the breaking of bread,\
-{**-**} heal the divisions among Christians.\\
-
-You gave them courage in persecution,\
-{**-**} strengthen those who suffer for the name of Jesus.\\
-
-You sent them out poor and trusting,\
-{**-**} make your Church free from the love of riches.\\
-
-You opened the gates of heaven to the apostles,\
-{**-**} open them also to our departed.\\
+@common apostles 1
 
 ## prayer
 O God, who raised up blessed Mark your Evangelist by the grace of preaching the Gospel, grant, we pray, that we may always profit by his teaching and be defended by his prayer. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

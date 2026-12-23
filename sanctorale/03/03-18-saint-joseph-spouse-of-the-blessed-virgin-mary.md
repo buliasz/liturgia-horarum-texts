@@ -3,6 +3,8 @@ date: "03-18"
 order: 1
 name: SAINT JOSEPH, SPOUSE OF THE BLESSED VIRGIN MARY
 rank: solemnity
+commons:
+  - holy-men
 source:
   - catholic-resources-short-readings
   - lyra-catholica-1849
@@ -131,12 +133,7 @@ Col 3:23-24
 And whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.
 
 ## responsory
-{V.} Blessed is the man who fears the LORD, {*} who delights greatly in his commandments.\
-{R.} Blessed is the man who fears the LORD, {/} who delights greatly in his commandments.\
-{V.} His righteousness endures forever.\
-{R.} Who delights greatly in his commandments.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Blessed is the man who fears the LORD, {/} who delights greatly in his commandments.
+@common holy-men 1
 
 ## opening_canticle_antiphon
 But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit.
@@ -145,23 +142,7 @@ But when he thought about these things, behold, an angel of the Lord appeared to
 But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit.
 
 ## intercessions
-Let us pray to God the Father, who is glorified in the assembly of his saints\
-//Father, hear our prayer.//\\
-
-You made your saints a light for their own time,\
-{**-**} raise up saints in our time also.\\
-
-You blessed the families of your saints,\
-{**-**} bless our homes and those we love.\\
-
-You gave them patience in trials,\
-{**-**} strengthen the sick and the lonely.\\
-
-You led them through the narrow gate,\
-{**-**} guide all who are searching for you.\\
-
-You gave your saints a share in your glory,\
-{**-**} give our departed a place among them.\\
+@common holy-men 1
 
 ## prayer
 May we be helped, O Lord, we pray, by the merits of the Spouse of your most holy Mother, that what our own strength cannot obtain may be given us by his intercession. Who live and reign with God the Father in the unity of the Holy Spirit, God, for ever and ever. Amen.

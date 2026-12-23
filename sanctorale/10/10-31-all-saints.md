@@ -3,6 +3,8 @@ date: "10-31"
 order: 1
 name: ALL SAINTS
 rank: solemnity
+commons:
+  - holy-men
 source:
   - catholic-resources-short-readings
   - lyra-catholica-1849
@@ -155,23 +157,7 @@ Saying, “Amen! Blessing, glory, wisdom, thanksgiving, honor, power, and might,
 Saying, “Amen! Blessing, glory, wisdom, thanksgiving, honor, power, and might, be to our God forever and ever! Amen.”
 
 ## intercessions
-Let us pray to God the Father, who is glorified in the assembly of his saints\
-//Father, hear our prayer.//\\
-
-You made your saints a light for their own time,\
-{**-**} raise up saints in our time also.\\
-
-You blessed the families of your saints,\
-{**-**} bless our homes and those we love.\\
-
-You gave them patience in trials,\
-{**-**} strengthen the sick and the lonely.\\
-
-You led them through the narrow gate,\
-{**-**} guide all who are searching for you.\\
-
-You gave your saints a share in your glory,\
-{**-**} give our departed a place among them.\\
+@common holy-men 1
 
 ## prayer
 Almighty, everlasting God, who have granted us to honour in one feast the merits of all your Saints, grant us, we pray, the abundance of your mercy for which we long, through the prayers of so many intercessors. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

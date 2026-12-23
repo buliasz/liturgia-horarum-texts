@@ -3,6 +3,8 @@ date: "11-01"
 order: 1
 name: ALL SAINTS
 rank: solemnity
+commons:
+  - holy-men
 source:
   - catholic-resources-office-of-readings
   - catholic-resources-short-readings
@@ -352,23 +354,7 @@ After these things I looked, and behold, a great multitude which no man could co
 After these things I looked, and behold, a great multitude which no man could count, out of every nation and of all tribes, peoples, and languages, standing before the throne and before the Lamb, dressed in white robes, with palm branches in their hands.
 
 ## intercessions
-Let us praise Christ, the source of all holiness, and pray to him\
-//Lord, make us holy.//\\
-
-You called your saints to follow you in every way of life,\
-{**-**} let us serve you in our daily work.\\
-
-You gave them a love that seeks no reward,\
-{**-**} teach us to give without counting the cost.\\
-
-Your saints found you in the poor and the sick,\
-{**-**} open our eyes to see you in our neighbour.\\
-
-They were faithful in small things,\
-{**-**} let us be faithful in the duties of this day.\\
-
-They prayed without ceasing,\
-{**-**} teach us to pray.\\
+@common holy-men 1
 
 ## prayer
 Almighty, everlasting God, who have granted us to honour in one feast the merits of all your Saints, grant us, we pray, the abundance of your mercy for which we long, through the prayers of so many intercessors. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
@@ -536,23 +522,7 @@ Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.
 Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.
 
 ## intercessions
-Let us pray to God the Father, who is glorified in the assembly of his saints\
-//Father, hear our prayer.//\\
-
-You made your saints a light for their own time,\
-{**-**} raise up saints in our time also.\\
-
-You blessed the families of your saints,\
-{**-**} bless our homes and those we love.\\
-
-You gave them patience in trials,\
-{**-**} strengthen the sick and the lonely.\\
-
-You led them through the narrow gate,\
-{**-**} guide all who are searching for you.\\
-
-You gave your saints a share in your glory,\
-{**-**} give our departed a place among them.\\
+@common holy-men 1
 
 ## prayer
 Almighty, everlasting God, who have granted us to honour in one feast the merits of all your Saints, grant us, we pray, the abundance of your mercy for which we long, through the prayers of so many intercessors. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

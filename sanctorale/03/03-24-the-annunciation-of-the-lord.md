@@ -3,9 +3,10 @@ date: "03-24"
 order: 1
 name: THE ANNUNCIATION OF THE LORD
 rank: solemnity
+commons:
+  - mary
 source:
   - catholic-resources-short-readings
-  - lyra-catholica-1849
   - translations-from-the-latin
   - world-english-bible-catholic
   - written-for-this-repository
@@ -14,40 +15,7 @@ source:
 # evening-prayer
 
 ## hymn
-Gentle Star of ocean!
-Portal of the sky!
-Ever Virgin Mother
-Of the Lord most High!
-
-Oh! by Gabriel’s Ave,
-Utter’d long ago,
-Eva’s name reversing,
-Stablish peace below.
-
-Break the captive’s fetters;
-Light on blindness pour;
-All our ills expelling,
-Every bliss implore.
-
-Shew thyself a Mother;
-Offer Him our sighs,
-Who for us Incarnate
-Did not thee despise.
-
-Virgin of all Virgins!
-To thy shelter take us;
-Gentlest of the gentle!
-Chaste and gentle make us.
-
-Still as on we journey,
-Help our weak endeavour;
-Till with thee and Jesus
-We rejoice for ever.
-
-Through the highest Heaven,
-To the Almighty Three,
-Father, Son, and Spirit,
-One same glory be.
+@common mary 1
 
 ## psalm_1.opening_antiphon
 LORD, I have called on you. Come to me quickly!
@@ -141,12 +109,7 @@ Who, existing in the form of God, didn’t consider equality with God a thing to
 That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched, concerning the Word of life (and the life was revealed, and we have seen, and testify, and declare to you the life, the eternal life, which was with the Father, and was revealed to us).
 
 ## responsory
-{V.} The princess inside is all glorious. {*} Her clothing is interwoven with gold.\
-{R.} The princess inside is all glorious. {/} Her clothing is interwoven with gold.\
-{V.} She shall be led to the king in embroidered work.\
-{R.} Her clothing is interwoven with gold.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} The princess inside is all glorious. {/} Her clothing is interwoven with gold.
+@common mary 1
 
 ## opening_canticle_antiphon
 Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Jesus.’.
@@ -155,23 +118,7 @@ Behold, you will conceive in your womb and give birth to a son, and shall name h
 Behold, you will conceive in your womb and give birth to a son, and shall name him ‘Jesus.’.
 
 ## intercessions
-Let us give thanks to God the Father, who looked upon the lowliness of his handmaid, and say\
-//Father, show us your mercy.//\\
-
-You did great things for the Virgin Mary,\
-{**-**} do great things also in your Church.\\
-
-You cast down the mighty and lift up the lowly,\
-{**-**} raise up the poor and those who have no voice.\\
-
-You filled the hungry with good things,\
-{**-**} feed all who lack their daily bread.\\
-
-Mary waited with the apostles for the Holy Spirit,\
-{**-**} send your Spirit on all who pray together.\\
-
-You took Mary into your glory,\
-{**-**} bring our departed brothers and sisters into your presence.\\
+@common mary 1
 
 ## prayer
 O God, who willed that your Word should take flesh, at the message of an Angel, in the womb of the Blessed Virgin Mary, grant to us who pray to you that we, who believe her to be truly the Mother of God, may be helped by her intercession with you. Through the same Jesus Christ, your Son, our Lord, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

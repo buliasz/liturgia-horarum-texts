@@ -3,10 +3,10 @@ date: "11-18"
 order: 1
 name: THE DEDICATION OF THE BASILICAS OF SAINTS PETER AND PAUL, APOSTLES
 rank: optional-memorial
+commons:
+  - apostles
 source:
   - catholic-resources-office-of-readings
-  - catholic-resources-short-readings
-  - lyra-catholica-1849
   - nicene-post-nicene-fathers
   - translations-from-the-latin
   - world-english-bible-catholic
@@ -16,35 +16,12 @@ source:
 # invitatory
 
 ## antiphon
-Their voice has gone out through all the earth, their words to the end of the world.
+@common apostles 1
 
 # office-of-readings
 
 ## hymn
-The Lord’s eternal gifts,
-Th’ Apostles’ mighty praise,
-Their victories, and high reward,
-Sing we in joyful lays.
-
-Lords of the Churches they;
-Triumphant Chiefs of war;
-Brave Soldiers of the Heavenly Court;
-True lights for evermore.
-
-Theirs was the Saints’ high Faith;
-And quenchless Hope’s pure glow;
-And perfect Charity, which laid
-The world’s fell tyrant low.
-
-In them the Father shone;
-In them the Son o’ercame;
-In them the Holy Spirit wrought,
-And fill’d their hearts with flame.
-
-To God, the Father, Son,
-And Spirit, glory be;
-As was, and is, and shall be so,
-Through all eternity.
+@common apostles 1
 
 ## big_reading_2.title
 From a sermon on the feast of the Apostles Peter and Paul by Saint Leo the Great, pope
@@ -69,74 +46,25 @@ O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, g
 # morning-prayer
 
 ## hymn
-Now let the earth with joy resound,
-And highest Heav’n re-echo round;
-Nor Heav’n nor earth too high can raise
-The great Apostles’ glorious praise.
-
-O ye who, thron’d in glory dread,
-Shall judge the living and the dead!
-Lights of the world for evermore!
-To you the suppliant prayer we pour.
-
-Ye close the sacred gates on high;
-At your command apart they fly:
-Oh! loose us from the guilty chain
-We strive to break, and strive in vain.
-
-Sickness and health your voice obey;
-At your command they go or stay:
-Oh, then from sin our souls restore;
-Increase our virtues more and more.
-
-So when the world is at its end,
-And Christ to Judgment shall descend,
-May we be call’d those joys to see
-Prepar’d from all eternity.
-
-Praise to the Father, with the Son,
-And Holy Spirit, Three in One;
-As ever was in ages past,
-And shall be so while ages last.
+@common apostles 1
 
 ## reading_address
-Eph 2:19-20
+@common apostles 1
 
 ## reading
-So then you are no longer strangers and foreigners, but you are fellow citizens with the saints and of the household of God, being built on the foundation of the apostles and prophets, Christ Jesus himself being the chief cornerstone.
+@common apostles 1
 
 ## responsory
-{V.} Their voice has gone out through all the earth, {*} their words to the end of the world.\
-{R.} Their voice has gone out through all the earth, {/} their words to the end of the world.\
-{V.} Day after day they pour out speech.\
-{R.} Their words to the end of the world.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Their voice has gone out through all the earth, {/} their words to the end of the world.
+@common apostles 1
 
 ## opening_canticle_antiphon
-You didn’t choose me, but I chose you and appointed you, that you should go and bear fruit, and that your fruit should remain; that whatever you will ask of the Father in my name, he may give it to you.
+@common apostles 1
 
 ## closing_canticle_antiphon
-You didn’t choose me, but I chose you and appointed you, that you should go and bear fruit, and that your fruit should remain; that whatever you will ask of the Father in my name, he may give it to you.
+@common apostles 1
 
 ## intercessions
-Let us pray to Christ, who built his Church on the foundation of the apostles\
-//Lord, keep your Church in your truth.//\\
-
-You called the apostles to follow you,\
-{**-**} give us the grace to answer your call today.\\
-
-You sent them to make disciples of all nations,\
-{**-**} let your Gospel reach every people.\\
-
-You gave them power to forgive sins,\
-{**-**} let all who are burdened find your mercy.\\
-
-You prayed that their faith might not fail,\
-{**-**} strengthen those who doubt and those who are tempted.\\
-
-The apostles bore witness to your resurrection,\
-{**-**} make us witnesses of your life in our work.\\
+@common apostles 1
 
 ## prayer
 O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, grant to your Church to follow in all things the teaching of those through whom she received the beginning of her faith. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
@@ -144,74 +72,25 @@ O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, g
 # evening-prayer
 
 ## hymn
-Now let the earth with joy resound,
-And highest Heav’n re-echo round;
-Nor Heav’n nor earth too high can raise
-The great Apostles’ glorious praise.
-
-O ye who, thron’d in glory dread,
-Shall judge the living and the dead!
-Lights of the world for evermore!
-To you the suppliant prayer we pour.
-
-Ye close the sacred gates on high;
-At your command apart they fly:
-Oh! loose us from the guilty chain
-We strive to break, and strive in vain.
-
-Sickness and health your voice obey;
-At your command they go or stay:
-Oh, then from sin our souls restore;
-Increase our virtues more and more.
-
-So when the world is at its end,
-And Christ to Judgment shall descend,
-May we be call’d those joys to see
-Prepar’d from all eternity.
-
-Praise to the Father, with the Son,
-And Holy Spirit, Three in One;
-As ever was in ages past,
-And shall be so while ages last.
+@common apostles 1
 
 ## reading_address
-Eph 4:11-13
+@common apostles 1
 
 ## reading
-He gave some to be apostles; and some, prophets; and some, evangelists; and some, shepherds and teachers; for the perfecting of the saints, to the work of serving, to the building up of the body of Christ, until we all attain to the unity of the faith and of the knowledge of the Son of God, to a full grown man, to the measure of the stature of the fullness of Christ.
+@common apostles 1
 
 ## responsory
-{V.} Your sons will take the place of your fathers. {*} You shall make them princes in all the earth.\
-{R.} Your sons will take the place of your fathers. {/} You shall make them princes in all the earth.\
-{V.} With gladness and rejoicing they shall be led.\
-{R.} You shall make them princes in all the earth.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Your sons will take the place of your fathers. {/} You shall make them princes in all the earth.
+@common apostles 1
 
 ## opening_canticle_antiphon
-No longer do I call you servants, for the servant doesn’t know what his lord does. But I have called you friends, for everything that I heard from my Father, I have made known to you.
+@common apostles 1
 
 ## closing_canticle_antiphon
-No longer do I call you servants, for the servant doesn’t know what his lord does. But I have called you friends, for everything that I heard from my Father, I have made known to you.
+@common apostles 1
 
 ## intercessions
-Let us pray to God the Father, who has given us the faith of the apostles\
-//Lord, gather your people in one.//\\
-
-You made the apostles shepherds of your flock,\
-{**-**} bless our bishops and all who serve your people.\\
-
-You kept the apostles one in prayer and in the breaking of bread,\
-{**-**} heal the divisions among Christians.\\
-
-You gave them courage in persecution,\
-{**-**} strengthen those who suffer for the name of Jesus.\\
-
-You sent them out poor and trusting,\
-{**-**} make your Church free from the love of riches.\\
-
-You opened the gates of heaven to the apostles,\
-{**-**} open them also to our departed.\\
+@common apostles 1
 
 ## prayer
 O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, grant to your Church to follow in all things the teaching of those through whom she received the beginning of her faith. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

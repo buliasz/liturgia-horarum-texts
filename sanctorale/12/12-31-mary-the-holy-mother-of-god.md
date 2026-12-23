@@ -3,8 +3,9 @@ date: "12-31"
 order: 1
 name: MARY, THE HOLY MOTHER OF GOD
 rank: solemnity
+commons:
+  - mary
 source:
-  - catholic-resources-short-readings
   - lyra-catholica-1849
   - translations-from-the-latin
   - world-english-bible-catholic
@@ -135,10 +136,10 @@ and that every tongue should confess that Jesus Christ is Lord, to the glory of 
 Who, existing in the form of God, didn’t consider equality with God a thing to be grasped.
 
 ## reading_address
-Gal 4:4-5
+@common mary 1
 
 ## reading
-But when the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law, that we might receive the adoption as children.
+@common mary 1
 
 ## responsory
 {V.} The LORD said to me, You are my son. {*} Today I have become your father.\

@@ -16,6 +16,9 @@
 #   short readings of the index of catholic-resources.org (where it names none, chosen for this repository),
 #   the first reading of the Office of Readings (index of catholic-resources.org), verses of the Psalms and
 #   antiphons from the Gospels chosen for this repository;
+# - `commons`: the Commons written to commons/ (their ids there and their names, in the order of the app): the
+#   celebrations refer to them (`@common <id> <number>`) instead of repeating their texts. The Common of the
+#   Dedication and that of the Dead are not among them: only one celebration uses each;
 # - `readings`: the second readings of the Office of Readings of each Common, read in turn by the
 #   celebrations that have none of their own: the Apostolic Fathers and the Fathers of the Church chosen
 #   for this repository, as the proper ones (`second` of a celebration), where the index of
@@ -237,6 +240,19 @@ seasons:
       evening-prayer: {ref: Ps 149:4-5, lines: [3, 4, 1]}
 
 saints:
+  commons:
+    common-bvm: {id: mary, name: Common of the Blessed Virgin Mary}
+    common-apostles: {id: apostles, name: Common of Apostles}
+    common-martyrs: {id: martyrs, name: Common of Martyrs}
+    common-martyr: {id: martyr, name: Common of One Martyr}
+    common-virgin-martyr: {id: virgin-martyr, name: Common of a Virgin Martyr}
+    common-pastors: {id: pastors, name: Common of Pastors}
+    common-priests: {id: priests, name: Common of Priests}
+    common-doctors: {id: doctors, name: Common of Doctors of the Church}
+    common-virgins: {id: virgins, name: Common of Virgins}
+    common-holy-men: {id: holy-men, name: Common of Holy Men}
+    common-holy-women: {id: holy-women, name: Common of Holy Women}
+    common-angels: {id: angels, name: Common of Angels}
   readings:
     common-bvm:
       - {work: irenaeus-5-19, sections: "1", address: "5, 19, 1"}

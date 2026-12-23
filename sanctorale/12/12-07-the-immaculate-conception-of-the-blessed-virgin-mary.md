@@ -3,9 +3,10 @@ date: "12-07"
 order: 1
 name: THE IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY
 rank: solemnity
+commons:
+  - mary
 source:
   - catholic-resources-short-readings
-  - lyra-catholica-1849
   - translations-from-the-latin
   - world-english-bible-catholic
   - written-for-this-repository
@@ -14,40 +15,7 @@ source:
 # evening-prayer
 
 ## hymn
-Gentle Star of ocean!
-Portal of the sky!
-Ever Virgin Mother
-Of the Lord most High!
-
-Oh! by Gabriel’s Ave,
-Utter’d long ago,
-Eva’s name reversing,
-Stablish peace below.
-
-Break the captive’s fetters;
-Light on blindness pour;
-All our ills expelling,
-Every bliss implore.
-
-Shew thyself a Mother;
-Offer Him our sighs,
-Who for us Incarnate
-Did not thee despise.
-
-Virgin of all Virgins!
-To thy shelter take us;
-Gentlest of the gentle!
-Chaste and gentle make us.
-
-Still as on we journey,
-Help our weak endeavour;
-Till with thee and Jesus
-We rejoice for ever.
-
-Through the highest Heaven,
-To the Almighty Three,
-Father, Son, and Spirit,
-One same glory be.
+@common mary 1
 
 ## psalm_1.opening_antiphon
 LORD, I have called on you. Come to me quickly!
@@ -141,12 +109,7 @@ Rom 8:29-30
 For whom he foreknew, he also predestined to be conformed to the image of his Son, that he might be the firstborn among many brothers. Whom he predestined, those he also called. Whom he called, those he also justified. Whom he justified, those he also glorified.
 
 ## responsory
-{V.} The princess inside is all glorious. {*} Her clothing is interwoven with gold.\
-{R.} The princess inside is all glorious. {/} Her clothing is interwoven with gold.\
-{V.} She shall be led to the king in embroidered work.\
-{R.} Her clothing is interwoven with gold.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} The princess inside is all glorious. {/} Her clothing is interwoven with gold.
+@common mary 1
 
 ## opening_canticle_antiphon
 The angel said to her, Don’t be afraid, Mary, for you have found favor with God.
@@ -155,23 +118,7 @@ The angel said to her, Don’t be afraid, Mary, for you have found favor with Go
 The angel said to her, Don’t be afraid, Mary, for you have found favor with God.
 
 ## intercessions
-Let us give thanks to God the Father, who looked upon the lowliness of his handmaid, and say\
-//Father, show us your mercy.//\\
-
-You did great things for the Virgin Mary,\
-{**-**} do great things also in your Church.\\
-
-You cast down the mighty and lift up the lowly,\
-{**-**} raise up the poor and those who have no voice.\\
-
-You filled the hungry with good things,\
-{**-**} feed all who lack their daily bread.\\
-
-Mary waited with the apostles for the Holy Spirit,\
-{**-**} send your Spirit on all who pray together.\\
-
-You took Mary into your glory,\
-{**-**} bring our departed brothers and sisters into your presence.\\
+@common mary 1
 
 ## prayer
 O God, who by the Immaculate Conception of the Virgin prepared a worthy dwelling for your Son, we pray that, as by the foreseen death of that same Son you preserved her from every stain, so you may grant us also, through her intercession, to come to you made clean. Through the same Jesus Christ, your Son, our Lord, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

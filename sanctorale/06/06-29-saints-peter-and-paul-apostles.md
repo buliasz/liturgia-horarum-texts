@@ -3,10 +3,11 @@ date: "06-29"
 order: 1
 name: SAINTS PETER AND PAUL, APOSTLES
 rank: solemnity
+commons:
+  - apostles
 source:
   - catholic-resources-office-of-readings
   - catholic-resources-short-readings
-  - lyra-catholica-1849
   - nicene-post-nicene-fathers
   - translations-from-the-latin
   - world-english-bible-catholic
@@ -16,35 +17,12 @@ source:
 # invitatory
 
 ## antiphon
-Their voice has gone out through all the earth, their words to the end of the world.
+@common apostles 1
 
 # office-of-readings
 
 ## hymn
-The Lord’s eternal gifts,
-Th’ Apostles’ mighty praise,
-Their victories, and high reward,
-Sing we in joyful lays.
-
-Lords of the Churches they;
-Triumphant Chiefs of war;
-Brave Soldiers of the Heavenly Court;
-True lights for evermore.
-
-Theirs was the Saints’ high Faith;
-And quenchless Hope’s pure glow;
-And perfect Charity, which laid
-The world’s fell tyrant low.
-
-In them the Father shone;
-In them the Son o’ercame;
-In them the Holy Spirit wrought,
-And fill’d their hearts with flame.
-
-To God, the Father, Son,
-And Spirit, glory be;
-As was, and is, and shall be so,
-Through all eternity.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 Blessed is the man who doesn’t walk in the counsel of the wicked.
@@ -178,35 +156,7 @@ O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, g
 # morning-prayer
 
 ## hymn
-Now let the earth with joy resound,
-And highest Heav’n re-echo round;
-Nor Heav’n nor earth too high can raise
-The great Apostles’ glorious praise.
-
-O ye who, thron’d in glory dread,
-Shall judge the living and the dead!
-Lights of the world for evermore!
-To you the suppliant prayer we pour.
-
-Ye close the sacred gates on high;
-At your command apart they fly:
-Oh! loose us from the guilty chain
-We strive to break, and strive in vain.
-
-Sickness and health your voice obey;
-At your command they go or stay:
-Oh, then from sin our souls restore;
-Increase our virtues more and more.
-
-So when the world is at its end,
-And Christ to Judgment shall descend,
-May we be call’d those joys to see
-Prepar’d from all eternity.
-
-Praise to the Father, with the Son,
-And Holy Spirit, Three in One;
-As ever was in ages past,
-And shall be so while ages last.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 God, you are my God. I will earnestly seek you.
@@ -319,12 +269,7 @@ Praise the LORD! Sing to the LORD a new song.
 But because you are partakers of Christ’s sufferings, rejoice, that at the revelation of his glory you also may rejoice with exceeding joy. If you are insulted for the name of Christ, you are blessed, because the Spirit of glory and of God rests on you. On their part he is blasphemed, but on your part he is glorified.
 
 ## responsory
-{V.} Their voice has gone out through all the earth, {*} their words to the end of the world.\
-{R.} Their voice has gone out through all the earth, {/} their words to the end of the world.\
-{V.} Day after day they pour out speech.\
-{R.} Their words to the end of the world.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Their voice has gone out through all the earth, {/} their words to the end of the world.
+@common apostles 1
 
 ## opening_canticle_antiphon
 Simon Peter answered, You are the Christ, the Son of the living God. Jesus answered him, Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.
@@ -333,23 +278,7 @@ Simon Peter answered, You are the Christ, the Son of the living God. Jesus answe
 Simon Peter answered, You are the Christ, the Son of the living God. Jesus answered him, Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.
 
 ## intercessions
-Let us pray to Christ, who built his Church on the foundation of the apostles\
-//Lord, keep your Church in your truth.//\\
-
-You called the apostles to follow you,\
-{**-**} give us the grace to answer your call today.\\
-
-You sent them to make disciples of all nations,\
-{**-**} let your Gospel reach every people.\\
-
-You gave them power to forgive sins,\
-{**-**} let all who are burdened find your mercy.\\
-
-You prayed that their faith might not fail,\
-{**-**} strengthen those who doubt and those who are tempted.\\
-
-The apostles bore witness to your resurrection,\
-{**-**} make us witnesses of your life in our work.\\
+@common apostles 1
 
 ## prayer
 O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, grant to your Church to follow in all things the teaching of those through whom she received the beginning of her faith. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
@@ -390,35 +319,7 @@ O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, g
 # evening-prayer
 
 ## hymn
-Now let the earth with joy resound,
-And highest Heav’n re-echo round;
-Nor Heav’n nor earth too high can raise
-The great Apostles’ glorious praise.
-
-O ye who, thron’d in glory dread,
-Shall judge the living and the dead!
-Lights of the world for evermore!
-To you the suppliant prayer we pour.
-
-Ye close the sacred gates on high;
-At your command apart they fly:
-Oh! loose us from the guilty chain
-We strive to break, and strive in vain.
-
-Sickness and health your voice obey;
-At your command they go or stay:
-Oh, then from sin our souls restore;
-Increase our virtues more and more.
-
-So when the world is at its end,
-And Christ to Judgment shall descend,
-May we be call’d those joys to see
-Prepar’d from all eternity.
-
-Praise to the Father, with the Son,
-And Holy Spirit, Three in One;
-As ever was in ages past,
-And shall be so while ages last.
+@common apostles 1
 
 ## psalm_1.opening_antiphon
 The LORD says to my Lord, Sit at my right hand.
@@ -498,12 +399,7 @@ Hallelujah! Salvation, power, and glory belong to our God.
 For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve. and last of all, as to the child born at the wrong time, he appeared to me also.
 
 ## responsory
-{V.} Your sons will take the place of your fathers. {*} You shall make them princes in all the earth.\
-{R.} Your sons will take the place of your fathers. {/} You shall make them princes in all the earth.\
-{V.} With gladness and rejoicing they shall be led.\
-{R.} You shall make them princes in all the earth.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Your sons will take the place of your fathers. {/} You shall make them princes in all the earth.
+@common apostles 1
 
 ## opening_canticle_antiphon
 I have fought the good fight. I have finished the course. I have kept the faith. From now on, the crown of righteousness is stored up for me, which the Lord, the righteous judge, will give to me on that day; and not to me only, but also to all those who have loved his appearing.
@@ -512,23 +408,7 @@ I have fought the good fight. I have finished the course. I have kept the faith.
 I have fought the good fight. I have finished the course. I have kept the faith. From now on, the crown of righteousness is stored up for me, which the Lord, the righteous judge, will give to me on that day; and not to me only, but also to all those who have loved his appearing.
 
 ## intercessions
-Let us pray to God the Father, who has given us the faith of the apostles\
-//Lord, gather your people in one.//\\
-
-You made the apostles shepherds of your flock,\
-{**-**} bless our bishops and all who serve your people.\\
-
-You kept the apostles one in prayer and in the breaking of bread,\
-{**-**} heal the divisions among Christians.\\
-
-You gave them courage in persecution,\
-{**-**} strengthen those who suffer for the name of Jesus.\\
-
-You sent them out poor and trusting,\
-{**-**} make your Church free from the love of riches.\\
-
-You opened the gates of heaven to the apostles,\
-{**-**} open them also to our departed.\\
+@common apostles 1
 
 ## prayer
 O God, who hallowed this day by the martyrdom of your Apostles Peter and Paul, grant to your Church to follow in all things the teaching of those through whom she received the beginning of her faith. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

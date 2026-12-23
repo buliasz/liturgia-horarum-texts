@@ -3,9 +3,10 @@ date: "06-23"
 order: 1
 name: THE NATIVITY OF SAINT JOHN THE BAPTIST
 rank: solemnity
+commons:
+  - holy-men
 source:
   - catholic-resources-short-readings
-  - lyra-catholica-1849
   - translations-from-the-latin
   - world-english-bible-catholic
   - written-for-this-repository
@@ -14,30 +15,7 @@ source:
 # evening-prayer
 
 ## hymn
-The Confessor of Christ, from shore to shore
-Worshipp’d with solemn rite;
-This day went up with joy, his labours o’er,
-To his blest seat in light.
-
-Holy and innocent were all his ways;
-Sweet, temperate, unstain’d;
-His life was prayer,—his every breath was praise,
-While breath to him remain’d.
-
-Ofttimes his merits high in every land,
-In cures have been displayed;
-And still does health return at his command
-To many a frame decay’d.
-
-Therefore to him triumphant praise we pay,
-And yearly songs renew;
-Praying our glorious Saint for us to pray,
-All the long ages through.
-
-To God, of all the centre and the source,
-Be power and glory given;
-Who sways the mighty world through all its course,
-From the bright throne of Heaven.
+@common holy-men 1
 
 ## psalm_1.opening_antiphon
 LORD, I have called on you. Come to me quickly!
@@ -131,12 +109,7 @@ Acts 13:23-25
 From this man’s offspring, God has brought salvation to Israel according to his promise, before his coming, when John had first preached the baptism of repentance to Israel. As John was fulfilling his course, he said, ‘What do you suppose that I am? I am not he. But behold, one comes after me, the sandals of whose feet I am not worthy to untie.’
 
 ## responsory
-{V.} Blessed is the man who fears the LORD, {*} who delights greatly in his commandments.\
-{R.} Blessed is the man who fears the LORD, {/} who delights greatly in his commandments.\
-{V.} His righteousness endures forever.\
-{R.} Who delights greatly in his commandments.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Blessed is the man who fears the LORD, {/} who delights greatly in his commandments.
+@common holy-men 1
 
 ## opening_canticle_antiphon
 But the angel said to him, Don’t be afraid, Zacharias, because your request has been heard. Your wife, Elizabeth, will bear you a son, and you shall call his name John.
@@ -145,23 +118,7 @@ But the angel said to him, Don’t be afraid, Zacharias, because your request ha
 But the angel said to him, Don’t be afraid, Zacharias, because your request has been heard. Your wife, Elizabeth, will bear you a son, and you shall call his name John.
 
 ## intercessions
-Let us pray to God the Father, who is glorified in the assembly of his saints\
-//Father, hear our prayer.//\\
-
-You made your saints a light for their own time,\
-{**-**} raise up saints in our time also.\\
-
-You blessed the families of your saints,\
-{**-**} bless our homes and those we love.\\
-
-You gave them patience in trials,\
-{**-**} strengthen the sick and the lonely.\\
-
-You led them through the narrow gate,\
-{**-**} guide all who are searching for you.\\
-
-You gave your saints a share in your glory,\
-{**-**} give our departed a place among them.\\
+@common holy-men 1
 
 ## prayer
 O God, who have made this day honourable for us by the birth of blessed John, give your peoples the grace of spiritual joys, and direct the minds of all the faithful into the way of eternal salvation. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

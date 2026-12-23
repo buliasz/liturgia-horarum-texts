@@ -3,6 +3,8 @@ date: "03-19"
 order: 1
 name: SAINT JOSEPH, SPOUSE OF THE BLESSED VIRGIN MARY
 rank: solemnity
+commons:
+  - holy-men
 source:
   - catholic-resources-office-of-readings
   - catholic-resources-short-readings
@@ -16,7 +18,7 @@ source:
 # invitatory
 
 ## antiphon
-The righteous shall flourish like the palm tree. He will grow like a cedar in Lebanon.
+@common holy-men 1
 
 # office-of-readings
 
@@ -312,12 +314,7 @@ Praise the LORD! Sing to the LORD a new song.
 “Now, O Lord GOD, you are God, and your words are truth, and you have promised this good thing to your servant. Now therefore, let it please you to bless the house of your servant, that it may continue forever before you; for you, Lord GOD, have spoken it. Let the house of your servant be blessed forever with your blessing.”
 
 ## responsory
-{V.} The righteous shall flourish like the palm tree. {*} He will grow like a cedar in Lebanon.\
-{R.} The righteous shall flourish like the palm tree. {/} He will grow like a cedar in Lebanon.\
-{V.} They are planted in the LORD’s house.\
-{R.} He will grow like a cedar in Lebanon.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} The righteous shall flourish like the palm tree. {/} He will grow like a cedar in Lebanon.
+@common holy-men 1
 
 ## opening_canticle_antiphon
 Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself.
@@ -326,23 +323,7 @@ Joseph arose from his sleep, and did as the angel of the Lord commanded him, and
 Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself.
 
 ## intercessions
-Let us praise Christ, the source of all holiness, and pray to him\
-//Lord, make us holy.//\\
-
-You called your saints to follow you in every way of life,\
-{**-**} let us serve you in our daily work.\\
-
-You gave them a love that seeks no reward,\
-{**-**} teach us to give without counting the cost.\\
-
-Your saints found you in the poor and the sick,\
-{**-**} open our eyes to see you in our neighbour.\\
-
-They were faithful in small things,\
-{**-**} let us be faithful in the duties of this day.\\
-
-They prayed without ceasing,\
-{**-**} teach us to pray.\\
+@common holy-men 1
 
 ## prayer
 May we be helped, O Lord, we pray, by the merits of the Spouse of your most holy Mother, that what our own strength cannot obtain may be given us by his intercession. Who live and reign with God the Father in the unity of the Holy Spirit, God, for ever and ever. Amen.
@@ -486,12 +467,7 @@ Col 3:23-24
 And whatever you do, work heartily, as for the Lord and not for men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.
 
 ## responsory
-{V.} Blessed is the man who fears the LORD, {*} who delights greatly in his commandments.\
-{R.} Blessed is the man who fears the LORD, {/} who delights greatly in his commandments.\
-{V.} His righteousness endures forever.\
-{R.} Who delights greatly in his commandments.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Blessed is the man who fears the LORD, {/} who delights greatly in his commandments.
+@common holy-men 1
 
 ## opening_canticle_antiphon
 And he went down with them and came to Nazareth. He was subject to them, and his mother kept all these sayings in her heart.
@@ -500,23 +476,7 @@ And he went down with them and came to Nazareth. He was subject to them, and his
 And he went down with them and came to Nazareth. He was subject to them, and his mother kept all these sayings in her heart.
 
 ## intercessions
-Let us pray to God the Father, who is glorified in the assembly of his saints\
-//Father, hear our prayer.//\\
-
-You made your saints a light for their own time,\
-{**-**} raise up saints in our time also.\\
-
-You blessed the families of your saints,\
-{**-**} bless our homes and those we love.\\
-
-You gave them patience in trials,\
-{**-**} strengthen the sick and the lonely.\\
-
-You led them through the narrow gate,\
-{**-**} guide all who are searching for you.\\
-
-You gave your saints a share in your glory,\
-{**-**} give our departed a place among them.\\
+@common holy-men 1
 
 ## prayer
 May we be helped, O Lord, we pray, by the merits of the Spouse of your most holy Mother, that what our own strength cannot obtain may be given us by his intercession. Who live and reign with God the Father in the unity of the Holy Spirit, God, for ever and ever. Amen.

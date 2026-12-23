@@ -3,6 +3,8 @@ date: "09-29"
 order: 1
 name: SAINTS MICHAEL, GABRIEL AND RAPHAEL, ARCHANGELS
 rank: feast
+commons:
+  - angels
 source:
   - catholic-resources-office-of-readings
   - catholic-resources-short-readings
@@ -16,7 +18,7 @@ source:
 # invitatory
 
 ## antiphon
-Praise the LORD, you angels of his, who are mighty in strength, who fulfill his word.
+@common angels 1
 
 # office-of-readings
 
@@ -316,12 +318,7 @@ Gen 28:12-13a
 He dreamed and saw a stairway set upon the earth, and its top reached to heaven. Behold, the angels of God were ascending and descending on it. Behold, the LORD stood above it, and said, “I am the LORD, the God of Abraham your father, and the God of Isaac. I will give the land you lie on to you and to your offspring.”
 
 ## responsory
-{V.} Praise the LORD, you angels of his, {*} who are mighty in strength, who fulfill his word.\
-{R.} Praise the LORD, you angels of his, {/} who are mighty in strength, who fulfill his word.\
-{V.} Praise the LORD, all you armies of his.\
-{R.} Who are mighty in strength, who fulfill his word.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} Praise the LORD, you angels of his, {/} who are mighty in strength, who fulfill his word.
+@common angels 1
 
 ## opening_canticle_antiphon
 Another angel came and stood over the altar, having a golden censer. Much incense was given to him, that he should add it to the prayers of all the saints on the golden altar which was before the throne.
@@ -330,23 +327,7 @@ Another angel came and stood over the altar, having a golden censer. Much incens
 Another angel came and stood over the altar, having a golden censer. Much incense was given to him, that he should add it to the prayers of all the saints on the golden altar which was before the throne.
 
 ## intercessions
-Let us praise God, whom the angels worship without ceasing\
-//Holy, holy, holy Lord.//\\
-
-You sent your angels to guard us in all our ways,\
-{**-**} keep us safe this day.\\
-
-Your angels rejoice over one sinner who repents,\
-{**-**} turn our hearts to you.\\
-
-Michael fought against the powers of evil,\
-{**-**} defend us in the hour of temptation.\\
-
-Gabriel announced the coming of your Son,\
-{**-**} let us receive your word with faith.\\
-
-Raphael guided Tobias on his way,\
-{**-**} guide all travellers and heal the sick.\\
+@common angels 1
 
 ## prayer
 O God, who in a wonderful order dispose the ministries of Angels and of men, mercifully grant that our life on earth may be defended by those who always stand before you ministering in heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.
@@ -485,12 +466,7 @@ Rev 1:4b-5
 John, to the seven assemblies that are in Asia: Grace to you and peace from God, who is and who was and who is to come; and from the seven Spirits who are before his throne; and from Jesus Christ, the faithful witness, the firstborn of the dead, and the ruler of the kings of the earth. To him who loves us, and washed us from our sins by his blood.
 
 ## responsory
-{V.} For he will put his angels in charge of you, {*} to guard you in all your ways.\
-{R.} For he will put his angels in charge of you, {/} to guard you in all your ways.\
-{V.} They will bear you up in their hands.\
-{R.} To guard you in all your ways.\
-{V.} Glory to the Father, and to the Son, and to the Holy Spirit.\
-{R.} For he will put his angels in charge of you, {/} to guard you in all your ways.
+@common angels 1
 
 ## opening_canticle_antiphon
 A fiery stream issued and came out from before him. Thousands of thousands ministered to him. Ten thousand times ten thousand stood before him. The judgment was set. The books were opened.
@@ -499,23 +475,7 @@ A fiery stream issued and came out from before him. Thousands of thousands minis
 A fiery stream issued and came out from before him. Thousands of thousands ministered to him. Ten thousand times ten thousand stood before him. The judgment was set. The books were opened.
 
 ## intercessions
-Let us pray to God the Father, who sends his angels to serve those who will inherit salvation\
-//Lord, protect us.//\\
-
-Let your angels watch over our homes this night,\
-{**-**} keep us from every danger.\\
-
-Your angels see your face always,\
-{**-**} protect the little ones whom they guard.\\
-
-Send your holy angels to those who are dying,\
-{**-**} let them not fear.\\
-
-Let us join our praise with the song of the angels,\
-{**-**} now and for ever.\\
-
-Let your angels lead our departed into paradise,\
-{**-**} to the joy of your presence.\\
+@common angels 1
 
 ## prayer
 O God, who in a wonderful order dispose the ministries of Angels and of men, mercifully grant that our life on earth may be defended by those who always stand before you ministering in heaven. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.

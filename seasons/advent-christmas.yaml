@@ -377,7 +377,7 @@ celebrations:
      first: Col 2:4-15, second: {work: leo-sermon-26, sections: "2-3", address: "26, 2-3"},
      short-readings: {morning-prayer: Isa 4:2-3, terce: Isa 45:13, sext: Isa 48:20, none: Isa 65:1},
      morning-prayer: {ref: John 1:14}, hours: [invitatory, office-of-readings, morning-prayer, terce, sext, none]}
-  - {date: "01-01", name: "MARY, THE HOLY MOTHER OF GOD", rank: solemnity, season: christmas, psalmody: sunday,
+  - {date: "01-01", name: "MARY, THE HOLY MOTHER OF GOD", rank: solemnity, season: christmas, common: common-bvm, psalmody: sunday,
      collect: mary-mother-of-god,
      first: Heb 2:9-17, second: {work: cyril-lecture-12, sections: "31-32", address: "12, 31-32"},
      short-readings: {morning-prayer: "Mic 5:2-3a, 4a", terce: "Zeph 3:14, 15b", sext: Zech 9:9a, none: Bar 5:3-4, evening-prayer: Gal 4:4-5},

@@ -3,6 +3,8 @@ date: "01-01"
 order: 1
 name: MARY, THE HOLY MOTHER OF GOD
 rank: solemnity
+commons:
+  - mary
 source:
   - catholic-resources-office-of-readings
   - catholic-resources-short-readings
@@ -517,10 +519,10 @@ Let’s rejoice and be exceedingly glad, and let’s give the glory to him. For 
 Hallelujah! Salvation, power, and glory belong to our God.
 
 ## reading_address
-Gal 4:4-5
+@common mary 1
 
 ## reading
-But when the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law, that we might receive the adoption as children.
+@common mary 1
 
 ## responsory
 {V.} The LORD said to me, You are my son. {*} Today I have become your father.\
