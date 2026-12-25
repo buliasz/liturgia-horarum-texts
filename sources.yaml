@@ -262,7 +262,9 @@
     (seasons/collects.yaml), translated directly from the
     Latin of the Roman Missal and the Roman Breviary before 1962, as transcribed by the Divinum Officium
     project (its files are named in seasons/collects.yaml); not a copy or an adaptation of any official
-    translation. As in the older breviary, the collect of the Sunday is said on the weekdays of its week.
+    translation. The response of Night Prayer from Holy Thursday to Holy Saturday (Christus factus est pro
+    nobis) is translated from the breviary in the same way.
+    As in the older breviary, the collect of the Sunday is said on the weekdays of its week.
 - id: romcal-general-roman-calendar
   title: romcal, the General Roman Calendar
   author: Julian Pereira and the contributors of romcal
