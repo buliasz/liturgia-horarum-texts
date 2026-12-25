@@ -239,7 +239,7 @@ keys:
     collect: easter-day
     psalmody: sunday
     psalter: {0: 1-0, 6: 1-6}
-    night-prayer: {0: 0, 6: 6}
+    night-prayer: {0: 0, 6: 0}
     days:
       0: {first: Exod 14:15-15:1a, second: {work: gregory-nazianzen-1, sections: "1-5", address: "1, 1-5"},
           short-readings: octave, morning-prayer: {ref: Mark 16:2}, evening-prayer: {ref: Matt 28:6}}

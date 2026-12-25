@@ -198,55 +198,56 @@ Who, with the Holy Ghost most high,
 Reignest while endless ages run.
 
 ## psalm_1.opening_antiphon
-Answer me when I call, God of my righteousness.
+He who dwells in the secret place of the Most High.
 
 ## psalm_1.psalm_name
-Psalm 4
+Psalm 91
 
 ## psalm_1.psalm_text
-Answer me when I call, God of my righteousness.
-  Give me relief from my distress.
-  Have mercy on me, and hear my prayer.
-You sons of men, how long shall my glory be turned into dishonor?
-  Will you love vanity and seek after falsehood?
-But know that the LORD has set apart for himself him who is godly;
-  The LORD will hear when I call to him.
-Stand in awe, and don’t sin.
-  Search your own heart on your bed, and be still.
-Offer the sacrifices of righteousness.
-  Put your trust in the LORD.
-Many say, “Who will show us any good?”
-  LORD, let the light of your face shine on us.
-You have put gladness in my heart,
-  more than when their grain and their new wine are increased.
-In peace I will both lay myself down and sleep,
-  for you alone, LORD, make me live in safety.
+He who dwells in the secret place of the Most High
+  will rest in the shadow of the Almighty.
+I will say of the LORD, “He is my refuge and my fortress;
+  my God, in whom I trust.”
+For he will deliver you from the snare of the fowler,
+  and from the deadly pestilence.
+He will cover you with his feathers.
+  Under his wings you will take refuge.
+  His faithfulness is your shield and rampart.
+You shall not be afraid of the terror by night,
+  nor of the arrow that flies by day,
+  nor of the pestilence that walks in darkness,
+  nor of the destruction that wastes at noonday.
+A thousand may fall at your side,
+  and ten thousand at your right hand;
+  but it will not come near you.
+You will only look with your eyes,
+  and see the recompense of the wicked.
+Because you have made the LORD your refuge,
+  and the Most High your dwelling place,
+no evil shall happen to you,
+  neither shall any plague come near your dwelling.
+For he will put his angels in charge of you,
+  to guard you in all your ways.
+They will bear you up in their hands,
+  so that you won’t dash your foot against a stone.
+You will tread on the lion and cobra.
+  You will trample the young lion and the serpent underfoot.
+“Because he has set his love on me, therefore I will deliver him.
+  I will set him on high, because he has known my name.
+He will call on me, and I will answer him.
+  I will be with him in trouble.
+  I will deliver him, and honor him.
+I will satisfy him with long life,
+  and show him my salvation.”
 
 ## psalm_1.closing_antiphon
-Answer me when I call, God of my righteousness.
-
-## psalm_2.opening_antiphon
-Look! Praise the LORD, all you servants of the LORD.
-
-## psalm_2.psalm_name
-Psalm 134
-
-## psalm_2.psalm_text
-Look! Praise the LORD, all you servants of the LORD,
-  who stand by night in the LORD’s house!
-Lift up your hands in the sanctuary.
-  Praise the LORD!
-May the LORD bless you from Zion,
-  even he who made heaven and earth.
-
-## psalm_2.closing_antiphon
-Look! Praise the LORD, all you servants of the LORD.
+He who dwells in the secret place of the Most High.
 
 ## reading_address
-Deut 6:4-7
+Rev 22:4-5
 
 ## reading
-Hear, Israel: The LORD is our God. The LORD is one. You shall love the LORD your God with all your heart, with all your soul, and with all your might. These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.
+They will see his face, and his name will be on their foreheads. There will be no night, and they need no lamp light or sun light; for the Lord God will illuminate them. They will reign forever and ever.
 
 ## prayer
 Visit, we beseech you, O Lord, this dwelling, and drive far from it all the snares of the enemy; {†} let your holy angels dwell in it to keep us in peace, {*} and may your blessing be always upon us. Through Christ our Lord. Amen.
