@@ -20,6 +20,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: buliasz/liturgia-horarum-app
+          # A release (tag) is checked and built with the tool of the public app version.
+          ref: ${{ startsWith(github.ref, 'refs/tags/v') && 'main' || 'develop' }}
           path: app
       - uses: actions/setup-java@v4
         with:
