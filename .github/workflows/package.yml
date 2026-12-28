@@ -14,20 +14,23 @@ jobs:
   package:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: texts
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: buliasz/liturgia-horarum-app
           # A release (tag) is checked and built with the tool of the public app version.
           ref: ${{ startsWith(github.ref, 'refs/tags/v') && 'main' || 'develop' }}
           path: app
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '21'
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          # The open-source cache; the default one is proprietary, with its own terms of use.
+          cache-provider: basic
       - name: Package tool
         working-directory: app
         run: ./gradlew :content-tool:installDist
